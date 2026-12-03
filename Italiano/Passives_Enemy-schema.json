@@ -3,8 +3,8 @@
     {
       "id": 600201,
       "name": "Schemacraft",
-      "desc": "[PanicChangeLock]\n\nI PS non possono scendere sotto 0\n\nApplica i seguenti effetti su Mine, Patriarca della Terza Famiglia del Clan Kurokumo:\n- <color=#ff6000><mark=#ff000040><b><u>Se si Scontra con un'Abilità E.G.O Tagliente, Potere Scontro -5</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Subisce +(150 / # di monete)% danni dalle Abilità E.G.O Taglienti</u></b></mark></color>",
-      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so.. bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
+      "desc": "[PanicChangeLock]\n\nI PS non possono scendere sotto -15\nA -15 PS, subisce danno Tristezza da [Sinking] invece che perdere PS\n\nApplica i seguenti effetti su Mine, Patriarca della Terza Famiglia del Clan Kurokumo:\n- <color=#ff6000><mark=#ff000040><b><u>Se si Scontra con un'Abilità E.G.O Tagliente, Potere Scontro -5</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Subisce +(150 / # di monete)% danni dalle Abilità E.G.O Taglienti</u></b></mark></color>",
+      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so... bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
     },
     {
       "id": 600202,
@@ -23,7 +23,7 @@
       "id": 601305,
       "name": "Schemacraft",
       "desc": "Attiva i seguenti effetti su Jun, Capitano del Clan Kurokumo:\n- PV Max +75%, rimuove una Soglia di Stordimento (30%)\n- <color=#ff6000><mark=#ff000040><b><u>Subisce +50% danni dalle Abilità Taglienti (subisce +100% danni dalle Abilità E.G.O Taglienti)</u></b></mark></color>",
-      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so.. bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
+      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so... bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
     },
     {
       "id": 600405,
@@ -34,14 +34,14 @@
     {
       "id": 600508,
       "name": "Schemacraft",
-      "desc": "Attiva i seguenti effetti su Ricardo:\n- PV Max +25%, Rimuove una Soglia di Stordimento (25%)\n- <color=#ff6000><mark=#ff000040><b><u>Subisce +50% danni dalle Abilità Contundenti (subisce +100% danni dalle Abilità E.G.O Contundenti)</u></b></mark></color>\n- I PS non possono scendere sotto 0\n- Velocità +1 per ogni unità \"Il Medio\" alleata sconfitta (max 3)\n- Quando usa l'Abilità \"Raduno\", evoca 2 alleati in più",
-      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so.. bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
+      "desc": "Attiva i seguenti effetti su Ricardo:\n- PV Max +25%, rimuove una Soglia di Stordimento (25%)\n- <color=#ff6000><mark=#ff000040><b><u>Subisce +50% danni dalle Abilità Contundenti (subisce +100% danni dalle Abilità E.G.O Contundenti)</u></b></mark></color>\n- I PS non possono scendere sotto -15\nA -15 PS, subisce danno Tristezza da [Sinking] invece che perdere PS\n\n- Velocità +1 per ogni unità \"Il Medio\" alleata sconfitta (max 3)\n- Quando usa l'Abilità \"Raduno\", evoca 2 alleati in più",
+      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so... bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
     },
     {
       "id": 600605,
       "name": "Schemacraft",
       "desc": "Attiva i seguenti effetti su Werner, Fratellino del Medio:\n- <color=#ff6000><mark=#ff000040><b><u>Subisce +25% danni dalle Abilità Contundenti (subisce +100% danni dalle Abilità E.G.O Contundenti)</u></b></mark></color>",
-      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so.. bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
+      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so... bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
     },
     {
       "id": 601101,
@@ -62,6 +62,38 @@
       "id": 601104,
       "name": "Pezzi in Frantumi",
       "desc": "Se la parte \"Traliccio\" viene Stordita o rotta, perde ogni Stack di [DogThunder].\nPoi, tutte le Abilità del Guardiano delle Stradine vengono annullate."
+    },
+    {
+      "id": 600101,
+      "name": "The more you empty, the more shall you beget.",
+      "desc": "Gain 1 [ChargeRouge] Potency for every 20 cumulative [ChargeRouge] Count this unit consumes in this Encounter\n\nAt 3+/5+ [ChargeRouge] Potency, all Skills gain Coin Power +1/+2",
+      "summary": "Gain Coin Power based on Pulsation Potency"
+    },
+    {
+      "id": 600102,
+      "name": "The Hand That Bears the Cradle",
+      "desc": "On certain turns during Phase 2, spawn 6 Le Rouge Signature Sleeve Hem Parts and heal 15 SP\n- The spawned Sleeve Hem Parts gain [RougeManagerTentacle]\n- This unit cannot be Staggered while any Sleeve Hem Part remains\n- Every time a Sleeve Hem Part is destroyed, gain 2 random least-owned E.G.O resources; the unit that destroyed the Part heals 10 SP\n\n<color=#ff6000><mark=#ff000040><b><u>If at least 1 Sleeve Hem Part remains</u></b></mark></color> at the end of the turn it was spawned, use \"Directing\" next turn\n- All remaining Sleeve Hem Parts disappear at the end of the turn this unit uses \"Directing\"\n\n<color=#ff6000><mark=#ff000040><b><u>If all Sleeve Hem Parts are destroyed or \"Directing\" loses a Clash</u></b></mark></color>, this unit's Slots are reduced next turn\n- If all Sleeve Hem Parts are destroyed, this unit gains 3 [Vulnerable] and 2 [Binding] next turn",
+      "summary": "Use \"Directing\" next turn if any Sleeve Hem Part remains\nSlots are reduced next turn if all Sleeve Hem Parts are destroyed",
+      "flavor": "I like to think of a brand as a living thing. It needs a nurturing hand, someone to care for it—all the more so <b>now</b>, with a new direction about to draw its very first breath."
+    },
+    {
+      "id": 600103,
+      "name": "Seasonal Change Notice",
+      "desc": "Turn Start: During Phase 1, <color=#ff6000><mark=#ff000040><b><u>if all Le Rouge Senior Staff have been defeated</u></b></mark></color>, this unit's Slots are reduced for the turn, and this unit summons 3 Le Rouge Senior Staff at Turn End (newly-summoned units enter the field with 30 SP)\n\nIf this unit's HP drops below 70% for the first time in this Encounter, immediately end the turn and enter Phase 2\n- All Le Rouge Senior Staff on the field leave the battlefield\n\nIf this unit's HP drops below 35% for the first time in Phase 2, immediately end the turn and spawn 6 Le Rouge Signature Sleeve Hem Parts next turn\n- This effect does not activate on the turn when Le Rouge Signature Sleeve Hem Parts have been spawned",
+      "summary": "Slots are reduced if all Le Rouge Senior Staff are defeated\nEnter Phase 2 when HP drops below 70%",
+      "flavor": "This season has taken its final bow. Our new season begins now with Rough-out fashion theme."
+    },
+    {
+      "id": 600104,
+      "name": "Schemacraft",
+      "desc": "Apply the [PanicChangeLock] effect\nSP does not drop below -15\nAt -15 SP, take Gloom damage from [Sinking] instead of losing SP\n\nWhen the Le Rouge Signature Sleeve Hem Part uses an Attack Skill, heal 5 SP",
+      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so... bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
+    },
+    {
+      "id": 600301,
+      "name": "The Sickle Seeks the Slow",
+      "desc": "Prioritize targets with slower Speed than self\n\nOn Skill Use, if this unit's Speed is faster than the target's, gain Offense Level equal to the Speed difference\n\nTurn Start: At 2+ [ChargeRouge] Potency and 10+ [ChargeRouge] Count, use a powerful Skill",
+      "flavor": "Pulsating predators pursue the slow prey, seeking to sink their fangs into the neck. Their fatality is determined by the speed differential."
     }
   ]
 }
