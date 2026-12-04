@@ -14,7 +14,7 @@
     {
       "id": 9841,
       "name": "Set C di Attrezzi da Agente di Pulizia",
-      "desc": "Dopo aver usato un'Abilità che fa ottenere Conteggio [Charge] o '<noparse>Carica</noparse> Speciale', ottieni [EmergencyChargeForceField] uguale al Conteggio ottenuto (max 7 per Identità)\n\nAbilità che consumano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' infliggono +(numero di Identità in Squadra con Abilità per ottenere o consumare Conteggio [Charge] o '<noparse>Carica</noparse> Speciale')% di danno (contano tutte le unità in Squadra)\n\nAbilità che consumano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' ottengono Potere Scontro +3 e infliggono +15% di danno\n- Quando si usano tali Abilità, l'unità ottiene +4 Conteggio [Charge] e 1 [ChargeForceField] (una volta per turno per Identità)\n\nLe Identità della W Corp. ottengono i seguenti effetti:\n- Quando si infliggono danni con un'Abilità (incluse le Abilità E.G.O), infliggi 2 [TakeHpHealReduce] (non cumulabile)\n- Durante la fase di combattimento, quando questa unità subisce danni ai PV da altre fonti al di fuori di danni diretti dalle Abilità, ottiene 5 [ChargeForceField] (una volta per turno per Identità)\n- L'Abilità 2 ottiene Potere Scontro +3 e infligge +15% di danno\n- Inizio Turno: per questo turno, l'Abilità 3 infligge +(numero delle Identità della W Corp. sul campo x 6.25)% di danno\n- Inizio Turno: gli Agenti L2 della W Corp. ottengono 1 [PlusCoinValueUp]\n- Inizio Turno: ottieni (numero delle Identità della W Corp. sul campo / 3) [ChargeLoad] (max 2; arrotondato per eccesso)\n\nTra le Identità che infliggono [DimensionRift] tramite Abilità Base, conta 1 Identità che non fa parte della W Corp. schierata per prima nell'Ordine di Schieramento come Identità della W Corp.",
+      "desc": "Dopo aver usato un'Abilità che fa ottenere Conteggio [Charge] o '<noparse>Carica</noparse> Speciale', ottieni [EmergencyChargeForceField] uguale al Conteggio ottenuto (max 7 per Identità)\n\nAbilità che usano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' infliggono +(numero di Identità in Squadra con Abilità per ottenere o usare Conteggio [Charge] o '<noparse>Carica</noparse> Speciale')% di danno (contano tutte le unità in Squadra)\n\nAbilità che usano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' ottengono Potere Scontro +3 e infliggono +15% di danno\n- Quando si usano tali Abilità, l'unità ottiene +4 Conteggio [Charge] e 1 [ChargeForceField] (una volta per turno per Identità)\n\nLe Identità della W Corp. ottengono i seguenti effetti:\n- Quando si infliggono danni con un'Abilità (incluse le Abilità E.G.O), infliggi 2 [TakeHpHealReduce] (non cumulabile)\n- Durante la fase di combattimento, quando questa unità subisce danni ai PV da altre fonti al di fuori di danni diretti dalle Abilità, ottiene 5 [ChargeForceField] (una volta per turno per Identità)\n- L'Abilità 2 ottiene Potere Scontro +3 e infligge +15% di danno\n- Inizio Turno: per questo turno, l'Abilità 3 infligge +(numero delle Identità della W Corp. sul campo x 6.25)% di danno\n- Inizio Turno: gli Agenti L2 della W Corp. ottengono 1 [PlusCoinValueUp]\n- Inizio Turno: ottieni (numero delle Identità della W Corp. sul campo / 3) [ChargeLoad] (max 2; arrotondato per eccesso)\n\nTra le Identità che infliggono [DimensionRift] tramite Abilità Base, conta 1 Identità che non fa parte della W Corp. schierata per prima nell'Ordine di Schieramento come Identità della W Corp.",
       "simpleDesc": [
         {
           "abilityID": 9841,
@@ -22,7 +22,7 @@
         },
         {
           "abilityID": 98411,
-          "simpleDesc": "Abilità che consuma Conteggio [Charge] infligge più danni"
+          "simpleDesc": "Abilità che usa Conteggio [Charge] infligge più danni"
         },
         {
           "abilityID": 98412,
@@ -57,7 +57,7 @@
     {
       "id": 9842,
       "name": "Carne Sanguinosa, Sangue Carnoso",
-      "desc": "Gli effetti di questo Dono E.G.O vengono potenziati in base al numero delle Identità nella Squadra con Abilità Attacco che consumano [BloodDinner] (il numero delle Identità che soddisfano le condizioni rappresentato da \"N\" qua sotto; escluse le Abilità E.G.O; contano tutte le unità in Squadra)\n\nPrimo Turno di un'ondata: incrementa [BloodDinner] di (N x 20); dopo, applica 3 Potenza [Laceration] e +3 Conteggio [Laceration] su tutti i bersagli ([BloodDinner] incrementata da questo effetto si limita a 100 per attivazione)\n\nGli alleati subiscono -(N x 10%) danni da [Laceration] (min 1 danno da [Laceration]; max 40%)\n- I danni ridotti non influiscono sulla quantità di [BloodDinner] incrementata\n\nI nemici subiscono +(N x 5)% danni da [Laceration] (max 20%)",
+      "desc": "Gli effetti di questo Dono E.G.O vengono potenziati in base al numero delle Identità nella Squadra con Abilità Attacco che usano [BloodDinner] (il numero delle Identità che soddisfano le condizioni rappresentato da \"N\" qua sotto; escluse le Abilità E.G.O; contano tutte le unità in Squadra)\n\nPrimo Turno di un'ondata: incrementa [BloodDinner] di (N x 20); dopo, applica 3 Potenza [Laceration] e +3 Conteggio [Laceration] su tutti i bersagli ([BloodDinner] incrementata da questo effetto si limita a 100 per attivazione)\n\nGli alleati subiscono -(N x 10%) danni da [Laceration] (min 1 danno da [Laceration]; max 40%)\n- I danni ridotti non influiscono sulla quantità di [BloodDinner] incrementata\n\nI nemici subiscono +(N x 5)% danni da [Laceration] (max 20%)",
       "simpleDesc": [
         {
           "abilityID": 9842,
@@ -76,7 +76,7 @@
     {
       "id": 9843,
       "name": "Alabarda di Sangue Coagulato",
-      "desc": "Gli effetti di questo Dono E.G.O vengono potenziati in base al numero delle Identità nella Squadra con Abilità Attacco che consumano [BloodDinner] (il numero delle Identità che soddisfano le condizioni rappresentato da \"N\" qua sotto; escluse le Abilità E.G.O; contano tutte le unità in Squadra)\n\nInizio Incontro: tutti gli alleati ottengono (N - 2) [BloodArmorCasting] (max 3)",
+      "desc": "Gli effetti di questo Dono E.G.O vengono potenziati in base al numero delle Identità nella Squadra con Abilità Attacco che usano [BloodDinner] (il numero delle Identità che soddisfano le condizioni rappresentato da \"N\" qua sotto; escluse le Abilità E.G.O; contano tutte le unità in Squadra)\n\nInizio Incontro: tutti gli alleati ottengono (N - 2) [BloodArmorCasting] (max 3)",
       "simpleDesc": [
         {
           "abilityID": 9843,
@@ -117,7 +117,7 @@
     {
       "id": 9818,
       "name": "Guanto Dimensionale Scartato",
-      "desc": "Quando si danneggiano dei nemici tramite Abilità che consumano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale', +0.1 alla Restistenza al Tipo di Attacco più basso per il turno (una volta per turno)",
+      "desc": "Quando si danneggiano dei nemici tramite Abilità che usano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale', +0.1 alla Restistenza al Tipo di Attacco più basso per il turno (una volta per turno)",
       "simpleDesc": [
         {
           "abilityID": 9818,
@@ -128,7 +128,7 @@
     {
       "id": 19818,
       "name": "Guanto Dimensionale Scartato+",
-      "desc": "Quando si danneggiano dei nemici tramite Abilità che consumano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale', +0.1 alla Restistenza al Tipo di Attacco più basso per il turno (una volta per turno)\n<style=\"upgradeHighlight\">- Inoltre, infliggi 1 [VioletResistDown]</style>",
+      "desc": "Quando si danneggiano dei nemici tramite Abilità che usano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale', +0.1 alla Restistenza al Tipo di Attacco più basso per il turno (una volta per turno)\n<style=\"upgradeHighlight\">- Inoltre, infliggi 1 [VioletResistDown]</style>",
       "simpleDesc": [
         {
           "abilityID": 19818,
@@ -139,7 +139,7 @@
     {
       "id": 29818,
       "name": "Guanto Dimensionale Scartato++",
-      "desc": "Quando si danneggiano dei nemici tramite Abilità che consumano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale', +0.1 alla Restistenza al Tipo di Attacco più basso per il turno (<style=\"upgradeHighlight\">2</style> volte per turno)\n- Inoltre, infliggi 1 [VioletResistDown] <style=\"upgradeHighlight\">e 1 [AzureResistDown]</style>",
+      "desc": "Quando si danneggiano dei nemici tramite Abilità che usano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale', +0.1 alla Restistenza al Tipo di Attacco più basso per il turno (<style=\"upgradeHighlight\">2</style> volte per turno)\n- Inoltre, infliggi 1 [VioletResistDown] <style=\"upgradeHighlight\">e 1 [AzureResistDown]</style>",
       "simpleDesc": [
         {
           "abilityID": 29818,
