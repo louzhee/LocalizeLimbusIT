@@ -2,135 +2,135 @@
   "dataList": [
     {
       "id": 9308,
-      "name": "Dragon-Motif Playing Tiles",
-      "desc": "If this unit is faster than the Skill's main target, the said Skill deals +10% damage for every speed difference (max 30%)\n\n[H Corp. Identity Exclusive Effect]\nIf there are 5+ \"H Corp.\" Identities, activate the following effect for this Encounter (excluding Backup Identities)\n\nSkill 3 deals +(50 / # of Coins)% damage (including empowered Skills)\n- Pride Skills deal an additional +20% damage\n\n[Heishou Pack Identity Exclusive Effect]\n\"Heishou Pack Adept\" Identities' Base Skills gain Coin Power +1\n\nBase Skills gain Base Power equal to [HeishouComboCount] on this unit\n- Gluttony Skills and Skill 3 gain Base Power +2 for every [HeishouComboCount] instead",
+      "name": "Tessere da Gioco con Motivo di Drago",
+      "desc": "Se questa unità è più veloce del bersaglio principale dell'Abilità, tale Abilità infligge +10% di danni per ogni differenza di Velocità (max 30%)\n\n[Effetto Esclusivo p e le Identità dell'H Corp.]\nSe ci sono 5+ Identità dell'\"H Corp.\", attiva i seguenti effetti per questo Incontro (escluse le Identità di Riserva)\n\nL'Abilità 3 infligge +(50 / n° di monete)% di danni (incluse le Abilità potenziate)\n- Le Abilità Superbia infliggono un ulteriore +20% di danno\n\n[Effetto Esclusivo per le Identità dei Branchi Heishou]\nLe Abilità Base delle Identità \"Eccelse del Branco Heishou\" ottengono Potere Moneta +1\n\nLe Abilità Base ottengono Potere Base pari a [HeishouComboCount] su questa unità\n- Le Abilità Gola e Abilità 3 ottengono invece Potere Base +2 per ciascuna [HeishouComboCount]",
       "simpleDesc": [
         {
           "abilityID": 9308,
-          "simpleDesc": "Deal more damage equal to Speed difference"
+          "simpleDesc": "Infliggi più danni pari alla differenza di Velocità"
         },
         {
           "abilityID": 93081,
-          "simpleDesc": "Skill 3 deals more damage and gains Base Power"
+          "simpleDesc": "Abilità 3 infligge più danni e ottiene Potere Base"
         },
         {
           "abilityID": 93082,
-          "simpleDesc": "Gain Base Power equal to [HeishouComboCount]"
+          "simpleDesc": "Ottieni Potere Base pari a [HeishouComboCount]"
         }
       ]
     },
     {
       "id": 9309,
-      "name": "Crimson Fan",
-      "desc": "Deal +20% damage using Skills against enemies that have 6+ negative effects (checked per Part in Focused Encounters)\n\n[Family Hierarch Candidate Ishmael Exclusive Effect]\nBase Skills used against enemies that have 6+ negative effects gain +(8 / # of Coins) Final Power (min 1, rounded down; in Focused Encounters, the Part)\n\nBefore using \"Crimson Spring\", if the main target has 20+ [Burst], the final Coin deals additional Envy damage to the main target equal to 100% final damage On Hit\n\nDouble the amount of [StartXichun] gained via the [StartXichun] effect\n\nWhen another allied Identity hits an enemy using an Unopposed Attack, gain 1 [WaitingXichun] (once per Skill)\n\nCombat Start: If this unit has 3 [WaitingXichun], use \"Crimson Strike - Launcher [始]\" against a random target before any other Skills (does not activate on the turn this unit Substitutes in or Returns to the field)\n\nTurn End: When Staggered, recover from Stagger, then apply 1 [AttackUp] to all allies at the start of the next turn (once per Encounter; excluding forced Stagger)",
+      "name": "Ventaglio Cremisi",
+      "desc": "Infliggi +20% di danno usando le Abilità contro i nemici che hanno 6+ effetti negativi (negli Incontri Mirati, controllato per Parte)\n\n[Effetto Esclusivo per Candidata a Gerarca della Famiglia Ishmael]\nLe Abilità Base usate contro i nemici con 6+ effetti negativi ottengono +(8 / n° di monete) Potere Finale (min 1, arrotondato per difetto; negli Incontri Mirati, la Parte)\n\nPrima di usare \"Primavera Cremisi\", se il bersaglio principale ha 20+ [Burst], la Moneta finale infligge un ulteriore danno Invidia pari al 100% del danno contro il bersaglio principale Per Colpo\n\nRaddoppia la quantità di [StartXichun] ottenuta tramite l'effetto di [StartXichun]\n\nQuando un'altra Identità alleata colpisce un nemico tramite un Attacco Incontrastato, ottieni 1 [WaitingXichun] (una volta per Abilità)\n\nInizio Combattimento: Se questa unità ha 3 [WaitingXichun], usa \"Colpo Cremisi - Lancio [始]\" contro un bersaglio casuale prima di usare una qualsiasi altra Abilità (non si attiva nel turno in cui questa unità Rinforza o Ritorna sul campo)\n\nFine Turno: Quando viene Stordita, recupera dallo Stordimento, poi applica 1 [AttackUp] a tutti gli alleati all'inizio del turno successivo (una volta per Incontro; escluso Stordimento forzato)",
       "simpleDesc": [
         {
           "abilityID": 9309,
-          "simpleDesc": "Deal more damage against enemies that have multiple negative effects"
+          "simpleDesc": "Infliggi più danni contro i nemici che hanno diversi effetti negativi"
         },
         {
           "abilityID": 93091,
-          "simpleDesc": "Base Skills gain Final Power"
+          "simpleDesc": "Le Abilità Base ottengono Potere Finale"
         },
         {
           "abilityID": 93092,
-          "simpleDesc": "Deal Envy damage On Hit using \"Crimson Spring\""
+          "simpleDesc": "Infliggi danno Invidia Per Colpo con \"Primavera Cremisi\""
         },
         {
           "abilityID": 93093,
-          "simpleDesc": "Gain twice as much [StartXichun]"
+          "simpleDesc": "Ottieni il doppio del [StartXichun]"
         },
         {
           "abilityID": 93094,
-          "simpleDesc": "Gain [WaitingXichun]"
+          "simpleDesc": "Ottieni [WaitingXichun]"
         },
         {
           "abilityID": 93095,
-          "simpleDesc": "Recover from Stagger and apply [AttackUp] to all allies"
+          "simpleDesc": "Riprenditi dallo Stordimento e applica [AttackUp] a tutti gli alleati"
         }
       ]
     },
     {
       "id": 9310,
-      "name": "Black Faceguard",
-      "desc": "When a Sinner becomes Staggered, their Attack Type Resist. is fixed to 0.5 while Staggered (once per Encounter; excluding forced Staggers)\n- If the said Sinner is an \"H Corp.\" Identity, heal 50% HP\n- Immediately recovering from Stagger does not count toward the limit of this effect's activation\n\n[Heishou Pack - Wu Branch Adept Yi Sang Exclusive Effect]\nTurn Start: Gain 3 [BreakthroughHorse]\n\nIf this unit's Speed is faster than the Skill's targeted unit, \"Cavalry's Vanguard Charge\" and \"Obsidian Stormrider's Crescent Decapitator\" gain +2 Coin Power",
+      "name": "Protezione Facciale Nera",
+      "desc": "Quando un Peccatore viene Stordito, le sue Resistenze ai Tipi di Attacco è fisso a 0.5 finché è Stordito (una volta per Incontro; esclusi Stordimenti forzati)\n- Se tale Peccatore è un'Identità dell'\"H Corp.\", recupera 50% HP\n- La ripresa immediata dallo Stordimento non viene sommata per il limite dell'attivazione di questo effetto\n\n[Effetto Esclusivo per Branco Heishou - Eccelso del Ramo Wu Yi Sang]\nInizio Turno: Ottieni 3 [BreakthroughHorse]\n\nSe la Velocità di questa unità è maggiore rispetto a quella dell'unità bersagliata dall'Abilità, \"Carica della Cavalleria di Avanguardia\" e \"Decapitazione a Mezzaluna  del Falcatempesta d'Ossidiana\" ottengono +2 Potere Moneta",
       "simpleDesc": [
         {
           "abilityID": 9310,
-          "simpleDesc": "Fix Attack Type Resist. to 0.5 while Staggered"
+          "simpleDesc": "Fissa le Resistenza ai Tipi d'Attacco a 0.5 durante lo Stordimento"
         },
         {
           "abilityID": 93101,
-          "simpleDesc": "Gain [BreakthroughHorse] and Coin Power"
+          "simpleDesc": "Ottieni [BreakthroughHorse] e Potere Moneta"
         }
       ]
     },
     {
       "id": 9311,
-      "name": "Snakeskin Scarf",
-      "desc": "Attack End: If the enemy has any type of Deathrite, activate the following effects (2 times per turn)\n- Inflict +3 [Burst] Count on target\n- Gain 5 [Breath] Potency and +2 [Breath] Count\n\nWhen [BurstPoison] triggers [Burst] damage on an enemy, deal additional Envy damage equal to that damage\n\n[Heishou Pack - Si Branch Identity Exclusive Effect]\nTurn Start: Gain 1 [CriticalDamageUp] for every [SnakeStance] on self\n\nWhen Heishou Pack - Si Branch Rodion uses \"Serpent's Mortal Flurry\", Heishou Pack - Si Branch Gregor uses \"Serpentshear Puncturing Arm\", or Heishou Pack - Si Branch Adept Meursault uses \"Garroting Serpentcoil\" or \"Headserpent's Mortal Flurry\", inflict [BurstPoison] on the main target\n\nWhen using Skill 3 against a target that has [BurstPoison], Final Power +(5 / # of Coins) (min 1, rounded down; including empowered Skills)",
+      "name": "Sciarpa Pitonata",
+      "desc": "Fine Attacco: Se il nemico ha un qualsiasi tipo di Anatema, si attivano i seguenti effetti (2 volte per turno)\n- Infliggi +3 Conteggio [Burst] al bersaglio\n- Ottieni 5 Potenza [Breath] +2 Conteggio [Breath]\n\nQuando [BurstPoison] attiva il danno da [Burst] su un nemico, infliggi un ulteriore danno Invidia pari a quel danno\n\n[Effetto Esclusivo per le Identità del Branco Heishou - Ramo Si]\nInizio Turno: Ottieni 1 [CriticalDamageUp] per ciascun [SnakeStance] su di sé\n\nQuando Branco Heishou - Ramo Si Rodion usa \"Raffica Mortale del Serpente\", Branco Heishou - Ramo Si Gregor usa \"Braccio Perforante Serpentagliente\" o Branco Heishou - Eccelso del Ramo Si Meursault usa \"Garroting Serpentcoil\" o \"Headserpent's Mortal Flurry\", infliggi [BurstPoison] sul bersaglio principale\n\nQuando usi l'Abilità 3 contro un bersaglio che ha [BurstPoison], Potere Finale +(5 / n° di Monete) (min 1, arrotondato per difetto; incluse le Abilità potenziate)",
       "simpleDesc": [
         {
           "abilityID": 9311,
-          "simpleDesc": "Inflict [Burst] Count on target; gain [Breath]"
+          "simpleDesc": "Infliggi Conteggio [Burst] sul bersaglio; ottieni [Breath]"
         },
         {
           "abilityID": 93111,
-          "simpleDesc": "Deal Envy damage equal to [BurstPoison] damage"
+          "simpleDesc": "Infliggi danno Invidia pari al danno [BurstPoison]"
         },
         {
           "abilityID": 93112,
-          "simpleDesc": "Gain [CriticalDamageUp]"
+          "simpleDesc": "Ottieni [CriticalDamageUp]"
         },
         {
           "abilityID": 93113,
-          "simpleDesc": "Inflict [BurstPoison]"
+          "simpleDesc": "Infliggi [BurstPoison]"
         },
         {
           "abilityID": 93114,
-          "simpleDesc": "Skill 3 gains Final Power"
+          "simpleDesc": "L'Abilità 3 ottiene Potere Finale"
         }
       ]
     },
     {
       "id": 9312,
-      "name": "Bottle of Clear Wine",
-      "desc": "When an Identity with an Attack Skill that applies or gains [Breath] Potency or [Breath] Count hits Critically, gain 1 [CriticalDamageUp] next turn (once per turn per Identity)\n- If the Skill inflicts [Burst] Potency or [Burst] Count, gain 2 [CriticalDamageUp] instead\n\n[<noparse>Night Drifter of the Drunken Palm</noparse> Sinclair Exclusive Effect]\nUpon entering the Encounter for the first time, gain 1 [DrunkAwakeningAlly] (once per Encounter)\n\nIf this unit has 4+ [SipOfAlcoholAlly], take -20% damage\n\nBase Attack Skills used against enemies that have 15+ [Burst] Potency gain +(8 / # of Coints) Final Power (min 1, rounded down)",
+      "name": "Bottiglia di Vino Bianco",
+      "desc": "Quando un'Identità con Abilità Attacco che applica o fa ottenere Potenza [Breath] o Conteggio [Breath] Colpisce con Critico, ottiene 1 [CriticalDamageUp] nel turno successivo (una volta per turno per Identità)\n- Se l'Abilità infligge Potenza [Burst] o Conteggio [Burst], ottiene invece 2 [CriticalDamageUp]\n\n[Effetto Esclusivo per <noparse>Vagabondo Notturno del Palmo Ubriaco</noparse> Sinclair]\nQuando entri per la prima volta nell'Incontro, ottieni 1 [DrunkAwakeningAlly] (una volta per Incontro)\n\nSe questa unità ha 4+ [SipOfAlcoholAlly], subisci -20% di danno\n\nLe Abilità Attacco Base utilizzate contro i nemici con 15+ Potenza [Burst] ottengono +(8 / n° di Monete) Potere Finale (min 1, arrotondato per difetto)",
       "simpleDesc": [
         {
           "abilityID": 9312,
-          "simpleDesc": "Gain [CriticalDamageUp] next turn"
+          "simpleDesc": "Ottieni [CriticalDamageUp] nel turno dopo"
         },
         {
           "abilityID": 93121,
-          "simpleDesc": "Gain [DrunkAwakeningAlly]"
+          "simpleDesc": "Ottieni [DrunkAwakeningAlly]"
         },
         {
           "abilityID": 93122,
-          "simpleDesc": "Take less damage"
+          "simpleDesc": "Subisci meno danni"
         },
         {
           "abilityID": 93123,
-          "simpleDesc": "Base Skills gain Final Power"
+          "simpleDesc": "Le Abilità Base ottengono Potere Finale"
         }
       ]
     },
     {
       "id": 9313,
-      "name": "Seven Association Badge",
-      "desc": "Clash Start: If the enemy has 40+/60+/80+ [Burst] Potency, the said enemy loses 1/2/3 Clash Power (in Focused Encounters, the Part)\n\n[Seven Association Identity Exclusive Effect]\nReplace the above effect with the following:\n- Clash Start: If the enemy has 20+/30+/40+ [Burst] Potency, the said enemy loses 3/4/5 Clash Power (in Focused Encounters, the Part)\n\nIf there are 2+/3+/4+ Seven Association Identities, their Base Attack Skills gain the following effects for this Encounter (excluding Backup Units):\n- 2+: Deal +70% damage to enemies with a Fatal Attack Type or Affinity Resist.\n- 3+: Before Attack: If the main target has 7+ [Burst] Potency, the said Skill gains Final Power +2\n- 4+: Before Attack: If the main target has 7+ [Burst] Count, the said Skill gains Coin Power +2",
+      "name": "Distintivo dell'Associazione Seven",
+      "desc": "Inizio Scontro: Se il nemico ha 40+/60+/80+ Potenza [Burst], tale nemico perde 1/2/3 Potere Scontro (negli Incontri Mirati, la Parte)\n\n[Effetto Esclusivo per le Identità dell'Associazione Seven]\nSostituisci l'effetto sopraccitato col seguente:\n- Inizio Scontro: Se il nemico ha 20+/30+/40+ Potenza [Burst], tale nemico perde 3/4/5 Potere Scontro (negli Incontri Mirati, la Parte)\n\nSe ci sono 2+/3+/4+ Identità dell'Associazione Seven, le loro Abilità Attacco Base ottengono i seguenti effetti per questo Incontro (escluse le Unità di Riserva):\n- 2+: Infliggi +70% di danno contro i nemici con Resistenza Fatale al Tipo di Attacco o all'Affinità dell'Abilità corrente\n- 3+: Prima di Attaccare: Se il bersaglio principale ha 7+ Potenza [Burst], tale Abilità ottiene Potere Finale +2\n- 4+: Prima di Attaccare: Se il bersaglio principale ha 7+ Conteggio [Burst], tale Abilità ottiene Potere Moneta +2",
       "simpleDesc": [
         {
           "abilityID": 9313,
-          "simpleDesc": "Enemy loses Clash Power"
+          "simpleDesc": "Il nemico perde Potere Scontro"
         },
         {
           "abilityID": 93131,
-          "simpleDesc": "Deal more damage to enemies with Fatal Resist."
+          "simpleDesc": "Infliggi più danno ai nemici con Resistenza Fatale"
         },
         {
           "abilityID": 93132,
-          "simpleDesc": "Gain Final Power and Coin Power"
+          "simpleDesc": "Ottieni Potere Finale e Potere Moneta"
         }
       ]
     }

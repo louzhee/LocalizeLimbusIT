@@ -186,104 +186,104 @@
     },
     {
       "id": 9303,
-      "name": "Inverted Scale: Flower-burying Wedge",
-      "desc": "[Effects apply only to #1 Deployed Identity]\nEncounter Start: Gain 1 [YesDragonGift]\n\nDeal +1% damage for every 1% missing HP on self\n\nWhen this Identity takes damage that brings its HP down to 0, the damage does not reduce its HP below 1 for the turn, it recovers from Staggers due to damage, and gains Shield equal to 50% of its max HP (once per Encounter; excluding forced Staggers)\n- Shield gained from this effect does not expire at Turn End\n- When this effect activates, [YesDragonGift] expires\n\nTurn Start: If the affected Identity is The Lord of Hongyuan Hong Lu, apply 1 [YesDragonHostility] (once per turn)\n\nWhen an Identity that has [YesDragonHostility] is hit by an enemy, [YesDragonHostility] expires; then, all ally Skills gain Final Power +2 and deal +20% damage for the rest of the turn",
+      "name": "Scaglie Invertite: Lancia Tumula-fiori",
+      "desc": "[Gli effetti si applicano solo alla 1° Identità Schierata]\nInizio Incontro: Ottieni 1 [YesDragonGift]\n\nInfliggi +1% di danno per ogni 1% di PV mancanti su di sé\n\nQuando questa Identità subisce un danno che porterebbe i propri PV a 0, il danno non riduce i PV sotto l'1 per il turno, si riprende dallo Stordimento causato da danni e ottiene Scudo pari al 50% dei propri PV Max (una volta per Incontro; escluso Stordimento forzato)\n- Lo Scudo ottenuto da questo effetto non termina a Fine Turno\n- Quando viene attivato questo effetto, [YesDragonGift] termina\n\nInizio Turno: Se l'Identità affetta è Il Lord di Hongyuan Hong Lu, applica 1 [YesDragonHostility] (una volta per turno)\n\nQuando un'Identità con [YesDragonHostility] viene colpita da un nemico, [YesDragonHostility] termina; dopo, tutte le Abilità alleate ottengono Potere Finale +2 e infliggono +20% di danno per il resto del turno",
       "simpleDesc": [
         {
           "abilityID": 9303,
-          "simpleDesc": "Gain [YesDragonGift]"
+          "simpleDesc": "Ottieni [YesDragonGift]"
         },
         {
           "abilityID": 93031,
-          "simpleDesc": "Deal more damage based on missing HP on self"
+          "simpleDesc": "Infliggi più danni in base ai PV mancanti su di séDeal more damage based on missing HP on self"
         },
         {
           "abilityID": 93032,
-          "simpleDesc": "HP does not drop below 1; gain Shield"
+          "simpleDesc": "I PV non scendono sotto l'1; ottieni Scudo"
         },
         {
           "abilityID": 93033,
-          "simpleDesc": "The Lord of Hongyuan Hong Lu gains [YesDragonHostility]"
+          "simpleDesc": "Il Lord di Hongyuan Hong Lu ottiene [YesDragonHostility]"
         },
         {
           "abilityID": 93034,
-          "simpleDesc": "All allied Skills gain Final Power and deal more damage"
+          "simpleDesc": "Tutte le Abilità alleate ottengono Potere Finale e infliggono più danni"
         }
       ]
     },
     {
       "id": 9304,
-      "name": "Safety Scissors",
-      "desc": "When the ally with the earliest Deployment Order at Turn Start cracks its Coin in a Clash, the Skill gains Clash Power +2 for every broken Coin (max 10)\n\nThe ally with the earliest Deployment Order at Turn Start: At Cracked Unbreakable Coin Attack Start, Final Power +2 and deal +50% damage",
+      "name": "Forbici dalla Punta Arrotondata",
+      "desc": "Quando l'alleato Schierato per Prima a Inizio Turno rompe una delle sue Monete in uno Scontro, l'Abilità ottiene Potere Scontro +2 per ciascuna Moneta infranta (max 10)\n\nL'alleato Schierato per Prima a Inizio Turno: Per Moneta Infrangibile Rotta, Potere Finale +2 e infligge +50% di danno",
       "simpleDesc": [
         {
           "abilityID": 9304,
-          "simpleDesc": "Gain Clash Power based on broken Coins"
+          "simpleDesc": "Ottieni Potere Scontro in base alle Monete infrante"
         },
         {
           "abilityID": 93041,
-          "simpleDesc": "Cracked Unbreakable Coins gain Final Power and deal more damage"
+          "simpleDesc": "Le Monete Infrangibili Rotte ottengono Potere Finale e infliggono più danno"
         }
       ]
     },
     {
       "id": 9305,
-      "name": "Unladen Katanakake",
-      "desc": "Turn Start: Activates when there are 5 or more \"The House of Spiders\" Identities (counts all Identities in the Team)\n\nAllies deal +20% Slash damage\n\n\"The House of Spiders\" units:\n- Skill 1 Clash Power +1\n- Skill 2 Base Power +1\n- Skill 3 Coin Power +(3 / # of Coins) (min 1, rounded down)\n\n[The House of Spiders: Apprentice exclusive effects]\nWhen an Apprentice's Nursefather is in the Team: Skill 3 gains Final Power +2 and deals +20% damage (activates even when the Nursefather is defeated; excluding E.G.O Skills)\n\n[The House of Spiders: Nursefather exclusive effects]\nWhen a Nursefather's Apprentice is in the Team: Skill 3 deals +40% damage (activates even when the Apprentice is defeated; excluding E.G.O Skills)\n\n[Blade of the House of Spiders Ryōshū exclusive effects]\nIf there are no surviving allies, Skills deal +40% damage\nOn final Coin Hit using Rend Space - Echoshear [空間斬 - 殘], deal Slash damage equal to 40% of the Coin's final damage",
+      "name": "Katanakake Vuota",
+      "desc": "Inizio Turno: Si attiva quando ci sono 5 o o più Identità del \"Nido dei Ragni\" (contano tutte le Identità in Squadra)\n\nGli alleati infliggono +20% di danno Tagliente\n\nUnità del \"Nido dei Ragni\":\n- Potere Scontro +1 per Abilità 1\n- Potere Base +1 per Abilità 2\n- Potere Moneta +(3 / n° di Monete) per Abilità 3 (min 1, arrotondato per difetto)\n\n[Effetti esclusivi per Il Nido dei Ragni: Apprendisti]\nQuando l'Apprendista di un Precettore è presente in Squadra: L'Abilità 3 ottiene Potere Finale +2 e infligge +20% di danno (si attiva anche quando il Precettore è sconfitto; escluse le Abilità E.G.O)\n\n[Effetti esclusivi per Il Nido dei Ragni: Precettori]\nQuando l'Apprendista di un Precettore è presente in Squadra: L'Abilità 3 infligge +40% di danno (si attiva anche quando l'Appendista è sconfitto; escluse le Abilità E.G.O)\n\n[Effetti esclusivi per La Lama del Nido dei Ragni: Ryōshū]\nSe non ci sono degli alleati sopravvissuti, le Abilità infliggono +40% di danno\nPer Colpo nell'ultima Monita tramite Lacera lo Spazio - Echeggiante [空間斬 - 殘], infliggi danni Taglienti pari al 40% del danno finale della Moneta",
       "simpleDesc": [
         {
           "abilityID": 9305,
-          "simpleDesc": "Allies deal more Slash damage"
+          "simpleDesc": "Gli alleati infliggono più danni Taglienti"
         },
         {
           "abilityID": 93051,
-          "simpleDesc": "Skills 1, 2, and 3 gain Power"
+          "simpleDesc": "Le Abilità 1, 2 e 3 ottengono Potere"
         },
         {
           "abilityID": 93055,
-          "simpleDesc": "Skill 3 gains Final Power and deals more damage"
+          "simpleDesc": "L'Abilità 3 ottiene Potere Finale e infligge più danni"
         },
         {
           "abilityID": 93052,
-          "simpleDesc": "Skill 3 deals more damage"
+          "simpleDesc": "L'Abilità 3 infligge più danni"
         },
         {
           "abilityID": 93053,
-          "simpleDesc": "Skills deal more damage"
+          "simpleDesc": "L'Abilità 3 infligge più danni"
         },
         {
           "abilityID": 93054,
-          "simpleDesc": "Deal Slash damage based on final damage"
+          "simpleDesc": "Infliggi danno Tagliente in base al danno finale"
         }
       ]
     },
     {
       "id": 9306,
-      "name": "RandomizedCyclicalRewardApparatus",
-      "desc": "Turn Start: Gain (Current Turn Count + Floor Count) [RailWayTwoGift]\n- [RailWayTwoGift] randomly gives one of the following effects (max 15 times):\n  · Deal +10% Wrath damage\n  · Deal +10% Lust damage\n  · Deal +10% Sloth damage\n  · Deal +10% Gluttony damage\n  · Deal +10% Gloom damage\n  · Deal +10% Pride damage\n  · Deal +10% Envy damage",
+      "name": "MacchinaCiclicaAPremiCasuali",
+      "desc": "Inizio Turno: Ottieni (Numero del Turno Corrente + Numero del Piano) [RailWayTwoGift]\n- [RailWayTwoGift] applica casualmente uno dei seguenti effetti (max 15 volte):\n  · Infliggi +10% di danno Ira\n  · Infliggi +10% di danno Lussuria\n  · Infliggi +10% di danno Accidia\n  · Infliggi +10% di danno Gola\n  · Infliggi +10% di danno Tristezza\n  · Infliggi +10% di danno Superbia\n  · Infliggi +10% di danno Invidia",
       "simpleDesc": [
         {
           "abilityID": 9306,
-          "simpleDesc": "Gain [RailWayTwoGift]"
+          "simpleDesc": "Ottieni [RailWayTwoGift]"
         }
       ]
     },
     {
       "id": 9307,
-      "name": "The Egg of an Abnormality that Scattered Pink Petals",
-      "desc": "When the ally with the earliest Deployment Order hits an enemy, if no target has [AlriuneGift], inflict [AlriuneGift] on the target of the said attack (once per turn; in Focused Encounters, the Part)\n- The said ally's Base Attack Skills gain Final Power +1 and deal +10% damage against targets that have [AlriuneGift]\n- When a target that has [AlriuneGift] is defeated, remove [AlriuneGift] and deal 1~500 Gluttony damage 3 times to 1 random enemy (once per turn; in Focused Encounters, also activates when the Part is destroyed or severed)",
+      "name": "L'Uovo dell'Anormalità che Sparse Petali Rosa",
+      "desc": "Quando l'alleato Schierato per Prima colpisce un nemico, se non ci sono bersagli con [AlriuneGift], infliggi [AlriuneGift] al bersaglio di quell'attacco (una volta per turno; negli Incontri Mirati, la Parte)\n- Le Abilità Attacco Base di tale alleato ottengono Potere Finale +1 e infliggono +10% di danno contro i bersagli che hanno [AlriuneGift]\n- Quando un bersagli con [AlriuneGift] viene sconfitto, rimuovi [AlriuneGift] e infliggi 3 volte 1~500 di danni Gola a un nemico casuale (una volta per turno; negli Incontri Mirati, si attiva anche quando la Parte viene distrutta o separata)",
       "simpleDesc": [
         {
           "abilityID": 9307,
-          "simpleDesc": "Inflict [AlriuneGift]"
+          "simpleDesc": "Infliggi [AlriuneGift]"
         },
         {
           "abilityID": 93071,
-          "simpleDesc": "Gain Final Power and deal more damage"
+          "simpleDesc": "Ottieni Potere Finale e infliggi più danni"
         },
         {
           "abilityID": 93072,
-          "simpleDesc": "Deal Gluttony damage to a random enemy"
+          "simpleDesc": "Infliggi danni Gola a un nemico casuale"
         }
       ]
     }

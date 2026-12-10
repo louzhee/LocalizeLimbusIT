@@ -2280,7 +2280,7 @@
     {
       "id": 9084,
       "name": "Effigie Antica",
-      "desc": "Inizio Turno: seleziona uno degli alleati con Velocità maggiore e applica a loro 5 [Agility] nel turno successivo.\n\nInizio Turno successivo: seleziona uno degli altri alleati con Velocità maggiore (alleati senza l'effetto di Effigie Antica) e riapplica l'effetto del Dono su di loro. (l'effetto scade se non ci sono altri alleati da selezionare)\n\nA 10+ Velocità, l'alleato ottiene (differenza di Velocità con il bersaglio / 2) Livello Offensivo (max 5; arrotondato per difetto)",
+      "desc": "Inizio Turno: seleziona uno degli alleati con Velocità maggiore e applica a loro 5 [Agility] nel turno successivo.\n\nInizio Turno successivo: seleziona uno degli altri alleati con Velocità maggiore (alleati senza l'effetto di Effigie Antica) e riapplica l'effetto del Dono su di loro. (l'effetto termina se non ci sono altri alleati da selezionare)\n\nA 10+ Velocità, l'alleato ottiene (differenza di Velocità con il bersaglio / 2) Livello Offensivo (max 5; arrotondato per difetto)",
       "simpleDesc": [
         {
           "abilityID": 9084,
@@ -2295,7 +2295,7 @@
     {
       "id": 9085,
       "name": "Accordo di Non Divulgazione",
-      "desc": "Inizio Turno: Un alleato casuale infligge +10% di danno e ottiene Scudo pari al 49% dei PV max (fino a quando l'effetto di Accordo di Non Divulgazione non scade).\n\nL'alleato infligge ulteriormente +10% di danno ogni volta che colpisce con un'Abilità e infligge danni ai PV di un nemico (max +40% danni).\n\nSe l'alleato subisce dei danni ai PV, l'effetto del Dono scade.\nAll'Inizio del prossimo Turno, applica lo stesso effetto del Dono ad un altro alleato casuale.\n(il potenziamento danni accumulato si mantiene; l'effetto scade se non ci sono altri alleati da selezionare)",
+      "desc": "Inizio Turno: Un alleato casuale infligge +10% di danno e ottiene Scudo pari al 49% dei PV max (fino a quando l'effetto di Accordo di Non Divulgazione non termina).\n\nL'alleato infligge ulteriormente +10% di danno ogni volta che colpisce con un'Abilità e infligge danni ai PV di un nemico (max +40% danni).\n\nSe l'alleato subisce dei danni ai PV, l'effetto del Dono viene terminato.\nAll'Inizio del prossimo Turno, applica lo stesso effetto del Dono ad un altro alleato casuale.\n(il potenziamento danni accumulato si mantiene; l'effetto viene terminato se non ci sono altri alleati da selezionare)",
       "simpleDesc": [
         {
           "abilityID": 9085,
