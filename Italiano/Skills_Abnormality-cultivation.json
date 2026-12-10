@@ -223,7 +223,7 @@
         {
           "level": 1,
           "name": "Non Ti Farò Passare...!",
-          "desc": "Dà priorità al bersaglio con meno Potenza [Vibration]\n[WhenUse] Se il bersaglio non ha [Vibration], Potere Base -5\n[BeforeAttack] Se il bersaglio non ha [Vibration], infligge -90% danni\n[DefeatDuel] Potere Base -4\n[DefeatDuel] Il danno inflitto da quest'Abilità non può Stordire il bersaglio",
+          "desc": "Dà priorità al bersaglio con meno Potenza [Vibration]\n[WhenUse] Se il bersaglio non ha [Vibration], Potere Base -5\n[WhenUse] Potere Base +1 per ogni 2 [Vibration] sul bersaglio (max 5)\n[BeforeAttack] Se il bersaglio non ha [Vibration], infligge -90% danni\n[DefeatDuel] Potere Base -4\n[DefeatDuel] Il danno inflitto da quest'Abilità non può Stordire il bersaglio",
           "coinlist": [
             {
               "coindescs": [
@@ -274,7 +274,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Laceravuoto del Destriero Pazzo",
+          "name": "Laceravuoto del Destriero Matto",
           "desc": "Infligge +1% danni per ogni 1% dei PV mancanti su di sé (max 80%)\n[BeforeAttack] A 50% o meno PV, Portata Attacco +2\n[BeforeAttack] Se questa unità non ha [LegStrengthHorse], infligge +120% danni; ottiene poi 2 [Vulnerable] nel turno successivo\n[DefeatDuel] Potere Base -12\n[DefeatDuel] Infligge -80% danni; Il danno inflitto da quest'Abilità non può Stordire il bersaglio",
           "coinlist": [
             {
@@ -390,7 +390,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Waterfall (落酒)",
+          "name": "Cascata (落酒)",
           "desc": "[WhenUse] Se il bersaglio ha 5+ [Laceration], Potere Moneta +1\n[WhenUse] Potere Base +1 per ogni [DrunkBlood] sul bersaglio (max 2)\n[WinDuel] Ottiene 1 [SipOfAlcoholJin]\n[DefeatDuel] Lose 2 [SipOfAlcoholJin]",
           "coinlist": [
             {
@@ -471,7 +471,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "True Decapitation Deathblow (眞鎭終斬)",
+          "name": "Decapitazione Letale Sicura (眞鎭終斬)",
           "desc": "[WhenUse] Potere Moneta +5 per ogni 6 [Laceration] sul bersaglio (max 10)\n[WhenUse] Se il bersaglio ha [DrunkBlood], converte ogni Moneta [SuperCoin]\n[DefeatDuel] Infligge -80% danni; Il danno inflitto da quest'Abilità non può Stordire il bersaglio",
           "coinlist": [
             {
@@ -538,7 +538,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Ultimate True Decapitation Deathblow (眞-眞鎭終斬)",
+          "name": "Decapitazione Letale Sicura Perfezionata  (眞-眞鎭終斬)",
           "desc": "Dà priorità a Jia Xichun\n[CantChangeTarget]\n[WhenUse] Se la Velocità di questa unità è maggiore di quella del bersaglio, Potere Moneta +1\n[WhenUse] Ottiene 1 [AttackUp] e 1 [Agility] nel turno successivo per ogni [SipOfAlcoholJin] su di sé (max 3)\n[WinDuel] Portata Attacco +7",
           "coinlist": [
             {
@@ -569,7 +569,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunken Decapitation Bladefall (落醉斬)",
+          "name": "Decapitazione Ubriaca della Lama (落醉斬)",
           "desc": "[WhenUse] Potere Base +1 per ogni 5 [Breath] on self (max 2)\n[WhenUse] Se la Velocità di questa unità è maggiore di quella del bersaglio, Potere Moneta +1",
           "coinlist": [
             {
@@ -610,7 +610,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "True Decapitation Deathblow",
+          "name": "Decapitazione Letale Sicura",
           "desc": "[StartBattle] Questa unità non può morire fino alla fine di quest'Abilità.\n[WhenUse] Ottiene 10 [AttackUp]\n[WhenUse] Ottiene 5 [Enhancement]\n[WhenUse] Ottiene 10 [AttackDmgUp]\n[DefeatDuel] Infligge -80% danni; Il danno inflitto da quest'Abilità non può Stordire il bersaglio",
           "coinlist": [
             {
@@ -801,7 +801,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Spirit Talisman School - Vilerage",
+          "name": "Scuola del Talismano Spirituale - Furia",
           "desc": "[WhenUse] Potere Finale +1 per ogni 4 [Burst] sul bersaglio (max 4)\n[DefeatDuel] Deal -50% damage and damage dealt by this Skill cannot Stagger the target",
           "coinlist": [
             {
