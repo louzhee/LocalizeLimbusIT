@@ -1479,7 +1479,7 @@
     {
       "id": "KnowledgeTraining",
       "name": "Erudizione",
-      "desc": "- Valore Massimo: 6\n- Quando scarta un'Abilità, ottiene il (Erudizione x 1.5)% di PV massimi di quest'unità come scudo (1 volta per turno)\n- Se quest'unità scarta un'Abilità mentre ha 2+ Conoscenza, ottiene 1 Potere Scontro (1 volta per turno)\n- Ridotto di 1 quando subisce danni ai PV dopo essere stato colpito da un'Abilità Offensiva nemica\n- Scade se l'unità viene Stordita",
+      "desc": "- Valore Massimo: 6\n- Quando scarta un'Abilità, ottiene il (Erudizione x 1.5)% di PV massimi di quest'unità come scudo (1 volta per turno)\n- Se quest'unità scarta un'Abilità mentre ha 2+ Conoscenza, ottiene 1 Potere Scontro (1 volta per turno)\n- Ridotto di 1 quando subisce danni ai PV dopo essere stato colpito da un'Abilità Offensiva nemica\n- Termina se l'unità viene Stordita",
       "summary": ""
     },
     {
@@ -1676,7 +1676,7 @@
     {
       "id": "FestivalFeverRodion",
       "name": "Febbre Festiva",
-      "desc": "- Valore Massimo: 10\n- Scade a Fine Turno\n- Contro bersagli con Sanguinamento: infligge +1.5% danni aggiuntivi per ogni Stack\n- Le Abilità che consumano o fanno ottenere Emofagia infliggono invece +3% danni per ogni Stack",
+      "desc": "- Valore Massimo: 10\n- Termina a Fine Turno\n- Contro bersagli con Sanguinamento: infligge +1.5% danni aggiuntivi per ogni Stack\n- Le Abilità che consumano o fanno ottenere Emofagia infliggono invece +3% danni per ogni Stack",
       "summary": "",
       "undefined": "-"
     },
@@ -1703,7 +1703,7 @@
     {
       "id": "SwirlingBloodPersonality",
       "name": "Sangue Vorticoso【Bramasangue】",
-      "desc": "- Stack Max: 50\n-  Finchè quest'effetto è attivo, tutt i danni da Sanguinamento subiti dallo Scudo PV vengono convertiti in Emofagia.\n- Ottiene uno scudo PV pari alle Stack nel momento in cui viene applicato\n-Scade a Fine Turno",
+      "desc": "- Stack Max: 50\n- Finchè quest'effetto è attivo, tutt i danni da Sanguinamento subiti dallo Scudo PV vengono convertiti in Emofagia.\n- Ottiene uno scudo PV pari alle Stack nel momento in cui viene applicato\n- Termina a Fine Turno",
       "summary": ""
     },
     {
@@ -1869,7 +1869,7 @@
     {
       "id": "ReleaseBreath",
       "name": "Espirazione Superficiale",
-      "desc": "- Valore Massimo: 1\n- A 20+ Potenza Equilibrio, ottiene +1 Stack quando questa unità ottiene Potenza o Conteggio Equilibrio\n- Scade a Fine Turno"
+      "desc": "- Valore Massimo: 1\n- A 20+ Potenza Equilibrio, ottiene +1 Stack quando questa unità ottiene Potenza o Conteggio Equilibrio\n- Termina a Fine Turno"
     },
     {
       "id": "FirePunchFuel",
@@ -1909,7 +1909,7 @@
     {
       "id": "RetaliationBookFamily",
       "name": "Marchio della Vendetta Fraterno",
-      "desc": "- Stack Max: 1\n-  Scade a Fine Turno\n- Tutte le unità trattano questo bersaglio come se avessero il proprio Marchio della Vendetta",
+      "desc": "- Stack Max: 1\n- Termina a Fine Turno\n- Tutte le unità trattano questo bersaglio come se avessero il proprio Marchio della Vendetta",
       "summary": "",
       "undefined": "-"
     },
@@ -1958,7 +1958,7 @@
     {
       "id": "SupportProtect",
       "name": "Difesa di Supporto",
-      "desc": "- Stack Max: 3\n- Quando un alleato sta per subire un Attacco Incontrastato da parte di un nemico, consuma 1 Stack per reindirizzare il bersaglio del nemico su di sé; Infine esegue l'Abilità esclusiva che viene attivata per Difesa di Supporto\n- Quando sono presenti più alleati con Stack di Difesa di Supporto, la priorità di attivazione più alta viene assegnata all'alleato con il maggior numero di Stack\n- Non viene attivata per gli alleati che utilizzano un'Abilità Difensiva\n- Scade a Fine Turno",
+      "desc": "- Stack Max: 3\n- Quando un alleato sta per subire un Attacco Incontrastato da parte di un nemico, consuma 1 Stack per reindirizzare il bersaglio del nemico su di sé; Infine esegue l'Abilità esclusiva che viene attivata per Difesa di Supporto\n- Quando sono presenti più alleati con Stack di Difesa di Supporto, la priorità di attivazione più alta viene assegnata all'alleato con il maggior numero di Stack\n- Non viene attivata per gli alleati che utilizzano un'Abilità Difensiva\n- Termina a Fine Turno",
       "summary": "",
       "undefined": "-"
     },
@@ -1986,7 +1986,7 @@
     {
       "id": "EntangledCurseTalisman",
       "name": "Talismano Maledetto Contorto",
-      "desc": "- Stack Max: 10\n- Scade a Fine Turno\n- A 10+ Stack, quando subisce 30+ danni da un'Abilità: ottiene +1 Conteggio Lacerazione; Subisce danni da Gola pari alla potenza Lacerazione su questa unità(1 volta per turno)\n- Quando questo effetto scade, ottiene (Stack / 4) Livello Offensivo Diminuito il turno successivo (massimo 2)\n※ Non può ottenere altre Stack di questo effetto quando è già attivo",
+      "desc": "- Stack Max: 10\n- Termina a Fine Turno\n- A 10+ Stack, quando subisce 30+ danni da un'Abilità: ottiene +1 Conteggio Lacerazione; Subisce danni da Gola pari alla potenza Lacerazione su questa unità(1 volta per turno)\n- Quando questo effetto scade, ottiene (Stack / 4) Livello Offensivo Diminuito il turno successivo (massimo 2)\n※ Non può ottenere altre Stack di questo effetto quando è già attivo",
       "summary": "",
       "undefined": "-"
     },
@@ -2000,7 +2000,7 @@
     {
       "id": "DragonLance",
       "name": "Lancia Tumula-Fiori [埋花櫼]",
-      "desc": "Stack Base: 0\nStack Max: 3\n- Tutte le Monete dell'Abilità Base più a sinistra sull Pannello di Controllo diventano Monete Infrangibili\n- A Inizio Turno: ottiene due 2 Livello Offensivo Aumentato e 2 Livello Difensivo Aumentato per ogni stack\n- A Inizio Turno: a 3+ Stack, ottiene 1 Sangue Impuro (1 volta per Incontro)\n- A Fine Turno: ottiene 1 Stack\n※ Non può aumentare le Stack di questo effetto in nessun modo oltre al suddetto \n- Scade alla morte o alla Ritirata\n\n- Quando questa unità subisce un danno che porta i suoi PV a 0: al posto di portare i PV di questa unità sotto 1, Stordirla o Sconfiggerla, usa l'Abilità 'Lacrime del Sangue Impuro - La Fine'  alla fine di quello stesso turno. Rimuove Lancia Tumula-Fiori a Fine Turno.\nQuando questa unità subisce un danno che porta i suoi PV a 1 a Fine Turno, usa l'Abilità 'Lacrime del Sangue Impuro - La Fine' in base alla Velocità di questa unità",
+      "desc": "Stack Base: 0\nStack Max: 3\n- Tutte le Monete dell'Abilità Base più a sinistra sull Pannello di Controllo diventano Monete Infrangibili\n- A Inizio Turno: ottiene due 2 Livello Offensivo Aumentato e 2 Livello Difensivo Aumentato per ogni stack\n- A Inizio Turno: a 3+ Stack, ottiene 1 Sangue Impuro (1 volta per Incontro)\n- A Fine Turno: ottiene 1 Stack\n※ Non può aumentare le Stack di questo effetto in nessun modo oltre al suddetto \n- Termina alla morte o alla Ritirata\n\n- Quando questa unità subisce un danno che porta i suoi PV a 0: al posto di portare i PV di questa unità sotto 1, Stordirla o Sconfiggerla, usa l'Abilità 'Lacrime del Sangue Impuro - La Fine'  alla fine di quello stesso turno. Rimuove Lancia Tumula-Fiori a Fine Turno.\nQuando questa unità subisce un danno che porta i suoi PV a 1 a Fine Turno, usa l'Abilità 'Lacrime del Sangue Impuro - La Fine' in base alla Velocità di questa unità",
       "summary": "",
       "undefined": "-"
     },
@@ -2042,7 +2042,7 @@
     {
       "id": "StartXichun",
       "name": "Lancio [始]",
-      "desc": "- Stack Max: 6\n- Numero di turni che questa unità ha passato attiva sul campo\n- Scade alla Ritirata\n- Ottiene 1 Stack a Fine Turno",
+      "desc": "- Stack Max: 6\n- Numero di turni che questa unità ha passato attiva sul campo\n- Termina alla Ritirata\n- Ottiene 1 Stack a Fine Turno",
       "summary": "",
       "undefined": "-"
     },
@@ -2749,7 +2749,7 @@
     {
       "id": "ThatIsRhythm",
       "name": "Ritmo",
-      "desc": "- Stack Max: 5\n- Infligge +2% danni per ogni Stack (max 10%)\n- Livello Offensivo +1 per ogni Stack (max 5)\n- Livello Difensivo -1 per ogni Stack (max -5)\n- Fine Turno: Questo Effetto Scade",
+      "desc": "- Stack Max: 5\n- Infligge +2% danni per ogni Stack (max 10%)\n- Livello Offensivo +1 per ogni Stack (max 5)\n- Livello Difensivo -1 per ogni Stack (max -5)\n- Fine Turno: Questo effetto termina",
       "summary": "",
       "undefined": "-"
     },
@@ -3094,7 +3094,7 @@
     {
       "id": "RetaliationBookSpiderOutis",
       "name": "Libro Della Vendetta [Nido dei Ragni]",
-      "desc": "- Contro le unità che hanno questo effetto, Il Nido dei Ragni: Precettore del Medio Outis e Il Nido dei Ragni: Apprendista del Medio Ishmael recuperano 5 PS Sul Colpo usando un'Abilità (una volta per Abilità, 2 volte per turno)\n- Sul Colpo usando un'Abilità contro Il Nido dei Ragni: Precettore del Medio Outis, ottiene 1  Stack in più di Il Medio - Rancore (una volta per Abilità, 2 volte per turno per ogni Identità)\n-  Sul Colpo usando un'Abilità contro Il Nido dei Ragni: Apprendista del Medio Ishmael, ottiene 1 Stack in più di Il Medio - Rancore (una volta per Abilità, 2 volte per turno per ogni Identità)\n- Scade a Fine Turno",
+      "desc": "- Contro le unità che hanno questo effetto, Il Nido dei Ragni: Precettore del Medio Outis e Il Nido dei Ragni: Apprendista del Medio Ishmael recuperano 5 PS Sul Colpo usando un'Abilità (una volta per Abilità, 2 volte per turno)\n- Sul Colpo usando un'Abilità contro Il Nido dei Ragni: Precettore del Medio Outis, ottiene 1  Stack in più di Il Medio - Rancore (una volta per Abilità, 2 volte per turno per ogni Identità)\n-  Sul Colpo usando un'Abilità contro Il Nido dei Ragni: Apprendista del Medio Ishmael, ottiene 1 Stack in più di Il Medio - Rancore (una volta per Abilità, 2 volte per turno per ogni Identità)\n- Termina a Fine Turno",
       "summary": "",
       "undefined": "-",
       "flavor": ""
@@ -3190,7 +3190,7 @@
     {
       "id": "MatchesPersonality",
       "name": "Ardente",
-      "desc": "- Velocità Min & Max +1\n- La prima Abilità Attacco Base usata in questo turno ottiene Potere Finale +2\n- Subisce 2% danni ai PV Sul Colpo con quell'Abilità (max 10%; questo danno non Stordisce o riduce i PV di questa unità al di sotto di 1)\n- Scade a Fine Turno",
+      "desc": "- Velocità Min & Max +1\n- La prima Abilità Attacco Base usata in questo turno ottiene Potere Finale +2\n- Subisce 2% danni ai PV Sul Colpo con quell'Abilità (max 10%; questo danno non Stordisce o riduce i PV di questa unità al di sotto di 1)\n- Termina a Fine Turno",
       "summary": "",
       "undefined": "-",
       "flavor": ""
@@ -3206,7 +3206,7 @@
     {
       "id": "TiedRopeHonglu",
       "name": "Legato [Hong Lu]",
-      "desc": "- Stack Base: 3\n- Velocita Min & Max -2\n- Subisce +10% Danni da Superbia\n- Scade quando l'unità che lo infligge si Ritira, viene ucciso, o lo infligge su un bersaglio diverso. Rimpiazzato quando Legato da un altra unità\n- Fine Turno: Perde 1 Stack se l'unità che lo infligge non ha colpito questa unità",
+      "desc": "- Stack Base: 3\n- Velocita Min & Max -2\n- Subisce +10% Danni da Superbia\n- Termina quando l'unità che lo infligge si Ritira, viene uccisa o infligge l'effetto su un bersaglio diverso. Rimpiazzato quando Legato da un altra unità\n- Fine Turno: Perde 1 Stack se l'unità che lo infligge non ha colpito questa unità",
       "summary": "",
       "undefined": "-",
       "flavor": ""
@@ -3278,7 +3278,7 @@
     {
       "id": "BongukGiftEnhance",
       "name": "Scherma della Patria - Folgorante",
-      "desc": "- Stack Max: 1\n- Potere Monete Positive +1, infligge +15% danni su Colpo Critico\n- Scade a Fine Turno",
+      "desc": "- Stack Max: 1\n- Potere Monete Positive +1, infligge +15% danni su Colpo Critico\n- Termina a Fine Turno",
       "summary": "",
       "undefined": "-"
     },
@@ -3291,7 +3291,7 @@
     {
       "id": "SeveredTendonAlly",
       "name": "Tendine Reciso",
-      "desc": "- Potere Base -1\n- Scade a Fine Turno\n- Stack Max: 1",
+      "desc": "- Potere Base -1\n- Termina a Fine Turno\n- Stack Max: 1",
       "summary": "Potere Base -1"
     },
     {
@@ -3473,7 +3473,7 @@
     {
       "id": "DianxueHongLu",
       "name": "Colpo al Nervo - Hong Lu",
-      "desc": "- Stack Max: 3\n- L'unità che ha inflitto questo Colpo al Nervo ottiene i seguenti effetti in base alle Stack di Colpo al Nervo sul bersaglio (o sulla Parte bersagliata)\n· 1x Stack: Ottiene Potere Scontro +1\n· 2x Stack: Ottiene Potere Base +1\n· 3x Stack: Ottiene Potere Scontro +1 e Potere Base +1\n- Scade se l'unità che l'ha inflitto infligge questo effetto ad un bersaglio (o Parte) diversa\n- L'effetto viene sostituito quando un'altra unità infligge Colpo al Nervo (le Stacks vengono conservate)",
+      "desc": "- Stack Max: 3\n- L'unità che ha inflitto questo Colpo al Nervo ottiene i seguenti effetti in base alle Stack di Colpo al Nervo sul bersaglio (o sulla Parte bersagliata)\n· 1x Stack: Ottiene Potere Scontro +1\n· 2x Stack: Ottiene Potere Base +1\n· 3x Stack: Ottiene Potere Scontro +1 e Potere Base +1\n- Termina se l'unità che l'ha inflitto infligge questo effetto ad un bersaglio (o Parte) diversa\n- L'effetto viene sostituito quando un'altra unità infligge Colpo al Nervo (le Stacks vengono conservate)",
       "summary": "",
       "undefined": "-"
     },
@@ -3598,7 +3598,7 @@
     {
       "id": "NoirScissorShield",
       "name": "Il Secondo è Benvenuto-snip",
-      "desc": "- Stack Max: 1\n- Livello Offensivo +3, Livello Difensivo +3\n- All'Uso dell'Abilità, recupera 5 PS se questa unità è un'Identità Carica (una volta per turno)\n- Sul Colpo di un'Abilità Base, infligge danno Tagliente pari al 5% del danno finale di ogni Moneta\n- Scade a Fine Turno",
+      "desc": "- Stack Max: 1\n- Livello Offensivo +3, Livello Difensivo +3\n- All'Uso dell'Abilità, recupera 5 PS se questa unità è un'Identità Carica (una volta per turno)\n- Sul Colpo di un'Abilità Base, infligge danno Tagliente pari al 5% del danno finale di ogni Moneta\n- Termina a Fine Turno",
       "summary": "",
       "undefined": "-",
       "flavor": "Un paio di forbici diventa uno attraverso due, e rende due ciò che era uno."
@@ -3682,14 +3682,14 @@
     {
       "id": "Tiphereth_Heads",
       "name": "Aspettativa di Tiphereth",
-      "desc": "- Tutte le Monete Abilità di questa unità hanno il 100% di probabilità di cadere su Testa (questo effetto ha la precedenza su Abilità, Passive e altri effetti di questa unità)\n- Scade a Fine Turno",
+      "desc": "- Tutte le Monete Abilità di questa unità hanno il 100% di probabilità di cadere su Testa (questo effetto ha la precedenza su Abilità, Passive e altri effetti di questa unità)\n- Termina a Fine Turno",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "Tiphereth_Tails",
       "name": "Aspettativa di Tiphereth [Riflesso]",
-      "desc": "- Tutte le Monete Abilità di questa unità hanno il 100% di probabilità di cadere su Coda questo effetto ha la precedenza su Abilità, Passive e altri effetti di questa unità)\n- Scade a Fine Turno",
+      "desc": "- Tutte le Monete Abilità di questa unità hanno il 100% di probabilità di cadere su Coda questo effetto ha la precedenza su Abilità, Passive e altri effetti di questa unità)\n- Termina a Fine Turno",
       "summary": "",
       "undefined": "-"
     },
@@ -3848,7 +3848,7 @@
       "id": "WedgeOffice",
       "name": "Ufficio Cuneo",
       "excludeAutoLink": true,
-      "desc": "- Stack Max: 3\n- Livello Offensivo +1 per ogni Stack\n- Inizio Combattimento: A 3 Stack, ottiene 1 Danno Perforante Aumentato\n- Scade a Fine Turno",
+      "desc": "- Stack Max: 3\n- Livello Offensivo +1 per ogni Stack\n- Inizio Combattimento: A 3 Stack, ottiene 1 Danno Perforante Aumentato\n- Termina a Fine Turno",
       "summary": "",
       "undefined": "-"
     },
