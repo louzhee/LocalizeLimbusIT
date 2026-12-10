@@ -1578,7 +1578,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Braccio Perforante Serpentagliente",
+          "name": "Braccio Perforante Serpentagliente [絶巳捥徹]",
           "desc": "[WhenUse] Potere Moneta +1 per ogni 8 ([Breath] su di sé + [Burst] sul bersaglio) (Max 4)\n- Se questa unità ha [SnakeStance], allora Potere Moneta +1 per ogni 5 ([Breath] su di sé + [Burst] sul bersaglio) (Max 6)\n[WhenUse] Ottiene 3 [SnakeStance]\n[WinDuel] Se il bersaglio ha 5+ [Burst], ottiene 5 [Breath]",
           "coinlist": [
             {
@@ -1604,7 +1604,7 @@
         },
         {
           "level": 4,
-          "name": "Braccio Perforante Serpentagliente",
+          "name": "Braccio Perforante Serpentagliente [絶巳捥徹]",
           "desc": "[WhenUse] Potere Moneta +1 per ogni 8 ([Breath] su di sé + [Burst] sul bersaglio) (Max 4)\n- Se questa unità ha [SnakeStance], allora Potere Moneta +1 per ogni 5 ([Breath] su di sé + [Burst] sul bersaglio) (Max 6)\n[WhenUse] Ottiene 3 [SnakeStance]\n[WinDuel] Se il bersaglio ha 5+ [Burst], ottiene 5 [Breath]",
           "coinlist": [
             {
@@ -1638,7 +1638,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Ribaltamento",
+          "name": "Ribaltamento [反蹴]",
           "desc": "[CanDuelGuard] \n[StartBattle] Ottiene 3 [SnakeStance] il turno successivo",
           "coinlist": [
             {
@@ -1652,7 +1652,7 @@
         },
         {
           "level": 4,
-          "name": "Ribaltamento",
+          "name": "Ribaltamento [反蹴]",
           "desc": "[CanDuelGuard]\n[StartBattle] Ottiene 3 [SnakeStance] il turno successivo\n<style=\"highlight\">[WhenUse] A 10+ Conteggio [Breath], Potere Moneta +1</style>",
           "coinlist": [
             {
@@ -3543,7 +3543,7 @@
         {
           "level": 1,
           "name": "Where the Thread Entwines",
-          "desc": "[CanDuelGuard]\n[SupportAlly]\nIf this Skill targeted an ally, this Skill becomes [CantDuel]\n\n[StartBattle] Gain 2 [RougeGregAutoHeal] (once per turn)\n[StartBattle] Gain +4 [ChargeRougeAlly] Count (2 times per turn)\n[StartBattle] If this Skill targeted an ally, use the \"Tying Up Loose Ends\" Skill on the targeted ally (once per turn)",
+          "desc": "[CanDuelGuard]\n[SupportAlly]\nIf this Skill targeted an ally, this Skill becomes [CantDuel]\n\n[StartBattle] Gain 2 [RougeGregAutoHeal] (once per turn)\n<style=\"highlight\">[StartBattle] Apply +2 [Charge] Count on all allied Identities that have equipped Lust Skills (including this unit; once per turn)</style>\n[StartBattle] Gain +4 [ChargeRougeAlly] Count (2 times per turn)\n[StartBattle] If this Skill targeted an ally, use the \"Tying Up Loose Ends\" Skill on the targeted ally (once per turn)",
           "coinlist": [
             {
               "coindescs": [
