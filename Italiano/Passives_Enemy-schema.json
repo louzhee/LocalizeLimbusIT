@@ -34,7 +34,7 @@
     {
       "id": 600508,
       "name": "Schemacraft",
-      "desc": "Attiva i seguenti effetti su Ricardo:\n- PV Max +25%, rimuove una Soglia di Stordimento (25%)\n- <color=#ff6000><mark=#ff000040><b><u>Subisce +50% danni dalle Abilità Contundenti (subisce +100% danni dalle Abilità E.G.O Contundenti)</u></b></mark></color>\n- I PS non possono scendere sotto -15\nA -15 PS, subisce danno Tristezza da [Sinking] invece che perdere PS\n\n- Velocità +1 per ogni unità \"Il Medio\" alleata sconfitta (max 3)\n- Quando usa l'Abilità \"Raduno\", evoca 2 alleati in più",
+      "desc": "Attiva i seguenti effetti su Ricardo:\n- PV Max +25%, rimuove una Soglia di Stordimento (25%)\n- <color=#ff6000><mark=#ff000040><b><u>Subisce +50% danni dalle Abilità Contundenti (subisce +100% danni dalle Abilità E.G.O Contundenti)</u></b></mark></color>\n- I PS non possono scendere sotto -15\nA -15 PS, subisce danno Tristezza da [Sinking] invece che perdere PS\n\n- Velocità +1 per ogni unità \"Il Medio\" alleata sconfitta (max 3)\n- Quando usa l'Abilità \"Raduno\", evoca 2 alleati in più (una volta per turno)",
       "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so... bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
     },
     {
@@ -72,21 +72,21 @@
     {
       "id": 600102,
       "name": "The Hand That Bears the Cradle",
-      "desc": "In certi turni della Fase 2, crea 6 Parti \"Orlo della Manica Caratteristico di Le Rouge\" e recupera 15 PS\n- Ogni parte creata ottiene [RougeManagerTentacle]\n- Finché c'è almeno un Orlo della Manica Caratteristico di Le Rouge, quest'unità non può essere Stordita\n- Quando un Orlo della Manica Caratteristico di Le Rougeviene rotto, ottieni 2 Risorse E.G.O di un'Affinità casuale tra quelle meno possedute; l'unità che ha rotto la Parte recupera 10 PS\n\n<color=#ff6000><mark=#ff000040><b><u>If at least 1 Sleeve Hem Part remains</u></b></mark></color> at the end of the turn it was spawned, use \"Directing\" next turn\n- All remaining Sleeve Hem Parts disappear at the end of the turn this unit uses \"Directing\"\n\n<color=#ff6000><mark=#ff000040><b><u>If all Sleeve Hem Parts are destroyed or \"Directing\" loses a Clash</u></b></mark></color>, this unit's Slots are reduced next turn\n- If all Sleeve Hem Parts are destroyed, this unit gains 3 [Vulnerable] and 2 [Binding] next turn",
-      "summary": "Use \"Directing\" next turn if any Sleeve Hem Part remains\nSlots are reduced next turn if all Sleeve Hem Parts are destroyed",
+      "desc": "In certi turni della Fase 2, crea 6 Parti \"Orlo della Manica[TabExplain] Caratteristico di Le Rouge\" e recupera 15 PS\n- Ogni parte creata ottiene [RougeManagerTentacle]\n- Finché c'è almeno un Orlo della Manica[TabExplain] Caratteristico di Le Rouge, quest'unità non può essere Stordita\n- Quando un Orlo della Manica[TabExplain] Caratteristico di Le Rougeviene rotto, ottieni 2 Risorse E.G.O di un'Affinità casuale tra quelle meno possedute; l'unità che ha rotto la Parte recupera 10 PS\n\n<color=#ff6000><mark=#ff000040><b><u>If at least 1 Sleeve[TabExplain] Hem Part remains</u></b></mark></color> at the end of the turn it was spawned, use \"Directing\" next turn\n- All remaining Sleeve[TabExplain] Hem Parts disappear at the end of the turn this unit uses \"Directing\"\n\n<color=#ff6000><mark=#ff000040><b><u>If all Sleeve[TabExplain] Hem Parts are destroyed or \"Directing\" loses a Clash</u></b></mark></color>, this unit's Slots are reduced next turn\n- If all Sleeve Hem Parts are destroyed, this unit gains 3 [Vulnerable] and 2 [Binding] next turn",
+      "summary": "Use \"Directing\" next turn if any Sleeve[TabExplain] Hem Part remains\nSlots are reduced next turn if all Sleeve[TabExplain] Hem Parts are destroyed",
       "flavor": "I like to think of a brand as a living thing. It needs a nurturing hand, someone to care for it—all the more so <b>now</b>, with a new direction about to draw its very first breath."
     },
     {
       "id": 600103,
       "name": "Seasonal Change Notice",
-      "desc": "Turn Start: During Phase 1, <color=#ff6000><mark=#ff000040><b><u>if all Le Rouge Senior Staff have been defeated</u></b></mark></color>, this unit's Slots are reduced for the turn, and this unit summons 3 Le Rouge Senior Staff at Turn End (newly-summoned units enter the field with 30 SP)\n\nIf this unit's HP drops below 70% for the first time in this Encounter, immediately end the turn and enter Phase 2\n- All Le Rouge Senior Staff on the field leave the battlefield\n\nIf this unit's HP drops below 35% for the first time in Phase 2, immediately end the turn and spawn 6 Le Rouge Signature Sleeve Hem Parts next turn\n- This effect does not activate on the turn when Le Rouge Signature Sleeve Hem Parts have been spawned",
+      "desc": "Turn Start: During Phase 1, <color=#ff6000><mark=#ff000040><b><u>if all Le Rouge Senior Staff have been defeated</u></b></mark></color>, this unit's Slots are reduced for the turn, and this unit summons 3 Le Rouge Senior Staff at Turn End (newly-summoned units enter the field with 30 SP)\n\nIf this unit's HP drops below 70% for the first time in this Encounter, immediately end the turn and enter Phase 2\n- All Le Rouge Senior Staff on the field leave the battlefield\n\nIf this unit's HP drops below 35% for the first time in Phase 2, immediately end the turn and spawn 6 Le Rouge Signature Sleeve[TabExplain] Hem Parts next turn\n- This effect does not activate on the turn when Le Rouge Signature Sleeve[TabExplain] Hem Parts have been spawned",
       "summary": "Slots are reduced if all Le Rouge Senior Staff are defeated\nEnter Phase 2 when HP drops below 70%",
       "flavor": "This season has taken its final bow. Our new season begins now with Rough-out fashion theme."
     },
     {
       "id": 600104,
       "name": "Schemacraft",
-      "desc": "Apply the [PanicChangeLock] effect\nSP does not drop below -15\nAt -15 SP, take Gloom damage from [Sinking] instead of losing SP\n\nWhen the Le Rouge Signature Sleeve Hem Part uses an Attack Skill, heal 5 SP",
+      "desc": "Apply the [PanicChangeLock] effect\nSP does not drop below -15\nAt -15 SP, take Gloom damage from [Sinking] instead of losing SP\n\nWhen the Le Rouge Signature Sleeve[TabExplain] Hem Part uses an Attack Skill, heal 5 SP",
       "flavor": "\"A series of representations, crafted in groupings of schema. There's a great deal you can experience through this training, so... bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"If Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
     },
     {

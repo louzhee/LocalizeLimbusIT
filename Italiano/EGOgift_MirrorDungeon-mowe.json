@@ -97,7 +97,7 @@
     {
       "id": 9738,
       "name": "Servomeccanismi per Giunzioni Protesiche",
-      "desc": "Turno Successivo: gli alleati ottengono [Agility] e Conteggio [Charge] pari al numero delle Abilità Attacco base che fanno ottenere Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' usate in questo turno. (max 2)\n\nQuando un'Identità dell'Ufficio Multicrack ottiene o consuma del Conteggio [Charge] tramite Abilità Attacco base, ottiene +1 Conteggio [Charge] ulteriore. (max 2)",
+      "desc": "Turno Successivo: gli alleati ottengono [Agility] e Conteggio [Charge] pari al numero delle Abilità Attacco base che fanno ottenere Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' usate in questo turno. (max 2)\n\nQuando un'Identità dell'Ufficio Multicrack ottiene o usa del Conteggio [Charge] tramite Abilità Attacco base, ottiene +1 Conteggio [Charge] ulteriore. (max 2)",
       "simpleDesc": [
         {
           "abilityID": 9738,
@@ -123,7 +123,7 @@
     {
       "id": 9740,
       "name": "Giunzione Automatica",
-      "desc": "Inizio Turno: Questo Dono si attiva per tutto l'Incontro quando 5 o più Identità hanno Abilità Attacco per ottenere Conteggio [Charge] o '<noparse>Carica</noparse> Speciale'. (escluse le Abilità E.G.O; escluse le Riserve)\n\nAbilità Attacco a Moneta Positiva Base che consumano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale': ottieni Potere Moneta +1 e infliggi +(somma del Conteggio [Charge] e '<noparse>Carica</noparse> Speciale' consumate da quell'Abilità x 4)% di danno (max 40%)\nAbilità Attacco a Moneta Negativa Base: Invece di ottenere Potere Moneta, ottieni Potere Base +(4 / n° di Monete) (min 1; arrotondato per difetto)\n\nFine Turno: gli alleati con Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' ottengono 1 [Agility] (max 2) e 1 [AttackDmgUp] (max 3) nel turno successivo per ogni istanza in cui abbiano usato un'Abilità Attacco Base che consumi Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' in questo Incontro.\n\nSe un'Identità dell'Ufficio Multicrack ha 5+ [Charge], ottiene Potere Moneta +1 per le Abilità Attacco Base.",
+      "desc": "Inizio Turno: Questo Dono si attiva per tutto l'Incontro quando 5 o più Identità hanno Abilità Attacco per ottenere Conteggio [Charge] o '<noparse>Carica</noparse> Speciale'. (escluse le Abilità E.G.O; escluse le Riserve)\n\nAbilità Attacco a Moneta Positiva Base che usano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale': ottieni Potere Moneta +1 e infliggi +(somma del Conteggio [Charge] e '<noparse>Carica</noparse> Speciale' usate da quell'Abilità x 4)% di danno (max 40%)\nAbilità Attacco a Moneta Negativa Base: Invece di ottenere Potere Moneta, ottieni Potere Base +(4 / n° di Monete) (min 1; arrotondato per difetto)\n\nFine Turno: gli alleati con Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' ottengono 1 [Agility] (max 2) e 1 [AttackDmgUp] (max 3) nel turno successivo per ogni istanza in cui abbiano usato un'Abilità Attacco Base che consumi Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' in questo Incontro.\n\nSe un'Identità dell'Ufficio Multicrack ha 5+ [Charge], ottiene Potere Moneta +1 per le Abilità Attacco Base.",
       "simpleDesc": [
         {
           "abilityID": 9740,
@@ -142,7 +142,7 @@
     {
       "id": 9741,
       "name": "Batteria Sovraccarica",
-      "desc": "Inizio Turno: Questo Dono si attiva per tutto l'Incontro quando 5 o più Identità hanno Abilità Attacco per ottenere Conteggio [Charge] o '<noparse>Carica</noparse> Speciale'. (escluse le Abilità E.G.O; escluse le Riserve)\n\nAbilità Attacco a Moneta Positiva Base che consumano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale': ottieni Potere Moneta +1 e infliggi +(somma del Conteggio [Charge] e '<noparse>Carica</noparse> Speciale' consumate da quell'Abilità x 4)% di danno (max 40%)\nAbilità Attacco a Moneta Negativa Base: Invece di ottenere Potere Moneta, ottieni Potere Base +(4 / n° di Monete) (min 1; arrotondato per difetto)\n\nQuando gli alleati con Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' si Scontrano con delle Abilità Attacco base: Potere Scontro +2; ottengono +3 Conteggio [Charge] a Scontro Vinto, e perdono 6 Conteggio [Charge] a Scontro perso.\n\nVincendo uno Scontro con un'Abilità Attacco Base Invidia, infliggi 1 [VioletTakeDamageUp]. (cumulabile per 3 volte)",
+      "desc": "Inizio Turno: Questo Dono si attiva per tutto l'Incontro quando 5 o più Identità hanno Abilità Attacco per ottenere Conteggio [Charge] o '<noparse>Carica</noparse> Speciale'. (escluse le Abilità E.G.O; escluse le Riserve)\n\nAbilità Attacco a Moneta Positiva Base che usano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale': ottieni Potere Moneta +1 e infliggi +(somma del Conteggio [Charge] e '<noparse>Carica</noparse> Speciale' usate da quell'Abilità x 4)% di danno (max 40%)\nAbilità Attacco a Moneta Negativa Base: Invece di ottenere Potere Moneta, ottieni Potere Base +(4 / n° di Monete) (min 1; arrotondato per difetto)\n\nQuando gli alleati con Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' si Scontrano con delle Abilità Attacco base: Potere Scontro +2; ottengono +3 Conteggio [Charge] a Scontro Vinto, e perdono 6 Conteggio [Charge] a Scontro perso.\n\nVincendo uno Scontro con un'Abilità Attacco Base Invidia, infliggi 1 [VioletTakeDamageUp]. (cumulabile per 3 volte)",
       "simpleDesc": [
         {
           "abilityID": 9741,
@@ -161,7 +161,7 @@
     {
       "id": 9742,
       "name": "Motori Servo del Generatore Perpetuo",
-      "desc": "Inizio Turno: Questo Dono si attiva per tutto l'Incontro quando 5 o più Identità hanno Abilità Attacco per ottenere Conteggio [Charge] o '<noparse>Carica</noparse> Speciale'. (escluse le Abilità E.G.O; escluse le Riserve)\n\nAbilità Attacco a Moneta Positiva Base che consumano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale'(Potenza Fissa): ottieni Potere Moneta +1 e infliggi +(somma del Conteggio [Charge] e '<noparse>Carica</noparse> Speciale'(Potenza Fissa) consumate da quell'Abilità x 4)% di danno (max 40%)\n- Abilità Attacco a Moneta Negativa Base: Invece di ottenere Potere Moneta, ottieni Potere Base +(4 / n° di Monete) (min 1; arrotondato per difetto)\n\nQuando gli alleati con Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' si Scontrano con delle Abilità Attacco base: Potere Scontro +1; ottengono 2 [AttackUp] ad Inizio Turno per ogni istanza di Scontro Vinto durante quello Scontro per questo Incontro. (max 6)\n\nIn questo Incontro, quando un alleato subisce un attacco letale, consuma tutto il Conteggio [Charge] e la '<noparse>Carica</noparse> Speciale'(Potenza Fissa) su di sé; dopo, recupera immediatamente (10 + somma del Conteggio [Charge] e '<noparse>Carica</noparse> Speciale'(Potenza Fissa) consumate)% PV (una volta per Incontro); poi, ottiene 3 [Protection] finché l'alleato non viene sconfitto.\n\n※ Per '<noparse>Carica</noparse> Speciale' che ha sia Potenza che Conteggio, solo il suo Conteggio sarà usato per il calcolo",
+      "desc": "Inizio Turno: Questo Dono si attiva per tutto l'Incontro quando 5 o più Identità hanno Abilità Attacco per ottenere Conteggio [Charge] o '<noparse>Carica</noparse> Speciale'. (escluse le Abilità E.G.O; escluse le Riserve)\n\nAbilità Attacco a Moneta Positiva Base che usano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale'(Potenza Fissa): ottieni Potere Moneta +1 e infliggi +(somma del Conteggio [Charge] e '<noparse>Carica</noparse> Speciale'(Potenza Fissa) usate da quell'Abilità x 4)% di danno (max 40%)\n- Abilità Attacco a Moneta Negativa Base: Invece di ottenere Potere Moneta, ottieni Potere Base +(4 / n° di Monete) (min 1; arrotondato per difetto)\n\nQuando gli alleati con Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' si Scontrano con delle Abilità Attacco base: Potere Scontro +1; ottengono 2 [AttackUp] ad Inizio Turno per ogni istanza di Scontro Vinto durante quello Scontro per questo Incontro. (max 6)\n\nIn questo Incontro, quando un alleato subisce un attacco letale, usa tutto il Conteggio [Charge] e la '<noparse>Carica</noparse> Speciale'(Potenza Fissa) su di sé; dopo, recupera immediatamente (10 + somma del Conteggio [Charge] e '<noparse>Carica</noparse> Speciale'(Potenza Fissa) usate)% PV (una volta per Incontro); poi, ottiene 3 [Protection] finché l'alleato non viene sconfitto.\n\n※ Per '<noparse>Carica</noparse> Speciale' che ha sia Potenza che Conteggio, solo il suo Conteggio sarà usato per il calcolo",
       "simpleDesc": [
         {
           "abilityID": 9742,
@@ -173,14 +173,14 @@
         },
         {
           "abilityID": 97422,
-          "simpleDesc": "Prima di morire, consuma Conteggio [Charge] per cura istantanea e ottieni [Protection]"
+          "simpleDesc": "Prima di morire, usa Conteggio [Charge] per cura istantanea e ottieni [Protection]"
         }
       ]
     },
     {
       "id": 9743,
       "name": "Cuore Potenziato a Gioielli",
-      "desc": "Inizio Turno: Questo Dono si attiva per tutto l'Incontro quando 5 o più Identità hanno Abilità Attacco per ottenere Conteggio [Charge] o '<noparse>Carica</noparse> Speciale'. (escluse le Abilità E.G.O; escluse le Riserve)\n\nAbilità Attacco a Moneta Positiva Base che consumano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale': ottieni Potere Moneta +1 e infliggi +(somma del Conteggio [Charge] e '<noparse>Carica</noparse> Speciale' consumate da quell'Abilità x 4)% di danno (max 40%)\n- Abilità Attacco a Moneta Negativa Base: Invece di ottenere Potere Moneta, ottieni Potere Base +(4 / n° di Monete) (min 1; arrotondato per difetto)\n\nQuando gli alleati hanno 15+ (Conteggio [Charge] + '<noparse>Carica</noparse> Speciale'): quando usano l'Abilità 3 che consuma Conteggio [Charge] o '<noparse>Carica</noparse> Speciale', e se rimane del Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' Dopo l'Attacco, consuma tutto il Conteggio [Charge] e la '<noparse>Carica</noparse> Speciale' rimanente per infliggere (somma del Conteggio [Charge] e '<noparse>Carica</noparse> Speciale' consumata x 7.5)% danni fissi bonus. (max 75%)\n\nConteggio [Charge] Massimo +5.",
+      "desc": "Inizio Turno: Questo Dono si attiva per tutto l'Incontro quando 5 o più Identità hanno Abilità Attacco per ottenere Conteggio [Charge] o '<noparse>Carica</noparse> Speciale'. (escluse le Abilità E.G.O; escluse le Riserve)\n\nAbilità Attacco a Moneta Positiva Base che usano Conteggio [Charge] o '<noparse>Carica</noparse> Speciale': ottieni Potere Moneta +1 e infliggi +(somma del Conteggio [Charge] e '<noparse>Carica</noparse> Speciale' usate da quell'Abilità x 4)% di danno (max 40%)\n- Abilità Attacco a Moneta Negativa Base: Invece di ottenere Potere Moneta, ottieni Potere Base +(4 / n° di Monete) (min 1; arrotondato per difetto)\n\nQuando gli alleati hanno 15+ (Conteggio [Charge] + '<noparse>Carica</noparse> Speciale'): quando usano l'Abilità 3 che usa Conteggio [Charge] o '<noparse>Carica</noparse> Speciale', e se rimane del Conteggio [Charge] o '<noparse>Carica</noparse> Speciale' Dopo l'Attacco, usa tutto il Conteggio [Charge] e la '<noparse>Carica</noparse> Speciale' rimanente per infliggere (somma del Conteggio [Charge] e '<noparse>Carica</noparse> Speciale' usata x 7.5)% danni fissi bonus. (max 75%)\n\nConteggio [Charge] Massimo +5.",
       "simpleDesc": [
         {
           "abilityID": 9743,
@@ -188,7 +188,7 @@
         },
         {
           "abilityID": 97431,
-          "simpleDesc": "Spendi Conteggio [Charge] in più per infliggere danni bonus"
+          "simpleDesc": "Usa del Conteggio [Charge] in più per infliggere danni bonus"
         },
         {
           "abilityID": 97432,

@@ -13,13 +13,13 @@
     {
       "id": 133102,
       "name": "Arte Centrata Sul Corpus",
-      "desc": "Quando entra nell'Incontro, recupera 30 SP\n\nSul Colpo, se ha ottenuto effetti positivi mentre infliggeva effetti negativi, recupera 4 PS a fine attacco\n- Se ha già il massimo dei PS, ottiene invece 1 [ResultEnhancement] il turno successivo (max 1 per turno)",
+      "desc": "Quando entra nell'Incontro, recupera 30 SP\n\nSul Colpo, se ha ottenuto effetti positivi mentre infliggeva effetti negativi, recupera 4 PS a Fine Attacco\n- Se ha già il massimo dei PS, ottiene invece 1 [ResultEnhancement] il turno successivo (2 volte per turno)",
       "flavor": "Un movimento artistico che esibisce opere e sculture usando ossa e muscoli come materiale. Ogni creazione incorpora tutti i tipi di ossa nell'arma intricata dell'artista."
     },
     {
       "id": 133103,
       "name": "L'Estetica Della Raccolta E Della Lavorazione Degli Ingredienti Sul Campo",
-      "desc": "Dopo aver usato un'Abilità, ottiene 30 [HumanBoneTheRings] e 1 [HumanBloodTheRings] per ogni bersaglio colpito"
+      "desc": "Dopo aver usato un'Abilità, ottiene 30 [HumanBoneTheRings] e 1 [HumanBloodTheRings] per ogni bersaglio colpito\n- Se il bersaglio attaccavo viene sconfitto, ottiene 30 [HumanBoneTheRings] e 1 [HumanBloodTheRings]"
     },
     {
       "id": 133104,
@@ -60,12 +60,12 @@
     {
       "id": 133203,
       "name": "Fuga Dall'Arte",
-      "desc": "Se il Teatro Del Corpus è stata distrutta da un'Unità diversa dal Precettore Dell'Anulare, attiva i seguenti effetti:\n- L'Unità legata torna disponibile per l'Incontro dal turno successivo; se quest'Unità ha meno di 10 PS, riporta i PS a 10\n- Il Precettore e L'Apprendista dell'Anulare perdono 10 PS\n- Ottieni 2 Risorse E.G.O di ogni Affinità"
+      "desc": "Se \"Teatro Del Corpus\" è stata distrutto da un'Unità diversa dal Precettore dell'Anulare, attiva i seguenti effetti:\n- L'Unità legata torna disponibile per l'Incontro dal turno successivo; se quest'Unità ha meno di 10 PS, riporta i PS a 10\n- Ottieni 2 Risorse E.G.O di ogni Affinità"
     },
     {
       "id": 133204,
       "name": "Materiale Infiammabile",
-      "desc": "Prende x2 danni da [Combustion]"
+      "desc": "Subisce x3 danni da [Combustion]"
     },
     {
       "id": 133601,
@@ -76,7 +76,7 @@
     {
       "id": 133602,
       "name": "Corporismo",
-      "desc": "Sul Colpo, se ha ottenuto effetti positivi mentre infliggeva effetti negativi, recupera 4 PS\n- Se ha già il massimo dei PS, ottiene invece 1 [ResultEnhancement] il turno successivo (max 2 per turno)"
+      "desc": "Sul Colpo con le Abilità Attacco: se questa unità ha inflitto degli status negativi ed ottenuto effetti positivi contemporaneamente, recupera 4 PS a Fine Moneta\n- Se ha già il massimo dei PS, ottiene invece 1 [ResultEnhancement] il turno successivo (max 2 per turno)"
     },
     {
       "id": 133603,
@@ -279,18 +279,18 @@
     },
     {
       "id": 134501,
-      "name": "Tutto Il Mio Corpus È Stato Donato A Tibia",
+      "name": "Tutto il Mio Corpus è Stato Donato a Tibia",
       "desc": "Subisce -30% danni ai PV e ai PS da [Combustion], [Burst], e [Sinking]; La Soglia di Stordimento viene alzata del 30% in meno dagli effetti di [Vibration]\nSubisce -50% danni da [Laceration]\n\nA Inizio Turno, se è Stordito, si riprende dallo Stordimento. Poi, ottiene 2 [CrimsonTakeDamageUp] (una volta per Incontro)\n\nA Fine Turno, ottiene 1 [DefenseDown] il turno successivo per ogni 4 [Combustion] su di sé (max 15)",
       "flavor": "Ben presto, il mio capolavoro—la raison d'être del Nido dei Ragni—verrà ultimato.\nI Rami Dorati sono... dei materiali interessanti, certo, ma non sono essenziali per la mia opera.\nRitengo che prenderli e farci nemici di Limbus Company fosse innecessario... ma ammetto che questo attacco improvvisato, alla fine, ci ha portati a un finale accettabile\nAd ogni modo, l'insieme di circostanze in cui ci troviamo erano volute da Rien—o meglio, dal suddetto dio in cui pone fede.\nPerò mi chiedo... Essere così amati da un cosiddetto \"dio\" è un bene o un male? Fuhuhu..."
     },
     {
       "id": 134502,
       "name": "Corporismo",
-      "desc": "Sul Colpo, se ha ottenuto effetti positivi mentre infliggeva effetti negativi, recupera 4 PS\n- Se ha già il massimo dei PS, ottiene invece 1 [ResultEnhancement] il turno successivo (max 2 per turno)"
+      "desc": "Sul Colpo con le Abilità Attacco: se questa unità ha inflitto degli status negativi ed ottenuto effetti positivi contemporaneamente, recupera 4 PS a Fine Moneta\n- Se ha già il massimo dei PS, ottiene invece 1 [ResultEnhancement] il turno successivo (max 2 per turno)"
     },
     {
       "id": 134506,
-      "name": "Permettetemi di Godermi L'Esibizione Della Mia Allieva",
+      "name": "Permettetemi di Godermi l'Esibizione della mia Allieva",
       "desc": "Se questa Unità ha [SupportProtect], <color=#ff6000><mark=#ff000040><b><u>perde 1 [SupportProtect] a Inizio Scontro</u></b></mark></color> (una volta per Abilità)"
     },
     {
