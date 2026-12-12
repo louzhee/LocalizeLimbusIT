@@ -2,22 +2,22 @@
   "dataList": [
     {
       "id": 124701,
-      "name": "Ex-Adetto Heishou - Branco Wu",
-      "desc": "A inizio Incontro, riporta i PS di questa unità a -15 e ottiene 3 [LegStrengthHorse] e 1 [CrazyWei]\nSubisce -50% danni da [Combustion], [Laceration], [Vibration], [Burst] e [Sinking] (arrotondato per difetto)\n\nSe questa unità colpisce con una Moneta Rotta, non attiva la [Burst] sul bersaglio\n\nInfligge +50% danni sui nemici Storditi"
+      "name": "Ex-Eccelso Heishou - Branco Wu",
+      "desc": "inizia l'Incontro con -15 PS e ottiene 3 [LegStrengthHorse] e 1 [CrazyWei]\nSubisce -50% danni da [Combustion], [Laceration], [Vibration], [Burst] e [Sinking] (arrotondato per difetto)\n\nSe colpisce con una [SuperCoin] Rotta, non attiva la [Burst] sul bersaglio\n\nInfligge +50% danni sui nemici Storditi"
     },
     {
       "id": 124702,
-      "name": "Vi abbatterò... e vi schiaccerò come formic",
-      "desc": "Se questa unità ha [LegStrengthHorse], infligge 1 [ConcussionWei] sul bersaglio principale quando innesca [VibrationExplosion] sul bersaglio principale"
+      "name": "Vi abbatterò... e vi schiaccerò come formiche",
+      "desc": "Se ha [LegStrengthHorse], infligge 1 [ConcussionWei] sul bersaglio principale quando innesca [VibrationExplosion] sul bersaglio principale"
     },
     {
       "id": 124703,
       "name": "Anima Smarrita nel Giorno (魂飛中天)",
-      "desc": "Se questa unità ha [LegStrengthHorse], ottiene 1 [ReboundWei] quando colpisce un bersaglio senza [Vibration] con un'Abilità che innesca [VibrationExplosion]\n\nA Fine Turno, se le Stack di [ReboundWei] su questa unità sono al massimo, consuma ogni Staco e perde 1 [LegStrengthHorse]"
+      "desc": "Se ha [LegStrengthHorse], ottiene 1 [ReboundWei] quando colpisce un bersaglio senza [Vibration] con un'Abilità che innesca [VibrationExplosion]\n\nFine Turno: Se ha il valore massimo di [ReboundWei] rimuove ogni Stack e perde 1 [LegStrengthHorse]"
     },
     {
       "id": 124704,
-      "name": "Strapperò ogni singola scaglia nella vostra pelle...",
+      "name": "Strapperò ogni singola scaglia dalla vostra pelle schifosa...",
       "desc": "A Inizio Turno, ottiene 1 [AttackUp] per ogni 2 Velocità (max 2)\nA 5+ Velocità, ottiene 1 [SlashDamageUp] e 1 [HitDamageUp]"
     },
     {
@@ -32,58 +32,58 @@
     },
     {
       "id": 127202,
-      "name": "Plastered Training",
-      "desc": "Deal +2% damage for every 1% missing HP on self (max 100%)"
+      "name": "Allenamento Inebriato",
+      "desc": "Infligge +2% danni per ogni 1% dei PV mancanti su di sé (max 100%)"
     },
     {
       "id": 127203,
-      "name": "I've got nothing to fear with a bottle of wine by my side",
-      "desc": "Turn Start: at max [SipOfAlcoholJin] Stack, consume 2 of its Stack and gain [DrunkAwakening]"
+      "name": "Con una brocca di vino al mio fianco, non ho niente da temere",
+      "desc": "Se ha il valore massimo di [SipOfAlcoholJin], usa 2 Stack per ottenere [DrunkAwakening]"
     },
     {
       "id": 127204,
-      "name": "Night Drifter of the Drunken Palm",
-      "desc": "Encounter Start: reset this unit's PS to 10\nTake -50% damage from [Combustion], [Laceration], [Vibration], [Burst], and [Sinking] (rounded down)\n\nTake -30% damage from Sinners\n\nIf this unit gained 2 or more [SipOfAlcoholJin] last turn, heal 5 PS for every 10% missing HP at Turn Start (max 40)\n\nWhen entering a new phase, if this unit is Staggered, recover from Stagger"
+      "name": "Vagabondo Notturno del Palmo Ubriaco",
+      "desc": "Inizia l'Incontro con 10 PS\nSubisce -50% danni da [Combustion], [Laceration], [Vibration], [Burst] e [Sinking] (arrotondato per difetto)\n\nSubisce -30% danni dai Peccatori\n\nInizio Turno: Se quest'unità ha ottenuto 2+ [SipOfAlcoholJin] nel turno precedente, recupera 5 PS per ogni 10% dei PV mancanti (max 40)\n\nQuando passa alla fase successiva, se è Stordito, si riprende dallo Stordimento"
     },
     {
       "id": 127205,
-      "name": "River of Blooddrops (血滴成河)",
-      "desc": "Activates if at least 1 enemy has 10+ [Laceration] at Turn End\nAgainst enemies with [Laceration], infligge 1 [DrunkBlood] for every 5 [Laceration] they have (3 times per enemy)"
+      "name": "Fiume di Sangue (血滴成河)",
+      "desc": "Si attiva se almeno 1 nemico ha 10+ [Laceration] a Fine Turno\ninfligge 1 [DrunkBlood] per ogni 5 [Laceration] sul bersaglio (3 volte per nemico)"
     },
     {
       "id": 124801,
-      "name": "Sparring Complete",
-      "desc": "Ends Encounter when this unit's HP drops below 20%"
+      "name": "Fine del Duello",
+      "desc": "A 20% PV, termina l'Incontro"
     },
     {
       "id": 124901,
-      "name": "Reversed Circuitry",
-      "desc": "Turn Start: at less than 10 [Charge] Count, consume 5% HP on self to gain +5 [Charge] Count\nTurn End: at 15+ [Charge] Count, consume 5 [Charge] Count to heal 5% HP on self"
+      "name": "Circuito Inverso",
+      "desc": "Se ha 10- Conteggio [Charge] a inizio turno, perde il 5% dei PV attuali e ottiene +5 Conteggio [Charge]\nSe ha 15+ Conteggio [Charge] a fine turno, consuma 5 Conteggio [Charge] per recuperare 5% PV"
     },
     {
       "id": 125001,
-      "name": "Slightly Relieved Burdens",
-      "desc": "Turn Start: heal 5 PS\nTurn Start: at 20+ PS, gain 1 [Enhancement]"
+      "name": "Peso Leggermente Alleviato",
+      "desc": "Inizio Turno: Recupera 5 PS\nInizio Turno: A 20+ PS, ottiene 1 [Enhancement]"
     },
     {
       "id": 125002,
-      "name": "Burden of Responsibility",
-      "desc": "If this unit's HP drops below 50% or less in this Encounter, starting from the next turn, gain 2 [AttackDmgUp] every turn"
+      "name": "Il Peso della Responsabilità",
+      "desc": "Quando scende a 50%- PV per la prima volta, ottiene 2 [AttackDmgUp] ogni turno"
     },
     {
       "id": 125101,
-      "name": "Rule by Fear",
-      "desc": "If the target has less than 0 PS: deal even more damage the further the target's PS is from 0 (+3% damage per 1 PS)"
+      "name": "Governa col Terrore",
+      "desc": "Se il bersaglio ha meno di 0 PS: infligge ancora più danni più i PS del bersaglio sono sotto 0 (+3% danni per ogni PS)"
     },
     {
       "id": 125102,
-      "name": "It's going to be so much fun, hmm?",
+      "name": "Ci divertiremo un mondo, hmm?",
       "desc": "Gain 1 [AttackUp] and 1 [DefenseUp] every time any target gains a negative effect"
     },
     {
       "id": 125103,
-      "name": "Twisted Determination",
-      "desc": "On Clash Win, heal 5 PS\nOn Clash Lose, gain 1 [Enhancement]"
+      "name": "Determinazione Distorta",
+      "desc": "A Scontro Vinto, recupera 5 PS\nA Scontro Perso, ottieni 1 [Enhancement]"
     }
   ]
 }

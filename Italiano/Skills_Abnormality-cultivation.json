@@ -222,7 +222,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Non Ti Farò Passare...!",
+          "name": "Non Passerete...!",
           "desc": "Dà priorità al bersaglio con meno Potenza [Vibration]\n[WhenUse] Se il bersaglio non ha [Vibration], Potere Base -5\n[WhenUse] Potere Base +1 per ogni 2 [Vibration] sul bersaglio (max 5)\n[BeforeAttack] Se il bersaglio non ha [Vibration], infligge -90% danni\n[DefeatDuel] Potere Base -4\n[DefeatDuel] Il danno inflitto da quest'Abilità non può Stordire il bersaglio",
           "coinlist": [
             {
@@ -335,7 +335,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Colpo Roteante Frontale (前旋斬)",
+          "name": "Vortice Frontale (前旋斬)",
           "desc": "[WhenUse] Potere Moneta +1 per ogni 5 [Laceration] sul bersaglio (max 2)\n[WhenUse] Ottiene 1 [SipOfAlcoholJin]",
           "coinlist": [
             {
@@ -538,7 +538,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Decapitazione Letale Sicura Perfezionata  (眞-眞鎭終斬)",
+          "name": "Decapitazione Letale Sicura Perfezionata (眞-眞鎭終斬)",
           "desc": "Dà priorità a Jia Xichun\n[CantChangeTarget]\n[WhenUse] Se la Velocità di questa unità è maggiore di quella del bersaglio, Potere Moneta +1\n[WhenUse] Ottiene 1 [AttackUp] e 1 [Agility] nel turno successivo per ogni [SipOfAlcoholJin] su di sé (max 3)\n[WinDuel] Portata Attacco +7",
           "coinlist": [
             {
@@ -569,13 +569,13 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Decapitazione Ubriaca della Lama (落醉斬)",
+          "name": "Decapitazione Inebriata della Lama (落醉斬)",
           "desc": "[WhenUse] Potere Base +1 per ogni 5 [Breath] on self (max 2)\n[WhenUse] Se la Velocità di questa unità è maggiore di quella del bersaglio, Potere Moneta +1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "\"Ultimate True Decapitation Deathblow\" (眞-眞鎭終斬) infligge +20% danni"
+                  "desc": "\"Decapitazione Letale Sicura Perfezionata\" (眞-眞鎭終斬) infligge +20% danni"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] Riusa questa Moneta (max 5 volte)"
@@ -591,7 +591,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Camminare nelle Ombre Ubriaco (醉影步)",
+          "name": "Passo d'Ombra Inebriato (醉影步)",
           "desc": "[WhenUse] Potere Base +6 per ogni 2 alleati in vita (max 12)\n[OnSucceedEvade] Ottiene 3 [Breath]\n[EndBattle] Ottiene +2 Conteggio [Breath]",
           "coinlist": [
             {

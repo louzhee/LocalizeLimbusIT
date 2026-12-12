@@ -2,28 +2,28 @@
   "dataList": [
     {
       "id": 163801,
-      "name": "Former Heishou - Wu Adept",
-      "desc": "Encounter Start: reset this unit's SP to -15 and gain 3 [LegStrengthHorse] and 1 [CrazyWeiBokGak]\nTake -50% damage from [Combustion], [Laceration], [Vibration], [Burst], and [Sinking] (rounded down)\n\nIf this unit hits with a Cracked [SuperCoin], it does not activate the target's [Burst] effect (does not consume Count either)\n\nDeal +50% damage against Staggered enemies"
+      "name": "Ex-Eccelso Heishou - Branco Wu",
+      "desc": "Inizia l'Incontro con -15 PS e ottiene 3 [LegStrengthHorse] e 1 [CrazyWeiBokGak]\nSubisce -50% danni da [Combustion], [Laceration], [Vibration], [Burst] e [Sinking] (arrotondato per difetto)\n\nSe colpisce con una [SuperCoin] Rotta, non attiva la [Burst] sul bersaglio\n\nInfligge +50% danni sui nemici Storditi"
     },
     {
       "id": 163802,
-      "name": "I will trample... and crush you to mulch",
-      "desc": "If this unit has [LegStrengthHorse], inflict 1 [ConcussionWei] against the main target when this unit triggers [VibrationExplosion] against the main target"
+      "name": "Vi abbatterò... e vi schiaccerò come formiche",
+      "desc": "Se ha [LegStrengthHorse], infligge 1 [ConcussionWei] sul bersaglio principale quando innesca [VibrationExplosion] sul bersaglio principale"
     },
     {
       "id": 163803,
-      "name": "Soul Lost in Daylight (魂飛中天)",
-      "desc": "If this unit has [LegStrengthHorse], <color=#ff6000><mark color=#ff000040><b><u>gain 1 [ReboundWei] when hitting with a Skill that triggers [VibrationExplosion] against targets without [Vibration]</color></mark></b></u> (does not gain any [ReboundWei] if its Stack is already maxed)\n\nTurn End: If this unit's [ReboundWei] Stack is maxed, consume all of it; then, lose 1 [LegStrengthHorse]"
+      "name": "Anima Smarrita nel Giorno (魂飛中天)",
+      "desc": "Se ha [LegStrengthHorse], <color=#ff6000><mark color=#ff000040><b><u>ottiene 1 [ReboundWei] quando colpisce un bersaglio senza [Vibration] con un'Abilità che innesca [VibrationExplosion]</color></mark></b></u>\n\nFine Turno: Se ha il valore massimo di [ReboundWei], rimuove ogni Stack e perde 1 [LegStrengthHorse]"
     },
     {
       "id": 163804,
-      "name": "I'll scrape every filthy scale off your skin...",
-      "desc": "Turn Start: gain 1 [AttackUp] for every 2 Speed this unit has (max 2)\nAt 5+ Speed, gain 1 [SlashDamageUp] and 1 [HitDamageUp] as well"
+      "name": "Strapperò ogni singola scaglia dalla vostra pelle schifosa...",
+      "desc": "A Inizio Turno, ottiene 1 [AttackUp] per ogni 2 Velocità (max 2)\nA 5+ Velocità, ottiene 1 [SlashDamageUp] e 1 [HitDamageUp]"
     },
     {
       "id": 163805,
-      "name": "Intrepid trespasser...!",
-      "desc": "On Clash Lose: if the target's Coin was a Plus Coin, target heals 5 SP; if the target's Coin was a Minus Coin, target loses 5 SP (does not activate if the target's SP is at -40 or less). Then, give 2 E.G.O resources to the Affinity of the Skill the target used (3 times per turn)\n- If the Skill's Affinity was Wrath or Gluttony, give 2 E.G.O resources of the least-owned Affinities as well"
+      "name": "Intruso Audace...!",
+      "desc": "A Scontro perso, se l'Abilità del bersaglio ha Monete Positive, esso recupera 5 PS; se invece ha Monete Negative, esso perde 5 PS (non si attiva se i PS del bersaglio sono a -40 o sotto). Poi, genera 2 Risorse E.G.O dell'Affinità dell'Abilità usata (3 volte per turno)\n- Se l'Affinità dell'Abilità in questione era Ira o Gola, genera anche 2 Risorse E.G.O dell'Affinità meno posseduta"
     },
     {
       "id": 163806,
@@ -32,28 +32,28 @@
     },
     {
       "id": 163901,
-      "name": "Damage Taken",
-      "desc": "When taking damage during the combat phase: +20% damage for the turn\nDuring the combat phase: On Clash Lose, take +15% damage from the Skill"
+      "name": "Danni Subiti",
+      "desc": "Se subisce danni durante il combattimento, infligge +20% danni per il resto del turno\nDurante il combattimento, se perde lo Scontro, subisce +15% danni"
     },
     {
       "id": 163902,
-      "name": "Plastered Training",
-      "desc": "Deal +2% damage for every 1% missing HP on self (max 100%)"
+      "name": "Allenamento Inebriato",
+      "desc": "Infligge +2% danni per ogni 1% dei PV mancanti su di sé (max 100%)"
     },
     {
       "id": 163903,
-      "name": "I've got nothing to fear with a bottle of wine by my side",
-      "desc": "Turn Start: at max [SipOfAlcoholJin] Stack, consume 2 of its Stack and gain [DrunkAwakening]"
+      "name": "Con una brocca di vino al mio fianco, non ho niente da temere",
+      "desc": "Se ha il valore massimo di [SipOfAlcoholJin], usa 2 Stack per ottenere [DrunkAwakening]"
     },
     {
       "id": 163904,
-      "name": "Night Drifter of the Drunken Palm",
-      "desc": "Encounter Start: Reset this unit's SP to 15\nTake -50% damage from [Combustion], [Laceration], [Vibration], [Burst], and [Sinking] (rounded down)\n\nTake -30% damage from Sinners\n\nIf this unit gained 2 or more [SipOfAlcoholJin] last turn, heal 5 SP for every 10% missing HP at Turn Start (max 40)\n\nWhen entering a new phase, if this unit is Staggered, recover from Stagger"
+      "name": "Vagabondo Notturno del Palmo Ubriaco",
+      "desc": "Inizia l'Incontro con 15 PS\nSubisce -50% danni da [Combustion], [Laceration], [Vibration], [Burst] e [Sinking] (arrotondato per difetto)\n\nSubisce -30% danni dai Peccatori\n\nInizio Turno: Se quest'unità ha ottenuto 2+ [SipOfAlcoholJin] nel turno precedente, recupera 5 PS per ogni 10% dei PV mancanti (max 40)\n\nQuando passa alla fase successiva, se è Stordito, si riprende dallo Stordimento"
     },
     {
       "id": 163905,
-      "name": "River of Blooddrops (血滴成河)",
-      "desc": "Activates if at least 1 enemy has 10+ [Laceration] at Turn End\nAgainst enemies with [Laceration], inflict 1 [DrunkBlood] for every 5 [Laceration] they have (3 times per Sinner)"
+      "name": "Fiume di Sangue (血滴成河)",
+      "desc": "Si attiva se almeno 1 nemico ha 10+ [Laceration] a Fine Turno\ninfligge 1 [DrunkBlood] per ogni 5 [Laceration] sul bersaglio (3 volte per Peccatore)"
     }
   ]
 }
