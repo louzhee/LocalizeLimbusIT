@@ -1257,7 +1257,7 @@
     {
       "id": "Resentment",
       "name": "Risentimento",
-      "desc": "Se il nemico con 'Marchio della Vendetta' viene colpito da un attacco, quest'effetto scade alla fine dell'attacco.\nTermina a Fine Turno",
+      "desc": "Se il nemico con 'Marchio della Vendetta' viene colpito da un attacco, quest'effetto termina alla fine dell'attacco.\nTermina a Fine Turno",
       "undefined": "-"
     },
     {
@@ -1455,7 +1455,7 @@
     {
       "id": "TimeRentalTwoPersonality",
       "name": "Tempo in Prestito",
-      "desc": "A Fine Turno, con 2+ Conteggio:\n- Ottiene (Conteggio Tempo in Prestito - 1) Rapidità, Potere Scontro, e Fragile il turno successivo\n- Se quest'unità dovesse ottienere più Lentezza che Rapidità il turno successivo, l'effetto di Tempo in Prestito scade al turno successivo, e questa unità viene Stordita\n\nFine Turno: A Fine Turno: A 1 Conteggio, ottiene (Tempo in Prestito - 1) Lentezza il turno successivo\nA Fine Turno: Ottiene 1 Potenza, perde Conteggio",
+      "desc": "A Fine Turno, con 2+ Conteggio:\n- Ottiene (Conteggio Tempo in Prestito - 1) Rapidità, Potere Scontro, e Fragile il turno successivo\n- Se quest'unità dovesse ottienere più Lentezza che Rapidità il turno successivo, l'effetto di Tempo in Prestito termina nel turno successivo e questa unità viene Stordita\n\nFine Turno: A Fine Turno: A 1 Conteggio, ottiene (Tempo in Prestito - 1) Lentezza il turno successivo\nA Fine Turno: Ottiene 1 Potenza, perde Conteggio",
       "summary": ""
     },
     {
@@ -1467,13 +1467,13 @@
     {
       "id": "GazePersonality",
       "name": "Sguardo di Disprezzo",
-      "desc": "- Valore Massimo: 7\n- Infligge +7% danni aggiuntivi per ogni Sguardo di Disprezzo\n- A Fine Turno: quest'effetto scade\n- A Fine Turno: se il valore di Sguardo di Disprezzo è 7, al posto di scadere, viene convertito in Disprezzo dello Sguardo nel turno successivo.\n\n[Disprezzo dello Sguardo]\n- Ottiene 7 Protezione\n- Ottiene 7 Danno Diminuito\n- Uno degli slot di quest'unità ottiene +20 One of this unit's Slots ottienes +20 Provocazione\n- Non può ottenere Sguardo di Disprezzo finchè Disprezzo dello Sguardo è attivo\n- A Fine Turno: quest'effetto scade",
+      "desc": "- Valore Massimo: 7\n- Infligge +7% danni aggiuntivi per ogni Sguardo di Disprezzo\n- A Fine Turno: quest'effetto termina\n- A Fine Turno: se il valore di Sguardo di Disprezzo è 7, al posto di terminare viene convertito in Disprezzo dello Sguardo nel turno successivo.\n\n[Disprezzo dello Sguardo]\n- Ottiene 7 Protezione\n- Ottiene 7 Danno Diminuito\n- Uno degli slot di quest'unità ottiene +20 One of this unit's Slots ottienes +20 Provocazione\n- Non può ottenere Sguardo di Disprezzo finchè Disprezzo dello Sguardo è attivo\n- A Fine Turno: quest'effetto termina",
       "summary": ""
     },
     {
       "id": "ContemptPersonality",
       "name": "Disprezzo dello Sguardo",
-      "desc": "- Ottiene 7 Protezione\n- Ottiene 7 Danni ridotti\n- Uno slot Abilità di questa unità ottiene +20 Provocazione\n- Non può ottenere Sguardo di Disprezzo finchè Disprezzo dello Sguardo è attivo\n- A Fine Turno: quest'effetto scade",
+      "desc": "- Ottiene 7 Protezione\n- Ottiene 7 Danni ridotti\n- Uno slot Abilità di questa unità ottiene +20 Provocazione\n- Non può ottenere Sguardo di Disprezzo finchè Disprezzo dello Sguardo è attivo\n- A Fine Turno: quest'effetto termina",
       "summary": ""
     },
     {
@@ -1491,13 +1491,13 @@
     {
       "id": "ChargeLoad",
       "name": "Ricarica",
-      "desc": "- Valore massimo: 6\n- Le Abilità Offensive che hanno consumato Conteggio Carica infliggono +2.5% danni aggiuntivi per ogni valore su sé stesso (max 15%)\n-  Se l'unità che sfrutta quest'effetto è un impiegato di W. Corp, infligge invece il +5% danni aggiuntivi per ogni valore su sé stesso (max 30%)\n- A Fine Turno: quest'effetto scade",
+      "desc": "- Valore massimo: 6\n- Le Abilità Offensive che hanno consumato Conteggio Carica infliggono +2.5% danni aggiuntivi per ogni valore su sé stesso (max 15%)\n-  Se l'unità che sfrutta quest'effetto è un impiegato di W. Corp, infligge invece il +5% danni aggiuntivi per ogni valore su sé stesso (max 30%)\n- A Fine Turno: quest'effetto termina",
       "summary": ""
     },
     {
       "id": "PhotoElectricity",
       "name": "Fotoelettricità",
-      "desc": "Valore Massimo: 3\nQuando quest'unità viene colpita, l'attaccante ottiene Conteggio Carica pari a questo valore (1 volta per Abilità)\n- Se l'attaccante possiede meno di 5 Conteggio Carica, ottiene +3 Carica addizionale\nA Fine Turno: quest'effetto scade",
+      "desc": "Valore Massimo: 3\nQuando quest'unità viene colpita, l'attaccante ottiene Conteggio Carica pari a questo valore (1 volta per Abilità)\n- Se l'attaccante possiede meno di 5 Conteggio Carica, ottiene +3 Carica addizionale\nA Fine Turno: quest'effetto termina",
       "summary": ""
     },
     {
@@ -1853,7 +1853,7 @@
     {
       "id": "CloudWall",
       "name": "Muro Cumuliforme",
-      "desc": "Stack Max: 1\nValore Finale Abilità Difensiva +1\nQuest'effetto scade a Fine Turno o Fine dell'Attacco: 'Regole dei Vicoli'",
+      "desc": "Stack Max: 1\nValore Finale Abilità Difensiva +1\nQuest'effetto termina a Fine Turno o Fine dell'Attacco: 'Regole dei Vicoli'",
       "summary": "Enhance Defense Skill"
     },
     {
@@ -1986,7 +1986,7 @@
     {
       "id": "EntangledCurseTalisman",
       "name": "Talismano Maledetto Contorto",
-      "desc": "- Stack Max: 10\n- Termina a Fine Turno\n- A 10+ Stack, quando subisce 30+ danni da un'Abilità: ottiene +1 Conteggio Lacerazione; Subisce danni da Gola pari alla potenza Lacerazione su questa unità(1 volta per turno)\n- Quando questo effetto scade, ottiene (Stack / 4) Livello Offensivo Diminuito il turno successivo (massimo 2)\n※ Non può ottenere altre Stack di questo effetto quando è già attivo",
+      "desc": "- Stack Max: 10\n- Termina a Fine Turno\n- A 10+ Stack, quando subisce 30+ danni da un'Abilità: ottiene +1 Conteggio Lacerazione; Subisce danni da Gola pari alla potenza Lacerazione su questa unità(1 volta per turno)\n- Quando questo effetto termina, ottiene (Stack / 4) Livello Offensivo Diminuito il turno successivo (massimo 2)\n※ Non può ottenere altre Stack di questo effetto quando è già attivo",
       "summary": "",
       "undefined": "-"
     },
@@ -2486,7 +2486,7 @@
     {
       "id": "SheutFracture",
       "name": "Frattura Sheut",
-      "desc": "- Stack Max: 10\n- Annegamento Speciale\n- Per ogni Stack, subisce +1% danni in più dalle Abilità Accidia e Tristezza\n- A Stack max, ottiene 1 Fragilità Tristezza (una volta per turno), subisce danno da Tristezza pari alla Potenza Annegamento su di sé (perde 1 Conteggio Annegamento), poi scade\n- Se l'unità con quest'effetto muore, trasferisce metà delle sue Stack all'alleato con i PS più alti (arrotondato per difetto)\n- Inizio Turno: Se non ci sono Identità della LCA sul campo, scade",
+      "desc": "- Stack Max: 10\n- Annegamento Speciale\n- Per ogni Stack, subisce +1% danni in più dalle Abilità Accidia e Tristezza\n- A Stack max, ottiene 1 Fragilità Tristezza (una volta per turno), subisce danno da Tristezza pari alla Potenza Annegamento su di sé (perde 1 Conteggio Annegamento), poi termina\n- Se l'unità con quest'effetto muore, trasferisce metà delle sue Stack all'alleato con i PS più alti (arrotondato per difetto)\n- Inizio Turno: Se non ci sono Identità della LCA sul campo, termina",
       "summary": "",
       "undefined": "-"
     },
@@ -2966,7 +2966,7 @@
     {
       "id": "TestWaitingMeursault",
       "name": "Imperfezioni Corrette",
-      "desc": "- Infligge +10% danni\n- Sul Riuso di una Moneta nell'Abilità \"Critique\" di La Docente Fauvista dell'Anulare Rodion, recupera 3 PS (una volta per turn)\n- Inizio Turno: se La Docente Fauvista dell'Anulare Rodion non ha Réflexion, questo effetto scade",
+      "desc": "- Infligge +10% danni\n- Sul Riuso di una Moneta nell'Abilità \"Critique\" di La Docente Fauvista dell'Anulare Rodion, recupera 3 PS (una volta per turn)\n- Inizio Turno: se La Docente Fauvista dell'Anulare Rodion non ha Réflexion, questo effetto termina",
       "summary": "",
       "undefined": "-"
     },
@@ -2987,21 +2987,21 @@
     {
       "id": "IntenseColorsRodion",
       "name": "Palette Vibrante",
-      "desc": "- Stack Max: 4\n- Subisce +(Stack x 2.5)% danni dalle Identità dell'Anulare\n· Se l'attaccante è sia un'Identità dell'Anulare che della Scuola del Fauvismo, subisce invece +(Stack x 5)% danni\n- Inizio Combattimento: ottiene casualmente 1 Sangiunamento, 1 Annegamento, 1 Conteggio Sanguinamento o 1 Conteggio Annegamento (Stack) volte\n- Fine Combattimento: Questo effetto scade. Dimezza le Stack di Colore Sbranato [Rouge] e Colore Sbranato [Bleu] su questa unità (arrotondato per difetto)",
+      "desc": "- Stack Max: 4\n- Subisce +(Stack x 2.5)% danni dalle Identità dell'Anulare\n· Se l'attaccante è sia un'Identità dell'Anulare che della Scuola del Fauvismo, subisce invece +(Stack x 5)% danni\n- Inizio Combattimento: ottiene casualmente 1 Sangiunamento, 1 Annegamento, 1 Conteggio Sanguinamento o 1 Conteggio Annegamento (Stack) volte\n- Fine Combattimento: Questo effetto termina. Dimezza le Stack di Colore Sbranato [Rouge] e Colore Sbranato [Bleu] su questa unità (arrotondato per difetto)",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "ThankyouDocentRodion",
       "name": "L'Hommage",
-      "desc": "- Stack Max: 3\n- Inizio Turno: ottiene casualmente 1 Livello Offensivo Aumentato o 1 Livello Difensivo Aumentato per ogni Stack (max 3 volte)\n- Fine Turno: Questo effetto scade",
+      "desc": "- Stack Max: 3\n- Inizio Turno: ottiene casualmente 1 Livello Offensivo Aumentato o 1 Livello Difensivo Aumentato per ogni Stack (max 3 volte)\n- Fine Turno: Questo effetto termina",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "TestWaitDocentRodion",
       "name": "Réflexion",
-      "desc": "- Stack Max: 2\n- Non può usare \"Critique\" durante il turno in cui l'unità ha questo effetto\n- Inizio Turno: Recupera 5 PS\n- Fine Turno: Perde 1 Stack\n- Quando questo effetto scade, il turno successivo ottiene Stack di L'Hommage pari al numero di Identità Studenti dell'Anulare in campo",
+      "desc": "- Stack Max: 2\n- Non può usare \"Critique\" durante il turno in cui l'unità ha questo effetto\n- Inizio Turno: Recupera 5 PS\n- Fine Turno: Perde 1 Stack\n- Quando questo effetto termina, il turno successivo ottiene Stack di L'Hommage pari al numero di Identità Studenti dell'Anulare in campo",
       "summary": "",
       "undefined": "-"
     },
@@ -3214,7 +3214,7 @@
     {
       "id": "TiedWithRopeID",
       "name": "Preparativi Per il Trasporto Prigionieri",
-      "desc": "-Stack Base: 1\n- Legati al momento {0}\n- In uno Scontro contro nemici che hanno Legato [Hong Lu], Potere Scontro +1\n- Sul Colpo contro nemici che hanno Legato [Hong Lu], infligge 1 Sanguinamento e ottiene 1 Equilibrio (2 Abilità per turno)\n- Se non ci sono nemici Legati, scade",
+      "desc": "-Stack Base: 1\n- Legati al momento {0}\n- In uno Scontro contro nemici che hanno Legato [Hong Lu], Potere Scontro +1\n- Sul Colpo contro nemici che hanno Legato [Hong Lu], infligge 1 Sanguinamento e ottiene 1 Equilibrio (2 Abilità per turno)\n- Se non ci sono nemici Legati, termina",
       "summary": "",
       "undefined": "-",
       "flavor": ""
@@ -3222,7 +3222,7 @@
     {
       "id": "AengduNewArmIshmael",
       "name": "Armamenti Dokkaebi",
-      "desc": "- Subisci -15% danni\n- All'uso di un Abilità, ottiene 1 Rapidità il prossimo turno (2 volte per turno)\n- Fine Combattimento: questo effetto scade, e ottiene +2 Conteggio Equilibrio",
+      "desc": "- Subisci -15% danni\n- All'uso di un Abilità, ottiene 1 Rapidità il prossimo turno (2 volte per turno)\n- Fine Combattimento: questo effetto termina, e ottiene +2 Conteggio Equilibrio",
       "summary": "",
       "undefined": "-"
     },
@@ -3250,7 +3250,7 @@
     {
       "id": "GrudgePersonal",
       "name": "Rancore Crescente",
-      "desc": "- Stack Max: 999\n- \"Per Reclamare le Loro Ossa\" Ottiene (Stack / 100) Potere Finale (max 6; Arrotondato per eccesso)\n- Sul colpo usando la moneta finale di \"Sacrifico la Carne\" o \"Per Reclamare le Loro Ossa\", infligge +(Stack / 10)% danni; poi, questo effetto scade",
+      "desc": "- Stack Max: 999\n- \"Per Reclamare le Loro Ossa\" Ottiene (Stack / 100) Potere Finale (max 6; Arrotondato per eccesso)\n- Sul colpo usando la moneta finale di \"Sacrifico la Carne\" o \"Per Reclamare le Loro Ossa\", infligge +(Stack / 10)% danni; poi, questo effetto termina",
       "summary": "",
       "undefined": "-"
     },
@@ -3264,14 +3264,14 @@
     {
       "id": "RootSoupKimPersonal",
       "name": "Feretro Rancoroso",
-      "desc": "- Quando un alleato, includendo questa unità, subisce danni ai PV, Ottiene Rancore Crescentepari ai danni subiti\n- La Passiva In Memoriam now ignora le condizionali e si attiva al massimo potenziale\n- Quando attivi uns risonanza Superbia, applica Scherma della Patria - Vera Essenza a tutti gli alleati dei Discendenti della Spada oltre a questa unità\n\n- Usando \"Sacrifico la Carne\", fino alla fine dell'Abilità:\n· i PV di questa unità non possono scendere sotto 10 (una volta per turno)\n· Perde (Equilibrio su di sé / 2) Potere Scontro (arrotondato per difetto)\n- Usando \"Per Reclamare le Loro Ossa\", Ottiene 4 Equilibrio\n\n※ Effetti di Scherma della Patria - Vera Essenza:\n- Le Abilità Offensive Base ottengono Potere Finale +(# alleati dei Discendenti della Spada / 3) (max 2, arrotondato per difetto)\n- Se questa unità è un Salsu dei Discendenti della Spada, le Abilità Base ottengono Potere Finale +1 e infliggono +(120 / # monete)% danni\n- Fine Turno: Ottiene 1 Rapidità il turno successivo e questo effetto scade",
+      "desc": "- Quando un alleato, includendo questa unità, subisce danni ai PV, Ottiene Rancore Crescentepari ai danni subiti\n- La Passiva In Memoriam now ignora le condizionali e si attiva al massimo potenziale\n- Quando attivi uns risonanza Superbia, applica Scherma della Patria - Vera Essenza a tutti gli alleati dei Discendenti della Spada oltre a questa unità\n\n- Usando \"Sacrifico la Carne\", fino alla fine dell'Abilità:\n· i PV di questa unità non possono scendere sotto 10 (una volta per turno)\n· Perde (Equilibrio su di sé / 2) Potere Scontro (arrotondato per difetto)\n- Usando \"Per Reclamare le Loro Ossa\", Ottiene 4 Equilibrio\n\n※ Effetti di Scherma della Patria - Vera Essenza:\n- Le Abilità Offensive Base ottengono Potere Finale +(# alleati dei Discendenti della Spada / 3) (max 2, arrotondato per difetto)\n- Se questa unità è un Salsu dei Discendenti della Spada, le Abilità Base ottengono Potere Finale +1 e infliggono +(120 / # monete)% danni\n- Fine Turno: Ottiene 1 Rapidità il turno successivo e questo effetto termina",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "RootSoupKimSatgat",
       "name": "Scherma della Patria - Vera Essenza",
-      "desc": "- Le Abilità Offensive Base ottengono Potere Finale +(# alleati dei Discendenti della Spada / 3) (max 2, arrotondato per difetto)\n- Se questa unità è un Salsu dei Discendenti della Spada, le Abilità Base ottengono Potere Finale +1 e infliggono +(120 / # monete)% danni\n- Fine Turno: Ottiene 1 Rapidità il turno successivo e questo effetto scade",
+      "desc": "- Le Abilità Offensive Base ottengono Potere Finale +(# alleati dei Discendenti della Spada / 3) (max 2, arrotondato per difetto)\n- Se questa unità è un Salsu dei Discendenti della Spada, le Abilità Base ottengono Potere Finale +1 e infliggono +(120 / # monete)% danni\n- Fine Turno: Ottiene 1 Rapidità il turno successivo e questo effetto termina",
       "summary": "",
       "undefined": "-"
     },
@@ -3324,7 +3324,7 @@
     {
       "id": "LookingFutureRodion",
       "name": "Futuro Accelerato",
-      "desc": "- Stack Max: 5\n- Le Abilità Base infliggono +3% danni per ogni (max 15%)\n- Potere Scontro delle Abilità Base +1 per ogni 2 Stack\n- A 5 Stack, Potere Moneta delle Abilità Base +1\n- Questo effetto scade a Fine Abilità",
+      "desc": "- Stack Max: 5\n- Le Abilità Base infliggono +3% danni per ogni (max 15%)\n- Potere Scontro delle Abilità Base +1 per ogni 2 Stack\n- A 5 Stack, Potere Moneta delle Abilità Base +1\n- Questo effetto termina a Fine Abilità",
       "summary": "",
       "undefined": "-"
     },
@@ -3370,7 +3370,7 @@
     {
       "id": "RunSinclair",
       "name": "Dispositivo di Fuga",
-      "desc": "- Quando questa unità subisce danni che portano i suoi PV a 10, i PV di questa unità non scendono al di sotto di 10 per il turno\n- Fine Turno dopo che l'effetto sovracitato si attiva: si riprende dallo Stordimento e si Ritira dall'Incontro (Stordimenti forzati esclusi, non conta come morte; negli Incontri in cui non è possibile Ritirarsi, l'effetto non si attiva e scade a Fine Turno)\n  · Nelle Battaglie Concatenate, gli Slot di questa unità vengono dati all'unità che la Sostituisce e viene mossa nell'ultimo posto dell'Ordine di Schieramento delle Riserve (scappa del tutto dall'Incontro se non ci sono altre Riserve con cui scambiarsi nel turno successivo. Quando torna in battaglia, entra nell'ordine in cui si è ritirata)\n  · Quando torna in battaglia, rientra con lo stesso numero di PV e PS che aveva quando si era ritirata e elimina tutti gli effetti su di sé, tranne alcuni (se questa unità aveva meno di 0 PS quando si è ritirata, i PS tornano invece a 0)",
+      "desc": "- Quando questa unità subisce danni che portano i suoi PV a 10, i PV di questa unità non scendono al di sotto di 10 per il turno\n- Fine Turno dopo che l'effetto sovracitato si attiva: si riprende dallo Stordimento e si Ritira dall'Incontro (Stordimenti forzati esclusi, non conta come morte; negli Incontri in cui non è possibile Ritirarsi, l'effetto non si attiva e termina a Fine Turno)\n  · Nelle Battaglie Concatenate, gli Slot di questa unità vengono dati all'unità che la Sostituisce e viene mossa nell'ultimo posto dell'Ordine di Schieramento delle Riserve (scappa del tutto dall'Incontro se non ci sono altre Riserve con cui scambiarsi nel turno successivo. Quando torna in battaglia, entra nell'ordine in cui si è ritirata)\n  · Quando torna in battaglia, rientra con lo stesso numero di PV e PS che aveva quando si era ritirata e elimina tutti gli effetti su di sé, tranne alcuni (se questa unità aveva meno di 0 PS quando si è ritirata, i PS tornano invece a 0)",
       "summary": "",
       "undefined": "-",
       "flavor": "'... Vivi.'"
@@ -3418,7 +3418,7 @@
     {
       "id": "DawnTeam",
       "name": "Ufficio Alba",
-      "desc": "- Stack Max: 3\n- Ottiene 1 Livello Offensivo per ogni Stack\n- Inizio Turno: A 3 Stack, recupera 5 PS\n- Inizio Turno: Se tutte le altre Identità alleate che hanno questo effetto sono state uccise, l'effetto scade",
+      "desc": "- Stack Max: 3\n- Ottiene 1 Livello Offensivo per ogni Stack\n- Inizio Turno: A 3 Stack, recupera 5 PS\n- Inizio Turno: Se tutte le altre Identità alleate che hanno questo effetto sono state uccise, l'effetto termina",
       "summary": "",
       "undefined": "-",
       "flavor": "L'Ufficio Alba di questo Mondo Specchio, a differenza degli altri, deve ancora perdere completamente il suo fervore. Qualcuno potrebbe ipotizzare ragionevolmente che i due Fixer che comandano in questo ufficio siano abbastanza competenti per trovare lavoro come Grado 1 nella loro vocazione.\n\nTuttavia, va detto che il grado dell'ufficio e dei suoi fixer non varia da quelli osservati in altri Mondi Specchio, dato che le capacità combattive sono a malapena l'unico criterio col quale il grado viene attribuito. Fallire nel soddisfare le condizioni stipulate nelle clausole del contratto per soddisfare il cliente, Il rifiuto di contratti ad alto rischio che contribuiscono all'avanzamento di Grado dei Fixer—queste sono tutte condizioni che bloccano la scalata lungo la gerarchia dei Gradi."
@@ -3454,7 +3454,7 @@
     {
       "id": "CaseOverheating",
       "name": "Bara Surriscaldata",
-      "desc": "- Stack Max: 1\n- Fine Turno:\n· Ottiene 3 Bruciatura il turno successivo\n· Questo effetto scade",
+      "desc": "- Stack Max: 1\n- Fine Turno:\n· Ottiene 3 Bruciatura il turno successivo\n· Questo effetto termina",
       "summary": "",
       "flavor": "\"Tieni a mente, però, che la convenienza è sempre accompagnata da compromessi. Un'arma di questa struttura presenta lati negativi che un'arma standard dell'Officina Stigma non potrebbe possedere—penalità inevitabili che possono solo essere mitigate attraverso l'uso di Singolarità, il pinnacolo delle miriadi di innovazioni tecnologiche della Citta.\"\n\n\"Sarebbe doveroso riconoscere adeguatamente le straordinarie qualità delle Singolari—ehm. Tutto ciò è secondario all'argomento principale. Ritorniamo all'argomento in questione, Sinclair.\""
     },
@@ -3646,7 +3646,7 @@
     {
       "id": "NoirNailDonQuixote",
       "name": "Chiodo Promesso",
-      "desc": "- Stack Max: 30\n- Quando si innesca uno Scoppio Vibrazione tramite effetti dell'Abilità, subisce 1 danno Accidia per ogni Stack (max 10; una volta per Abilità)\n- Fine Turno: A 4+ Stack, ottiene 1 Lentezza il turno successivo\n- Inizio Turno: Se Haute Couture::Responsabile Del Brand Dei Noir Don Quixote non è in campo, scade",
+      "desc": "- Stack Max: 30\n- Quando si innesca uno Scoppio Vibrazione tramite effetti dell'Abilità, subisce 1 danno Accidia per ogni Stack (max 10; una volta per Abilità)\n- Fine Turno: A 4+ Stack, ottiene 1 Lentezza il turno successivo\n- Inizio Turno: Se Haute Couture::Responsabile Del Brand Dei Noir Don Quixote non è in campo, termina",
       "summary": "",
       "undefined": "-",
       "flavor": "Il Martello Prescelto è vincolato dalla promessa di piantare un chiodo. Dunque, ogni volta che il martello cadrà, un chiodo esisterà... anche dove non c'è."
@@ -3717,7 +3717,7 @@
     {
       "id": "BoneNailSinclair",
       "name": "L'Abject",
-      "desc": "- Sanguinamento Speciale\n- Stack Max: 5\n- Subisce +2% danni per ogni Stack dalle Identità \"Le Rouge\" (max 10%)\n- Inizio Turno: Ottiene +1 Conteggio Sanguinamento\n- Fine Turno: Ottiene (Stack / 2) Lentezza il turno successivo (arrotondato per difetto)\n- Inizio Turno: Se Haute Couture::Il Dio Cremisi dei Le Rouge Sinclair non è sul campo, questo effetto scade",
+      "desc": "- Sanguinamento Speciale\n- Stack Max: 5\n- Subisce +2% danni per ogni Stack dalle Identità \"Le Rouge\" (max 10%)\n- Inizio Turno: Ottiene +1 Conteggio Sanguinamento\n- Fine Turno: Ottiene (Stack / 2) Lentezza il turno successivo (arrotondato per difetto)\n- Inizio Turno: Se Haute Couture::Il Dio Cremisi dei Le Rouge Sinclair non è sul campo, questo effetto termina",
       "summary": "",
       "undefined": "-"
     },
@@ -3739,7 +3739,7 @@
     {
       "id": "BuffetFriendShield",
       "name": "Occuparsi del Divino",
-      "desc": "- Difesa Di Supporto Speciale\n- Stack Max: 1\n\n- Quando Haute Couture::Il Dio Cremisi dei Le Rouge Sinclair sta per subire un Attacco Incontrastato da un nemico, usa 1 Stack per ridireazionare il bersaglio del nemico su di sè\n · Poi, copia e usa l'abilità \"La Garde\" di Haute Couture::Il Dio Cremisi dei Le Rouge Sinclair- Quando sono presenti più alleati che hanno Stack di Difesa di Supporto, l'alleato con le Stack maggiori ha la priorità di attivazione più alta\n- Questo effetto viene considerato come Difesa di Supporto e viene considerato nei calcoli delle Stack di Difesa di Supporto\n\n- Fine Turno: Questo effetto scade",
+      "desc": "- Difesa Di Supporto Speciale\n- Stack Max: 1\n\n- Quando Haute Couture::Il Dio Cremisi dei Le Rouge Sinclair sta per subire un Attacco Incontrastato da un nemico, usa 1 Stack per ridireazionare il bersaglio del nemico su di sè\n · Poi, copia e usa l'abilità \"La Garde\" di Haute Couture::Il Dio Cremisi dei Le Rouge Sinclair- Quando sono presenti più alleati che hanno Stack di Difesa di Supporto, l'alleato con le Stack maggiori ha la priorità di attivazione più alta\n- Questo effetto viene considerato come Difesa di Supporto e viene considerato nei calcoli delle Stack di Difesa di Supporto\n\n- Fine Turno: Questo effetto termina",
       "summary": "",
       "undefined": "-",
       "flavor": "È ora di prendersi cura del nostro nuovo Dio."
@@ -3747,7 +3747,7 @@
     {
       "id": "BuffetThirst",
       "name": "Fame Disperata",
-      "desc": "- Livello Offensivo +2\n\n- Quando viene lanciata una Moneta di un'Abilità Base usata contro un nemico, usa 1 Conteggio Carica per infliggere +5% danni\n ·  Le Abilità che infliggono Potenza o Conteggio Sanguinamento infliggono invece +10% danni (Sanguinamento Speciale incluso)\n · A 1+ valore di Buffet sul campo, se questa unità non ha il massimo del Conteggio Carica, usa 1 Buffet per ottenere +1 Conteggio Carica\n · Se sia il Conteggio Carica e Buffet sono a 0, usa invece l'1% dei PV su di sé per attivare l'effetto (arrotondato per difetto; il danno subito da questo effetto non Stordisce o riduce i PV di questa unità al di sotto di 1)\n\n- Fine Turno: Questo effetto scade",
+      "desc": "- Livello Offensivo +2\n\n- Quando viene lanciata una Moneta di un'Abilità Base usata contro un nemico, usa 1 Conteggio Carica per infliggere +5% danni\n ·  Le Abilità che infliggono Potenza o Conteggio Sanguinamento infliggono invece +10% danni (Sanguinamento Speciale incluso)\n · A 1+ valore di Buffet sul campo, se questa unità non ha il massimo del Conteggio Carica, usa 1 Buffet per ottenere +1 Conteggio Carica\n · Se sia il Conteggio Carica e Buffet sono a 0, usa invece l'1% dei PV su di sé per attivare l'effetto (arrotondato per difetto; il danno subito da questo effetto non Stordisce o riduce i PV di questa unità al di sotto di 1)\n\n- Fine Turno: Questo effetto termina",
       "summary": "Consume Conteggio Carica per infliggere più danno",
       "undefined": "-",
       "flavor": "Quanto più acuta è la fame, tanto è più feroce la disperazione.\nPiù ci si spinge oltre, tanto più profondo è il desiderio."
@@ -3776,7 +3776,7 @@
     {
       "id": "NiddlePinnedAlly",
       "name": "Imbalsamato",
-      "desc": "- Stack Max: 1\n- Potere Finale Abilità -1\n- All'Uso delle Abilità Offensive, attiva Sanguinamento su di sé e perde 1 Conteggio Sanguinamento (una volta per Abilità)\n- Fine Turno: Ottiene +2 Conteggio Sanguinamento, 1 Potere Diminuito e 2 Lentezza il turno successivo\n- Fine Turno: Questo effetto scade",
+      "desc": "- Stack Max: 1\n- Potere Finale Abilità -1\n- All'Uso delle Abilità Offensive, attiva Sanguinamento su di sé e perde 1 Conteggio Sanguinamento (una volta per Abilità)\n- Fine Turno: Ottiene +2 Conteggio Sanguinamento, 1 Potere Diminuito e 2 Lentezza il turno successivo\n- Fine Turno: Questo effetto termina",
       "summary": "",
       "undefined": "-"
     },
@@ -3791,14 +3791,14 @@
     {
       "id": "HowlingCocoonAlly",
       "name": "Pianto del Bozzolo - Fragile",
-      "desc": "- Stack Max: 5\n- Potere Finale Abilità Base +1\n- Sul Colpo con Abilità Base, recupera il 3% dei PV (5 volte per turno)\n\n- Inizio Turno: Se l'alleato Haute Couture::Il Dio Cremisi dei Le Rouge Sinclair non è in campo, questo effetto scade",
+      "desc": "- Stack Max: 5\n- Potere Finale Abilità Base +1\n- Sul Colpo con Abilità Base, recupera il 3% dei PV (5 volte per turno)\n\n- Inizio Turno: Se l'alleato Haute Couture::Il Dio Cremisi dei Le Rouge Sinclair non è in campo, questo effetto termina",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "HowlingCocoonTwoAlly",
       "name": "Pianto del Bozzolo - Feroce",
-      "desc": "- Stack Max: 1\n- Potere Finale Abilità Base +1\n- Infligge +10% danni usando le Abilità Base\n- Sul Colpo con Abilità Base, recupera il 6% dei PV (5 volte per turno)\n\n- Inizio Turno: Se l'alleato Haute Couture::Il Dio Cremisi dei Le Rouge Sinclair non è in campo, questo effetto scade",
+      "desc": "- Stack Max: 1\n- Potere Finale Abilità Base +1\n- Infligge +10% danni usando le Abilità Base\n- Sul Colpo con Abilità Base, recupera il 6% dei PV (5 volte per turno)\n\n- Inizio Turno: Se l'alleato Haute Couture::Il Dio Cremisi dei Le Rouge Sinclair non è in campo, questo effetto termina",
       "summary": "",
       "undefined": "-"
     },
@@ -3826,7 +3826,7 @@
     {
       "id": "WarinessHonglu",
       "name": "Punizione Auditiva",
-      "desc": "- Stack Max: 2\n- Perde Livello Offensivo pari alle Stack\n- Se c'è un'Identità che ha Tempo di Ascoltare, subisce +(Stack x 10)% danni dalle Identità \"Le Noir\"\n- Fine Turno: Se c'è un'Identità che ha Tempo di Ascoltare, perde 1 Stack (se l'identità che ha inflitto questo effetto si ritira o viene sconfitta, scade)",
+      "desc": "- Stack Max: 2\n- Perde Livello Offensivo pari alle Stack\n- Se c'è un'Identità che ha Tempo di Ascoltare, subisce +(Stack x 10)% danni dalle Identità \"Le Noir\"\n- Fine Turno: Se c'è un'Identità che ha Tempo di Ascoltare, perde 1 Stack (se l'Identità che ha inflitto questo effetto si ritira o viene sconfitta, l'effetto termina)",
       "summary": "",
       "undefined": "-"
     },
@@ -3876,7 +3876,7 @@
     {
       "id": "DespairKnightEGOAlly",
       "name": "Spada di un Cavaliere Dimenticato",
-      "desc": "- Stack Max: 3\n- Quando l'unità viene colpita da un'Abilità Perforante o Superbia, ottiene 1 Stack (una volta per Abilità)\n · A Stack max, subisce 50 danni Superbia; poi questo effetto scade. Ottiene 1 Fragilità Perforante questo turno e il turno successivo\n- Solo 1 personaggio alla volta può avere questo effetto attivo (l'effetto esistente scade solo quando viene applicato su un bersaglio diverso)",
+      "desc": "- Stack Max: 3\n- Quando l'unità viene colpita da un'Abilità Perforante o Superbia, ottiene 1 Stack (una volta per Abilità)\n · A Stack max, subisce 50 danni Superbia; poi questo effetto termina. Ottiene 1 Fragilità Perforante questo turno e il turno successivo\n- Solo 1 personaggio alla volta può avere questo effetto attivo (l'effetto esistente termina solo quando viene applicato su un bersaglio diverso)",
       "summary": "",
       "undefined": "-"
     },
@@ -3890,14 +3890,14 @@
     {
       "id": "WedgeMarkYellow",
       "name": "Cuneo - Don Quixote",
-      "desc": "- Stack Max: 8\n- A Stack sufficenti, potenzia una determinata Abilità di Fixer dell'Ufficio Cuneo Sinclair\n- Fine Turno: Ottiene +1 Conteggio Vibrazione\n- Inizio Turno: Se non ci sono unità nemiche \"Ufficio Cuneo\" in campo, questo effetto scade",
+      "desc": "- Stack Max: 8\n- A Stack sufficenti, potenzia una determinata Abilità di Fixer dell'Ufficio Cuneo Sinclair\n- Fine Turno: Ottiene +1 Conteggio Vibrazione\n- Inizio Turno: Se non ci sono unità nemiche \"Ufficio Cuneo\" in campo, questo effetto termina",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "WedgeMarkGreen",
       "name": "Cuneo - Sinclair",
-      "desc": "- Stack Max: 8\n- A Stack sufficenti, potenzia una determinata Abilità di Fixer dell'Ufficio Cuneo Don Quixote\n- Fine Turno: Ottiene +1 Conteggio Vibrazione\n- Inizio Turno: Se non ci sono unità nemiche \"Ufficio Cuneo\" in campo, questo effetto scade",
+      "desc": "- Stack Max: 8\n- A Stack sufficenti, potenzia una determinata Abilità di Fixer dell'Ufficio Cuneo Don Quixote\n- Fine Turno: Ottiene +1 Conteggio Vibrazione\n- Inizio Turno: Se non ci sono unità nemiche \"Ufficio Cuneo\" in campo, questo effetto termina",
       "summary": "",
       "undefined": "-"
     },
@@ -3912,7 +3912,7 @@
       "id": "BurningMatch",
       "name": "Fiamma del Quarto Fiammifero",
       "excludeAutoLink": true,
-      "desc": "- Limite max Potenza/Conteggio: 100/4\n- Quando l'unità viene colpita da Abilità che infliggono Potenza, Conteggio Bruciatura o Bruciatura Speciale: A Fine Attacco di quell'Abilità, ottiene 5 Potenza (una volta per Abilità)\n- Fine Turno: Ottiene +1 Conteggio\n- A 4 Conteggio, subisce (Potenza x Conteggio + 44) danni Ira; poi questo effetto scade",
+      "desc": "- Limite max Potenza/Conteggio: 100/4\n- Quando l'unità viene colpita da Abilità che infliggono Potenza, Conteggio Bruciatura o Bruciatura Speciale: A Fine Attacco di quell'Abilità, ottiene 5 Potenza (una volta per Abilità)\n- Fine Turno: Ottiene +1 Conteggio\n- A 4 Conteggio, subisce (Potenza x Conteggio + 44) danni Ira; poi questo effetto termina",
       "summary": "",
       "undefined": "-",
       "flavor": "\"When the light of the third match goes out, and the fourth bursts into flame...\""
