@@ -102,7 +102,7 @@
     {
       "id": 132501,
       "name": "Prescritto Consegnato Su Un Dispositivo",
-      "desc": "A inizio Incontro, ottiene Scudo pari al 20% dei PV max (questo Scudo non scade)\n\nA Inizio Turno:\n- Ottiene [IndexPrescript_Base_2nd] in base al livello di [UnlockBuff_Base]\n- <color=#ff6000><mark=#ff000040><b><u>Infligge [IndexPrescriptTargetToPersonality] ad un nemico casuale e lo bersaglia con ogni Abilità</u></b></mark></color> (esclude certi pattern)\n\nInfligge +2.5% danni all'[IndexPrescriptTargetToPersonality] per ogni [BlessingOfIndexPrescriptEnemy] (max 20%)\n- A 9 [BlessingOfIndexPrescriptEnemy], infligge invece +30% danni su ogni bersaglio",
+      "desc": "A inizio Incontro, ottiene Scudo pari al 20% dei PV max (questo Scudo non termina)\n\nA Inizio Turno:\n- Ottiene [IndexPrescript_Base_2nd] in base al livello di [UnlockBuff_Base]\n- <color=#ff6000><mark=#ff000040><b><u>Infligge [IndexPrescriptTargetToPersonality] ad un nemico casuale e lo bersaglia con ogni Abilità</u></b></mark></color> (esclude certi pattern)\n\nInfligge +2.5% danni all'[IndexPrescriptTargetToPersonality] per ogni [BlessingOfIndexPrescriptEnemy] (max 20%)\n- A 9 [BlessingOfIndexPrescriptEnemy], infligge invece +30% danni su ogni bersaglio",
       "summary": "",
       "undefined": "-"
     },
@@ -131,7 +131,7 @@
     {
       "id": 132505,
       "name": "Forma di Annientamento",
-      "desc": "All'arrivo di Vespa:\n- Se [UnlockBuff_Base] è sotto il livello II, diventa [UnlockBuff_2] e porta le Stack di [BlessingOfIndexPrescriptEnemy] a 6.\nA Inizio Turno, ottiene 1 [DefenseDown] e 2 [KarmaOfIndexStudent] per ogni Stack ottenuta\n- Ottiene 1 [Blandishment_Shin_Enemy] e uno Scudo pari al 50% dei PV max (questo Scudo non scade)\n- Non può ottenere [PressureOfPrescript] tramite la Passiva \"Sprigiona[TabExplain]\"\n- [PressureOfPrescript] diventa [PressureOfPrescript_2nd]. Poi, porta le Stack di [PressureOfPrescript_2nd] al massimo\n- A Inizio Turno, ottiene 1 [PressureOfPrescript_2nd]\n- Porta i PS a 30 e ottiene (SP recuperati / 10) [KarmaOfIndexStudent]\n- I PS di questa unità non possono scendere sotto 0\n\nA 20%- PV, porta le Stack di [PressureOfPrescript_2nd] al massimo",
+      "desc": "All'arrivo di Vespa:\n- Se [UnlockBuff_Base] è sotto il livello II, diventa [UnlockBuff_2] e porta le Stack di [BlessingOfIndexPrescriptEnemy] a 6.\nA Inizio Turno, ottiene 1 [DefenseDown] e 2 [KarmaOfIndexStudent] per ogni Stack ottenuta\n- Ottiene 1 [Blandishment_Shin_Enemy] e uno Scudo pari al 50% dei PV max (questo Scudo non termina)\n- Non può ottenere [PressureOfPrescript] tramite la Passiva \"Sprigiona[TabExplain]\"\n- [PressureOfPrescript] diventa [PressureOfPrescript_2nd]. Poi, porta le Stack di [PressureOfPrescript_2nd] al massimo\n- A Inizio Turno, ottiene 1 [PressureOfPrescript_2nd]\n- Porta i PS a 30 e ottiene (SP recuperati / 10) [KarmaOfIndexStudent]\n- I PS di questa unità non possono scendere sotto 0\n\nA 20%- PV, porta le Stack di [PressureOfPrescript_2nd] al massimo",
       "summary": "",
       "undefined": "-",
       "flavor": "'C-Che persona pericolosa... Di questo passo, potrei non riuscire a ultimare il Prescritto.'"

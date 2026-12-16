@@ -10,7 +10,7 @@
     {
       "id": "TiedRope",
       "name": "Incatenamento",
-      "desc": "- Stack Base: 3\n- Fissa la Velocità di questa unità a 1\n- Fissa il Potere Moneta delle Abilità Base di questà unità a 0\n- Fine Turno: Perde 1 Stack\n- Se l'effetto \"Ordini di Trasporto del Prigioniero\" termina su chi l'ha inflitto, anche questo effetto scade",
+      "desc": "- Stack Base: 3\n- Fissa la Velocità di questa unità a 1\n- Fissa il Potere Moneta delle Abilità Base di questà unità a 0\n- Fine Turno: Perde 1 Stack\n- Se l'effetto \"Ordini di Trasporto del Prigioniero\" termina su chi l'ha inflitto, anche questo effetto termina",
       "summary": "",
       "undefined": "-",
       "flavor": "Look how the baseborn hunt the other baseborn to serve them up to the powers that be."
@@ -18,7 +18,7 @@
     {
       "id": "TiedWithRope",
       "name": "Ordini di Trasporto del Prigioniero",
-      "desc": "- Stack Base: 1\n- Fissa la Velocità di questa unità a 1\n- Questo effetto scade se \"Incatenamento\" inflitto da questa unità termina, o se questa unità viene sconfitta o Stordita\n- Se il bersaglio su cui questa unità ha inflitto \"Incatenamento\" viene sconfitto questo turno, perde \"Ordini di Trasporto del Prigioniero\"",
+      "desc": "- Stack Base: 1\n- Fissa la Velocità di questa unità a 1\n- Questo effetto termina se \"Incatenamento\" inflitto da questa unità termina, o se questa unità viene sconfitta o Stordita\n- Se il bersaglio su cui questa unità ha inflitto \"Incatenamento\" viene sconfitto questo turno, perde \"Ordini di Trasporto del Prigioniero\"",
       "summary": "",
       "undefined": "-"
     },

@@ -167,14 +167,14 @@
     {
       "id": "ReliefSense",
       "name": "Riconoscenza per l'Ascolto",
-      "desc": "- Stack Max: 3\n- Inizio Turno: Ottiene 1 Stack e recupera 10 PS\n- Le Abilità contro il Boss di questa Sezione infliggono +(Stack x 50)% danni; poi, questo effetto scade alla fine dell'Attacco dell'Abilità Usata\n- A 3 Stack, i danni inflitti contro questa unità ignorano i Livelli Difensivi ottenuti da \"Tessuti Stratificati\"",
+      "desc": "- Stack Max: 3\n- Inizio Turno: Ottiene 1 Stack e recupera 10 PS\n- Le Abilità contro il Boss di questa Sezione infliggono +(Stack x 50)% danni; poi, questo effetto termina alla fine dell'Attacco dell'Abilità Usata\n- A 3 Stack, i danni inflitti contro questa unità ignorano i Livelli Difensivi ottenuti da \"Tessuti Stratificati\"",
       "summary": "",
       "flavor": "Grazie... per avermi... ascoltato..."
     },
     {
       "id": "HorribleTerror",
       "name": "Replay Orribilmente Infinito",
-      "desc": "- Stack Max: 1\n- Inizio Turno: Se questa unità è in stato Corrosione E.G.O, infligge -50% danni a tutti i bersagli per questo turno\n- Fine Turno: Questa unità subisce 50% danni ai PV; poi, questo effetto scade (arrotondato per difetto, questo effetto non Stordisce l'unità)",
+      "desc": "- Stack Max: 1\n- Inizio Turno: Se questa unità è in stato Corrosione E.G.O, infligge -50% danni a tutti i bersagli per questo turno\n- Fine Turno: Questa unità subisce 50% danni ai PV; poi, questo effetto termina (arrotondato per difetto, questo effetto non Stordisce l'unità)",
       "summary": "",
       "flavor": "Finché non ascolterai... finché non udirai davvero l'annuncio del Grand Magasin... ascolta... ancora... e ancora..."
     },
@@ -242,7 +242,7 @@
     {
       "id": "NiddleExpected",
       "name": "Ago Perfora Lingua",
-      "desc": "- Se questa unità ha equipaggiato un'Abilità Difensiva:\n· Perde 1 Chiodillo su di sé\n· Questo effetto scade\n\n- Fine Turno: Ottiene 3 Chiodillo; poi l'effetto scade",
+      "desc": "- Se questa unità ha equipaggiato un'Abilità Difensiva:\n· Perde 1 Chiodillo su di sé\n· Questo effetto termina\n\n- Fine Turno: Ottiene 3 Chiodillo; poi l'effetto termina",
       "summary": "",
       "undefined": "-",
       "flavor": "Per rimuovere un chiodo fisso, bisogna prima fermarsi brevemente."
@@ -273,28 +273,28 @@
     {
       "id": "Nutrition",
       "name": "Un Qualcosa di Afferrato.",
-      "desc": "- Stack Max: 5\n- Fine Turno: Ottiene +(Stack x 2) Conteggio Pulsazione il turno successivo; poi questo effetto scade\n- Se questo effetto ha le Stack massime quando scade, tutte le Parti ottengono Scudo pari al 3% dei PV del Nucleo il turno successivo (lo Scudo ottenuto con questo effetto non scade a Fine Turno)",
+      "desc": "- Stack Max: 5\n- Fine Turno: Ottiene +(Stack x 2) Conteggio Pulsazione il turno successivo; poi questo effetto termina\n- Se questo effetto ha le Stack massime quando termina, tutte le Parti ottengono Scudo pari al 3% dei PV del Nucleo il turno successivo (lo Scudo ottenuto con questo effetto non termina a Fine Turno)",
       "summary": "",
       "flavor": "Tutto ciò che è desiderabile e che gli altri posseggono sarebbe dovuto essere mio dall'inizio. Non si tratta di furto, ma di riappropriazione legittima."
     },
     {
       "id": "Gourmandise",
       "name": "Furia Incontrollabile",
-      "desc": "- Stack Base: 3\n- Infligge +5% danni per ogni 3 Sanguinamento su di sé (max 30%)\n- Tutte le Parti non possono essere Stordite; subisce -75% danni da Sanguinamento\n- Fine Turno: Perde 1 Stack\n- Usa tutto il Conteggio Pulsazione quando questo effetto scade",
+      "desc": "- Stack Base: 3\n- Infligge +5% danni per ogni 3 Sanguinamento su di sé (max 30%)\n- Tutte le Parti non possono essere Stordite; subisce -75% danni da Sanguinamento\n- Fine Turno: Perde 1 Stack\n- Usa tutto il Conteggio Pulsazione quando questo effetto termina",
       "summary": "",
       "flavor": "Ogni frammento disparato della sua anatomia sussulta e si contorce, cercando di strapparsi via. Ironicamente, una simile furia incontrollabile unisce il corpo."
     },
     {
       "id": "BuffetSick",
       "name": "Sacca della Sofferenza",
-      "desc": "- Stack Max: 30\n- Fine Turno: Questo effetto scade quando scade Furia Incontrollabile. Poi questa unità ottiene 1 Fragile il turno successivo per ogni 5 Stack",
+      "desc": "- Stack Max: 30\n- Fine Turno: Questo effetto termina quando Furia Incontrollabile termina. Poi questa unità ottiene 1 Fragile il turno successivo per ogni 5 Stack",
       "summary": "",
       "flavor": "Questo organo è il punto di arrivo di tutti gli stimoli sensoriali dolorosi.\nQuando scoppia, soffocherà ogni ragione e rivelerà il dolore nella sua forma più pura."
     },
     {
       "id": "SavePlacenta",
       "name": "Auto-conservazione",
-      "desc": "- Quando Lifecord sta per ricevere un Attacco Incontrastato da un nemico, usa 1 Stack per reindirizzare il nemico verso il Corpo; poi usa l'Abilità speciale Difesa di Support\n- Fine Turno: Questo effetto scade",
+      "desc": "- Quando Lifecord sta per ricevere un Attacco Incontrastato da un nemico, usa 1 Stack per reindirizzare il nemico verso il Corpo; poi usa l'Abilità speciale Difesa di Support\n- Fine Turno: Questo effetto termina",
       "summary": ""
     },
     {
@@ -307,7 +307,7 @@
     {
       "id": "DeterioratingBody",
       "name": "Attaccamento Istintivo alla Vita",
-      "desc": "- Stack Max: 5\n- I PV non scendono al di sotto di 1\n- Quando colpita, perde 1 Stack (2 volte per Abilità)\n- Fine Turno: Perde 1 Stack; questa unità viene sconfitta quando questo effto scade",
+      "desc": "- Stack Max: 5\n- I PV non scendono al di sotto di 1\n- Quando colpita, perde 1 Stack (2 volte per Abilità)\n- Fine Turno: Perde 1 Stack; questa unità viene sconfitta quando questo effetto termina",
       "summary": "",
       "flavor": "Il suo istinto di attaccarsi alla vita è davvero tenace ma, alla fine, arriva il momento in cui bisogna lasciare la presa."
     },

@@ -5,13 +5,13 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Hardblood Stab",
+                    "name": "Affondo del Sangue Coagulato",
                     "desc": "",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                                 }
                             ]
                         }
@@ -24,33 +24,33 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Hardblood Cleave",
-                    "desc": "[WhenUse] If the target has 8+ [Laceration], deal +20% damage",
+                    "name": "Taglio del Sangue Coagulato",
+                    "desc": "[WhenUse] Se il bersaglio ha 8+ [Laceration], infligge +20% danni",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] At 6+ [Laceration], gain 1 [HardenedBlood]"
+                                    "desc": "[OnSucceedAttack] A 6+ [Laceration], ottiene 1 [HardenedBlood]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] Gain 8 [Laceration] and 1 [BloodScissor]"
+                                    "desc": "[OnSucceedAttack] Ottiene 8 [Laceration] e 1 [BloodScissor]"
                                 }
                             ]
                         }
@@ -63,20 +63,20 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Hardblood Powercleave",
-                    "desc": "[WhenUse] If the target has 6+ [Laceration], Base Power +1\nDeal +5% damage for every [HardenedBlood] (max 25%)\n[EndSkill] Consume all [HardenedBlood] and [BloodScissor]",
+                    "name": "Taglio Potente del Sangue Coagulato",
+                    "desc": "[WhenUse] Se il bersaglio ha 6+ [Laceration], Potere Base +1\nInfligge +5% danni per ogni [HardenedBlood] (max 25%)\n[EndSkill] Perde tutto il [HardenedBlood] e ogni [BloodScissor]",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 3 [Laceration] and +2 [Laceration] Count"
+                                    "desc": "[OnSucceedAttack] Infligge 3 [Laceration] e +2 Conteggio [Laceration]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Heal ([Laceration] on target)% PV (max 20%)"
+                                    "desc": "[OnSucceedAttack] Recupera ([Laceration] sul bersaglio)% PV (max 20%)"
                                 }
                             ]
                         }
@@ -90,12 +90,12 @@
                 {
                     "level": 1,
                     "name": "Contrattacco",
-                    "desc": "[WhenUse] Base Power +1 for every [HardenedBlood] on self",
+                    "desc": "[WhenUse] Potere Base +1 per ogni [HardenedBlood]",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttackHead] Inflict 2 [Laceration]"
+                                    "desc": "[OnSucceedAttackHead] Infligge 2 [Laceration]"
                                 }
                             ]
                         }
@@ -108,13 +108,13 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Hardblood Wedge",
+                    "name": "Lancia di Sangue Coagulato",
                     "desc": "",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                                    "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                                 }
                             ]
                         }
@@ -127,33 +127,33 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Hardblood Chop",
-                    "desc": "[WhenUse] If the target has 4+ [Laceration], deal +10% damage",
+                    "name": "Colpo del Sangue Coagulato",
+                    "desc": "[WhenUse] Se il bersaglio ha 4+ [Laceration], infligge +10% danni",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                                    "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                                    "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] At 6+ [Laceration], gain 1 [HardenedBlood]"
+                                    "desc": "[OnSucceedAttack] A 6+ [Laceration], ottiene 1 [HardenedBlood]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                                    "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] Gain 8 [Laceration] and 1 [BloodScissor]"
+                                    "desc": "[OnSucceedAttack] Ottiene 8 [Laceration] e 1 [BloodScissor]"
                                 }
                             ]
                         }
@@ -166,20 +166,20 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Hardblood Powerchop",
-                    "desc": "[WhenUse] If the target has 6+ [Laceration] Count, Base Power +1\nDeal +5% damage for every [HardenedBlood] (max 25%)\n[EndSkill] Consume all [HardenedBlood] and [BloodScissor]",
+                    "name": "Colpo Potente del Sangue Coagulato",
+                    "desc": "[WhenUse] Se il bersaglio ha 6+ Conteggio [Laceration], Potere Base +1\nInfligge +5% danni per ogni [HardenedBlood] (max 25%)\n[EndSkill] Perde tutto il [HardenedBlood] e ogni [BloodScissor]",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 3 [Laceration] and +2 [Laceration] Count"
+                                    "desc": "[OnSucceedAttack] Infligge 3 [Laceration] e +2 Conteggio [Laceration]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Heal ([Laceration] on target)% PV (max 20%)"
+                                    "desc": "[OnSucceedAttack] Recupera ([Laceration] sul bersaglio)% PV (max 20%)"
                                 }
                             ]
                         }
@@ -193,12 +193,12 @@
                 {
                     "level": 1,
                     "name": "Contrattacco",
-                    "desc": "[WhenUse] Base Power +1 for every [HardenedBlood] on self",
+                    "desc": "[WhenUse] Potere Base +1 per ogni [HardenedBlood]",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttackHead] Inflict 2 [Laceration]"
+                                    "desc": "[OnSucceedAttackHead] Infligge 2 [Laceration]"
                                 }
                             ]
                         }
@@ -211,20 +211,20 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "It's a Festival, a Festival!",
+                    "name": "È una Festa, una Festa!",
                     "desc": "",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                                 }
                             ]
                         }
@@ -237,16 +237,16 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Let's Dress Up",
-                    "desc": "[WhenUse] If the target has 6+ [Laceration], deal +20% damage",
+                    "name": "Vestiamoci per Bene",
+                    "desc": "[WhenUse] Se il bersaglio ha 6+ [Laceration], infligge +20% danni",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict +3 [Laceration] Count"
+                                    "desc": "[OnSucceedAttack] Infligge +3 Conteggio [Laceration]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] If the target has 5+ [Laceration], gain 1 [HardenedBlood]"
+                                    "desc": "[OnSucceedAttack] Se il bersaglio ha 5+ [Laceration], ottiene 1 [HardenedBlood]"
                                 }
                             ]
                         }
@@ -259,20 +259,20 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "We've an Event for You!",
-                    "desc": "[WhenUse] Consume up to 50 [BloodDinner]; gain 1 [BloodScissor] for every 10 [BloodDinner] consumed\n[WhenUse] If this unit failed to consume [BloodDinner] with this Skill, gain 5 [Laceration] and 1 [HardenedBlood].\n[WhenUse] If the target has 5+ [Laceration], Coin Power +1",
+                    "name": "C'è un Evento Speciale Pronto per Voi!",
+                    "desc": "[WhenUse] Consuma fino a 50 [BloodDinner] e ottiene 1 [BloodScissor] per ogni 10 [BloodDinner] consumata\n[WhenUse] Se quest'Abilità non ha consumato [BloodDinner], ottiene 5 [Laceration] e 1 [HardenedBlood].\n[WhenUse] Se il bersaglio ha 5+ [Laceration], Potere Moneta +1",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                                 }
                             ]
                         }
@@ -285,8 +285,8 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Don't Rush Me",
-                    "desc": "[WhenUse] If the target has 5+ [Laceration], Coin Power +1\n[WhenUse] Clash Power +1 for every [BloodScissor] (max 3)\nDeal +7% damage for every [HardenedBlood] (max 35%)\n[EndSkill] Consume all [HardenedBlood]",
+                    "name": "Non Mettermi Fretta!",
+                    "desc": "[WhenUse] Se il bersaglio ha 5+ [Laceration], Potere Moneta +1\n[WhenUse] Potere Scontro +1 per ogni [BloodScissor] (max 3)\nInfligge +7% danni per ogni [HardenedBlood] (max 35%)\n[EndSkill] Perde tutto il [HardenedBlood]",
                     "coinlist": [
                         {
                             "coindescs": [
@@ -294,7 +294,7 @@
                                     "desc": "[SuperCoin]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttackHead] Inflict 8 [Laceration]"
+                                    "desc": "[OnSucceedAttackHead] Infligge 8 [Laceration]"
                                 }
                             ]
                         },
@@ -302,10 +302,10 @@
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Consume up to 5 [BloodScissor] and deal +(20 * consumed [BloodScissor])% damage (max 100%)"
+                                    "desc": "[OnSucceedAttack] Usa fino a 5 [BloodScissor] per infliggere +(20 * [BloodScissor] usato)% danni (max 100%)"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] Heal ([Laceration] Potency on target)% PV (max 30%)"
+                                    "desc": "[OnSucceedAttack] Recupera ([Laceration] sul bersaglio)% PV (max 30%)"
                                 }
                             ]
                         }
@@ -319,12 +319,12 @@
                 {
                     "level": 1,
                     "name": "Contrattacco",
-                    "desc": "[WhenUse] At 1+ [BloodScissor], Base Power +1\n[WhenUse] At 3+ [HardenedBlood], Coin Power +1",
+                    "desc": "[WhenUse] A 1+ [BloodScissor], Potere Base +1\n[WhenUse] A 3+ [HardenedBlood], Potere Moneta +1",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                                 }
                             ]
                         }
@@ -337,20 +337,20 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "More, More!",
+                    "name": "Ancora, Ancora!",
                     "desc": "",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                                    "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                                    "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                                 }
                             ]
                         }
@@ -363,16 +363,16 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "I'll Have Some More",
-                    "desc": "[WhenUse] If the target has 4+ [Laceration], deal +10% damage",
+                    "name": "Ne Voglio Ancora!",
+                    "desc": "[WhenUse] Se il bersaglio ha 4+ [Laceration], infligge +10% danni",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 4 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 4 [Laceration]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] If the target has 5+ [Laceration], gain 1 [HardenedBlood]"
+                                    "desc": "[OnSucceedAttack] Se il bersaglio ha 5+ [Laceration], ottiene 1 [HardenedBlood]"
                                 }
                             ]
                         }
@@ -385,20 +385,20 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "What Heavenly Taste!",
-                    "desc": "[WhenUse] Consume up to 50 [BloodDinner]; gain 1 [BloodScissor] for every 10 [BloodDinner] consumed\n[WhenUse] If this unit failed to consume [BloodDinner] with this Skill, gain 5 [Laceration] and 1 [HardenedBlood].\n[WhenUse] If the target has 5+ [Laceration], Coin Power +1",
+                    "name": "Che Gusto Eccellente!",
+                    "desc": "[WhenUse] Consuma fino a 50 [BloodDinner] e ottiene 1 [BloodScissor] per ogni 10 [BloodDinner] consumata\n[WhenUse] Se quest'Abilità non ha consumato [BloodDinner], ottiene 5 [Laceration] e 1 [HardenedBlood].\n[WhenUse] Se il bersaglio ha 5+ [Laceration], Potere Moneta +1",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                                 }
                             ]
                         }
@@ -411,8 +411,8 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "You Rat Bastard!",
-                    "desc": "[WhenUse] If the target has 5+ [Laceration], Coin Power +1\n[WhenUse] Clash Power +1 for every [BloodScissor] (max 3)\nDeal +7% damage for every [HardenedBlood] (max 35%)\n[EndSkill] Consume all [HardenedBlood]",
+                    "name": "Brutto Verme!",
+                    "desc": "[WhenUse] Se il bersaglio ha 5+ [Laceration], Potere Moneta +1\n[WhenUse] Potere Scontro +1 per ogni [BloodScissor] (max 3)\nInfligge +7% danni per ogni [HardenedBlood] (max 35%)\n[EndSkill] Perde tutto il [HardenedBlood]",
                     "coinlist": [
                         {
                             "coindescs": [
@@ -420,7 +420,7 @@
                                     "desc": "[SuperCoin]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 8 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 8 [Laceration]"
                                 }
                             ]
                         },
@@ -428,10 +428,10 @@
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Consume up to 5 [BloodScissor] and deal +(20 * consumed [BloodScissor])% damage (max 100%)"
+                                    "desc": "[OnSucceedAttack] Usa fino a 5 [BloodScissor] per infliggere +(20 * [BloodScissor] usato)% danni (max 100%)"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] Heal ([Laceration] Potency on target)% PV (max 30%)"
+                                    "desc": "[OnSucceedAttack] Recupera ([Laceration] sul bersaglio)% PV (max 20%)"
                                 }
                             ]
                         }
@@ -445,12 +445,12 @@
                 {
                     "level": 1,
                     "name": "Contrattacco",
-                    "desc": "[WhenUse] At 1+ [BloodScissor], Base Power +1\n[WhenUse] At 3+ [HardenedBlood], Coin Power +1",
+                    "desc": "[WhenUse] A 1+ [BloodScissor], Potere Base +1\n[WhenUse] A 3+ [HardenedBlood], Potere Moneta +1",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                                 }
                             ]
                         }
@@ -463,16 +463,16 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Slam",
-                    "desc": "If the target has 5+ [Burst], deal +10% damage",
+                    "name": "Sbatti",
+                    "desc": "Se il bersaglio ha 5+ [Burst], infligge +10% danni",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 3 [Burst]"
+                                    "desc": "[OnSucceedAttack] Infligge 3 [Burst]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [DefenseDown]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [DefenseDown]"
                                 }
                             ]
                         }
@@ -485,23 +485,23 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Crush Wounds",
-                    "desc": "If the target has 5+ [Burst], Base Power +1",
+                    "name": "Frantuma Ferite",
+                    "desc": "Se il bersaglio ha 5+ [Burst], Potere Base +1",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [Burst]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [TakeHpHealReduce]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [TakeHpHealReduce]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] If the target has 5+ [Burst], inflict 1 [TakeHpHealReduce] as well"
+                                    "desc": "[OnSucceedAttack] Se il bersaglio ha 5+ [Burst], infligge 1 [TakeHpHealReduce]"
                                 }
                             ]
                         }
@@ -514,26 +514,26 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Wild Swinging",
-                    "desc": "[WhenUse] If the target has 10+ [Burst] Count: this Skill does not consume target's [Burst] Count On Hit",
+                    "name": "Martellate Feroci",
+                    "desc": "[WhenUse] Se il bersaglio ha 10+ Conteggio [Burst]: Quest'Abilità non consuma Conteggio [Burst] Sul Colpo",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                                    "desc": "[OnSucceedAttack] Infligge +1 Conteggio [Burst]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [Vulnerable]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [Vulnerable]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 4 [Burst]"
+                                    "desc": "[OnSucceedAttack] Infligge 4 [Burst]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] If target has 10+ [Burst], deal +30% damage"
+                                    "desc": "[OnSucceedAttack] Se il bersaglio ha 10+ [Burst], infligge +30% danni"
                                 }
                             ]
                         }
@@ -546,8 +546,8 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Hemostasis",
-                    "desc": "[WhenUse] If this unit has [Laceration], lose 2 [Laceration] (does not drop below 1)",
+                    "name": "Emostasi",
+                    "desc": "[WhenUse] Se quest'unità ha [Laceration], rimuove 2 [Laceration] su di sé (non scende sotto 1)",
                     "coinlist": [
                         {
                             "coindescs": [
@@ -565,16 +565,16 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Slam",
-                    "desc": "If the target has 3+ [Burst] Count, deal +10% damage",
+                    "name": "Sbatti",
+                    "desc": "Se il bersaglio ha 3+ Conteggio [Burst], infligge +10% danni",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict +2 [Burst] Count"
+                                    "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Burst]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [DefenseDown]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [DefenseDown]"
                                 }
                             ]
                         }
@@ -587,23 +587,23 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Crush Wounds",
-                    "desc": "If the target has 3+ [Burst] Count, Base Power +1",
+                    "name": "Frantuma Ferite",
+                    "desc": "Se il bersaglio ha 3+ Conteggio [Burst], Potere Base +1",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                                    "desc": "[OnSucceedAttack] Infligge +1 Conteggio [Burst]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [TakeHpHealReduce]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [TakeHpHealReduce]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] If the target has 5+ [Burst], inflict 1 [TakeHpHealReduce] as well"
+                                    "desc": "[OnSucceedAttack] Se il bersaglio ha 5+ [Burst], infligge 1 [TakeHpHealReduce]"
                                 }
                             ]
                         }
@@ -616,26 +616,26 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Wild Swinging",
-                    "desc": "[WhenUse] If the target has 10+ [Burst] Count: this Skill does not consume target's [Burst] Count On Hit",
+                    "name": "Martellate Feroci",
+                    "desc": "[WhenUse] Se il bersaglio ha 10+ Conteggio [Burst]: Quest'Abilità non consuma Conteggio [Burst] Sul Colpo",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict +2 [Burst] Count"
+                                    "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Burst]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [Vulnerable]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [Vulnerable]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 3 [Burst]"
+                                    "desc": "[OnSucceedAttack] Infligge 3 [Burst]"
                                 },
                                 {
-                                    "desc": "[OnSucceedAttack] If target has 10+ [Burst], deal +30% damage"
+                                    "desc": "[OnSucceedAttack] Se il bersaglio ha 10+ [Burst], infligge +30% danni"
                                 }
                             ]
                         }
@@ -648,8 +648,8 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Hemostasis",
-                    "desc": "[WhenUse] If this unit has [Laceration], lose 2 [Laceration] (does not drop below 1)",
+                    "name": "Emostasi",
+                    "desc": "[WhenUse] Se quest'unità ha [Laceration], rimuove 2 [Laceration] su di sé (non scende sotto 1)",
                     "coinlist": [
                         {
                             "coindescs": [
@@ -667,23 +667,23 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Plain Villainy",
-                    "desc": "[WhenUse] Gain 2 [Breath]",
+                    "name": "Villanerie",
+                    "desc": "[WhenUse] Ottiene 2 [Breath]",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [Laceration]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [Paralysis]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [Paralysis]"
                                 },
                                 {
-                                    "desc": "[CriticalOnSucceedAttack] Deal +20% damage"
+                                    "desc": "[CriticalOnSucceedAttack] Infligge +20% danni"
                                 }
                             ]
                         }
@@ -696,23 +696,23 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Bullying",
-                    "desc": "[WhenUse] Gain 2 [Breath]",
+                    "name": "Bullismo",
+                    "desc": "[WhenUse] Ottiene 2 [Breath]",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [Vulnerable]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [Vulnerable]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [DefenseDown]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [DefenseDown]"
                                 },
                                 {
-                                    "desc": "[CriticalOnSucceedAttack] If the target has [TrulyWeak], deal +30% damage"
+                                    "desc": "[CriticalOnSucceedAttack] Se il bersaglio ha [TrulyWeak], infligge +30% danni"
                                 }
                             ]
                         }
@@ -731,7 +731,7 @@
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                                    "desc": "[OnSucceedAttack] Infligge 2 [Burst]"
                                 }
                             ]
                         }
@@ -745,19 +745,19 @@
                 {
                     "level": 1,
                     "name": "\"Krrr...\"",
-                    "desc": "If the target has 5+ [Laceration], deal +10% damage",
+                    "desc": "Se il bersaglio ha 5+ [Laceration], infligge +10% danni",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [Burst]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                                 }
                             ]
                         }
@@ -770,27 +770,27 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Listen, you sod. It's— \"Grrrr.\"",
-                    "desc": "If the target has 5+ [Laceration], Coin Power +1",
+                    "name": "Ok, adesso basta. Mi sto— \"Grrrr.\"",
+                    "desc": "Se il bersaglio ha 5+ [Laceration], Potere Moneta +1",
                     "coinlist": [
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 1 [Vulnerable]"
+                                    "desc": "[OnSucceedAttack] Infligge 1 [Vulnerable]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                                    "desc": "[OnSucceedAttack] Infligge 2 [Burst]"
                                 }
                             ]
                         },
                         {
                             "coindescs": [
                                 {
-                                    "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                                    "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                                 }
                             ]
                         }
@@ -804,7 +804,7 @@
                 {
                     "level": 1,
                     "name": "...",
-                    "desc": "[WhenUse] Gain 1 [Protection]",
+                    "desc": "[WhenUse] Ottiene 1 [Protection]",
                     "coinlist": [
                         {
                             "coindescs": [
@@ -822,8 +822,8 @@
             "levelList": [
                 {
                     "level": 1,
-                    "name": "Oi, can we stop now?",
-                    "desc": "[WhenUse] Gain 1 [Enhancement] next turn",
+                    "name": "Oi, la piantiamo?",
+                    "desc": "[WhenUse] Ottiene 1 [Enhancement] nel turno successivo",
                     "coinlist": [
                         {
                             "coindescs": [
