@@ -237,7 +237,7 @@
         {
           "level": 1,
           "name": "Braccio Serpentino Allungabile",
-          "desc": "[WhenUse] Potere Moneta +1 per ogni 8 ([Breath] su di sé + [Burst] sul bersaglio) (max 3)\n[BeforeAttack] Se questa unità ha [SnakeStance], Portata Attacco +2\n- Diventa una [WideAreaRampage]\n- Se attacca più volte lo stesso bersaglio, se questo ha 2 o meno Conteggio [Burst], infligge +1 Conteggio [Burst] e consuma 1 [BurstPoison]\n[WinDuel] Infligge +1 Conteggio [Burst] on all targets",
+          "desc": "[WhenUse] Potere Moneta +1 per ogni 8 ([Breath] su di sé + [Burst] sul bersaglio) (max 3)\n[BeforeAttack] Se questa unità ha [SnakeStance], Portata Attacco +2\n- Diventa una [WideAreaRampage]\n- Se attacca più volte lo stesso bersaglio, se questo ha 1 o meno Conteggio [Burst], infligge +1 Conteggio [Burst] e consuma 1 [BurstPoison]\n[WinDuel] Infligge +1 Conteggio [Burst] on all targets",
           "coinlist": [
             {
               "coindescs": [
@@ -287,7 +287,7 @@
                   "desc": "Se questa unità ha [SnakeStance], infligge +100% danni"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Consuma 5 [BurstPoison] per ogni [SnakeStance] su di sé (once per turn)"
+                  "desc": "[OnSucceedAttack] Se questa unità ha [SnakeStance], consuma 5 [BurstPoison]"
                 },
                 {
                   "desc": "[OnSucceedAttack] Infligge 10 [Burst]"
