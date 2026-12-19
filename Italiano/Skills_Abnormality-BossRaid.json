@@ -1025,20 +1025,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Frontal Swirl (前旋斬)",
-          "desc": "[WhenUse] Gain 5 [Breath]",
+          "name": "Vortice Frontale (前旋斬)",
+          "desc": "[WhenUse] Ottiene 5 [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                 }
               ]
             }
@@ -1051,20 +1051,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Way of the Open-throat Chugging (咽道酒)",
-          "desc": "[WhenUse] Gain +3 [Breath] Count",
+          "name": "La Via dello Scolare a Gola Aperta (咽道酒)",
+          "desc": "[WhenUse] Ottiene +3 Conteggio [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                 }
               ]
             }
@@ -1077,8 +1077,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Waterfall (落酒)",
-          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 3)\n[WhenUse] Gain 5 [Breath]\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Cascata (落酒)",
+          "desc": "[WhenUse] Potere Finale +1 per ogni 3 ([Breath] su di sé + [Laceration] sul bersaglio) (max 3)\n[WhenUse] Ottiene 5 [Breath]\n[DefeatDuel] Infligge -80% danni e non può Stordire i bersagli",
           "coinlist": [
             {
               "coindescs": [
@@ -1086,7 +1086,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                 }
               ]
             },
@@ -1096,7 +1096,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                 }
               ]
             },
@@ -1106,10 +1106,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +3 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Infligge +3 Conteggio [Laceration]"
                 }
               ]
             }
@@ -1122,8 +1122,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunklaim (取)",
-          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 3)\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Ebbricidio (取)",
+          "desc": "[WhenUse] Potere Finale +1 per ogni 3 ([Breath] su di sé + [Laceration] sul bersaglio) (max 3)\n[DefeatDuel] Infligge -80% danni e non può Stordire i bersagli",
           "coinlist": [
             {
               "coindescs": [
@@ -1131,7 +1131,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                 }
               ]
             },
@@ -1141,7 +1141,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                 }
               ]
             },
@@ -1151,10 +1151,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "Deal +1% damage for every ([Laceration] + [Laceration] Count) on the target (max 20%)"
+                  "desc": "Infligge +1% danni per ogni (Potenza + Conteggio [Laceration]) sul bersaglio (max 20%)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Reuse this Coin once</color></mark></b></u> (once per Skill)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Riusa questa Moneta una volta</color></mark></b></u>"
                 }
               ]
             }
@@ -1167,19 +1167,19 @@
       "levelList": [
         {
           "level": 1,
-          "name": "True Decapitation Deathblow (眞鎭終斬)",
-          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 4)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>If the main target has [DrunkBlood]</color></mark></b></u>, convert all Coins of this Skill to [SuperCoin]s\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Decapitazione Letale Sicura (眞鎭終斬)",
+          "desc": "[WhenUse] Potere Finale +1 per ogni 3 ([Breath] su di sé + [Laceration] sul bersaglio) (max 4)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Se il bersaglio principale ha [DrunkBlood]</color></mark></b></u>, converte ogni Moneta di quest'Abilità in [SuperCoin]\n[DefeatDuel] Infligge -80% danni e non può Stordire i bersagli",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "Deal +1% damage for every ([Laceration] + [Laceration] Count) on the main target (max 100%)"
+                  "desc": "Infligge +1% danni per ogni (Potenza + Conteggio [Laceration]) sul bersaglio principale (max 100%)"
                 },
                 {
-                  "desc": "Deal +10% damage for every 1 [DrunkBlood] on target (max 50%)"
+                  "desc": "Infligge +10% danni per ogni [DrunkBlood] sul bersaglio (max 50%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal (([DrunkBlood] on target x 5)% of this Coin's final damage) Lust damage"
+                  "desc": "[OnSucceedAttack] Infligge (([DrunkBlood] sul bersaglio x 5)% del danno finale di questa Moneta) danni da Lussuria"
                 }
               ]
             }
@@ -1192,8 +1192,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunken Shadowwalking (醉影步)",
-          "desc": "[WhenUse] Base Power +3 <color=#ff6000><mark color=#ff000040><b><u>for every other surviving ally</color></mark></b></u> (max 12)\n[OnSucceedEvade] Gain 3 [Breath]\n[EndBattle] Gain +2 [Breath] Count",
+          "name": "Passo d'Ombra Inebriato (醉影步)",
+          "desc": "[WhenUse] Potere Base +3 <color=#ff6000><mark color=#ff000040><b><u>per ogni altro alleato in vita</color></mark></b></u> (max 12)\n[OnSucceedEvade] Ottiene 3 [Breath]\n[EndBattle] Ottiene +2 Conteggio [Breath]",
           "coinlist": [
             {}
           ]
@@ -1205,8 +1205,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Make Ready for the Snake Hunt!",
-          "desc": "[SupportAlly]\nTargets the <color=#ff6000><mark color=#ff000040><b><u>Heishou Pack - Si</color></mark></b></u> ally with the lowest HP (cancel this Skill if there is no target)\n[CantChangeTarget]\n[EndSkill] If the target is an ally, <color=#ff6000><mark color=#ff000040><b><u>apply 5 [Vulnerable] to the target</color></mark></b></u>",
+          "name": "Preparatevi a Cacciare Serpenti!",
+          "desc": "[SupportAlly]\nBersaglia l'alleato <color=#ff6000><mark color=#ff000040><b><u>\"Branco Heishou - Si\"</color></mark></b></u> coi PV minori (se non ci sono bersagli, l'Abilità viene annullata)\n[CantChangeTarget]\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>applica 5 [Vulnerable]</color></mark></b></u>",
           "coinlist": [
             {}
           ]
@@ -1218,20 +1218,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Frontal Swirl (前旋斬)",
-          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 4)\n[WhenUse] Gain 1 [SipOfAlcoholJin]",
+          "name": "Vortice Frontale (前旋斬)",
+          "desc": "[WhenUse] Potere Finale +1 per ogni 3 ([Breath] su di sé + [Laceration] sul bersaglio) (max 4)\n[WhenUse] Ottiene 1 [SipOfAlcoholJin]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                 }
               ]
             }
@@ -1244,8 +1244,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Waterfall (落酒)",
-          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 4)\n[WhenUse] Gain 1 [SipOfAlcoholJin]\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Cascata (落酒)",
+          "desc": "[WhenUse] Potere Finale +1 per ogni 3 ([Breath] su di sé + [Laceration] sul bersaglio) (max 4)\n[WhenUse] Ottiene 1 [SipOfAlcoholJin]\n[DefeatDuel] Infligge -80% danni e non può Stordire i bersagli",
           "coinlist": [
             {
               "coindescs": [
@@ -1253,7 +1253,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                 }
               ]
             },
@@ -1263,7 +1263,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                 }
               ]
             },
@@ -1273,10 +1273,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +3 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Infligge +3 Conteggio [Laceration]"
                 }
               ]
             }
@@ -1289,8 +1289,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunklaim (取)",
-          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 4)\n[WhenUse] Gain 1 [SipOfAlcoholJin]\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Ebbricidio (取)",
+          "desc": "[WhenUse] Potere Finale +1 per ogni 3 ([Breath] su di sé + [Laceration] sul bersaglio) (max 4)\n[WhenUse] Ottiene 1 [SipOfAlcoholJin]\n[DefeatDuel] Infligge -80% danni e non può Stordire i bersagli",
           "coinlist": [
             {
               "coindescs": [
@@ -1298,7 +1298,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                 }
               ]
             },
@@ -1308,7 +1308,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Laceration]"
                 }
               ]
             },
@@ -1318,10 +1318,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "Deal +1% damage for every ([Laceration] Potency + [Laceration] Count) on the target (max 40%)"
+                  "desc": "Infligge +1% danni per ogni (Potenza + Conteggio [Laceration]) sul bersaglio (max 40%)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Reuse this Coin once</color></mark></b></u> (once per Skill)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Riusa questa Moneta una volta</color></mark></b></u>"
                 }
               ]
             }
@@ -1334,19 +1334,19 @@
       "levelList": [
         {
           "level": 1,
-          "name": "True Decapitation Deathblow (眞鎭終斬)",
-          "desc": "[WhenUse] Final Power +1 for every 3 ([Breath] Potency on self + [Laceration] Potency on target) (max 6)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>If the main target has [DrunkBlood]</color></mark></b></u>, convert all Coins of this Skill to [SuperCoin]s\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Decapitazione Letale Sicura (眞鎭終斬)",
+          "desc": "[WhenUse] Potere Finale +1 per ogni 3 ([Breath] su di sé + [Laceration] sul bersaglio) (max 6)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Se il bersaglio principale ha [DrunkBlood]</color></mark></b></u>, converte ogni Moneta di quest'Abilità in [SuperCoin]\n[DefeatDuel] Infligge -80% danni e non può Stordire i bersagli",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "Deal +1% damage for every ([Laceration] + [Laceration] Count) on the main target (max 100%)"
+                  "desc": "Infligge +1% danni per ogni (Potenza + Conteggio [Laceration]) sul bersaglio principale (max 100%)"
                 },
                 {
-                  "desc": "Deal +10% damage for every 1 [DrunkBlood] on target (max 50%)"
+                  "desc": "Infligge +10% danni per ogni [DrunkBlood] sul bersaglio (max 50%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal (([DrunkBlood] on target x 5)% of this Coin's final damage) Lust damage"
+                  "desc": "[OnSucceedAttack] Infligge (([DrunkBlood] sul bersaglio x 5)% del danno finale di questa Moneta) danni da Lussuria"
                 }
               ]
             }
@@ -1359,8 +1359,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Ultimate True Decapitation Deathblow (眞-眞鎭終斬)",
-          "desc": "<color=#ff6000><mark color=#ff000040><b><u>This Skill prioritizes Jia Xichun</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>During the turn this unit has this Skill equipped, gain 1 [ResultReduction] when hit by Attack Skills (max 7)</color></mark></b></u>\n[WhenUse] If this unit has [DrunkIntoxication], Final Power +1 and deal +30% damage\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target\n[EndSkill] Remove this unit's [DrunkIntoxication] and end the current turn",
+          "name": "Decapitazione Letale Sicura Perfezionata (眞-眞鎭終斬)",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>Bersaglia Jia Xichun</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>Ottiene 1 [ResultReduction] se colpito prima di Scontrarsi (max 7)</color></mark></b></u>\n[WhenUse] Se ha [DrunkIntoxication], Potere Finale +1 e +30% danni\n[DefeatDuel] Infligge -80% danni e non può Stordire i bersagli\n[EndSkill] Perde ogni [DrunkIntoxication] e termina il turno",
           "coinlist": [
             {
               "coindescs": [
@@ -1368,16 +1368,16 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "Deal +1% damage for every ([Laceration] + [Laceration] Count) on the main target (max 100%)"
+                  "desc": "Infligge +1% danni per ogni (Potenza + Conteggio [Laceration]) sul bersaglio principale (max 100%)"
                 },
                 {
-                  "desc": "Deal +10% damage for every 1 [DrunkBlood] on target (max 50%)"
+                  "desc": "Infligge +10% danni per ogni [DrunkBlood] sul bersaglio (max 50%)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 10 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Infligge 10 [Laceration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Deal (([DrunkBlood] on target x 10)% of this Coin's final damage) Lust damage"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Infligge (([DrunkBlood] sul bersaglio x 10)% del danno finale di questa Moneta) danni da Lussuria"
                 }
               ]
             }
@@ -1390,8 +1390,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Intoxicated Leaning (醉靠)",
-          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>Gain 1300 Shield</u></b></mark></color> and remove [DrunkShieldTurn]\n(Shield gained from this effect does not expire at Turn End)\n[WhenUse] Gain 6 [Breath] Potency and +6 [Breath] Count",
+          "name": "Inclinazione Inebriata (醉靠)",
+          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>Ottiene 1300 Scudo</u></b></mark></color> e perde [DrunkShieldTurn]\n(Lo Scudo ottenuto da questo effetto non scade)\n[WhenUse] Ottiene 6 Potenza e Conteggio [Breath]",
           "coinlist": [
             {}
           ]
@@ -1403,20 +1403,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunken Returning Strike (醉回攻)",
-          "desc": "[DuelCounter]\n[WhenUse] If target has [DrunkBlood], deal +50% damage",
+          "name": "Contraccolpo Ubriaco (醉回攻)",
+          "desc": "[DuelCounter]\n[WhenUse] Se il bersaglio ha [DrunkBlood], infligge +50% danni",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [SlashResistDown] next turn"
+                  "desc": "[OnSucceedAttack] Infligge 2 [SlashResistDown] nel turno successivo"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Deal (([DrunkBlood] on target x 5)% of this Coin's final damage) Lust damage"
+                  "desc": "[OnSucceedAttack] Infligge (([DrunkBlood] sul bersaglio x 5)% del danno finale di questa Moneta) danni da Lussuria"
                 }
               ]
             }
@@ -1429,16 +1429,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Elongating Arm (伸長腕)",
-          "desc": "[WhenUse] Final Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on target) (max 2)\n[WhenUse] Gain +4 [Breath] Count",
+          "name": "Palmo Allungabile (伸長腕)",
+          "desc": "[WhenUse] Potere Finale +1 per ogni 6 ([Breath] su di sé + [Burst] sul bersaglio) (max 2)\n[WhenUse] Ottiene +4 Conteggio [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 4 [Burst]"
+                  "desc": "[OnSucceedAttack] Infligge 4 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] If target has [BurstPoison], inflict +2 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Se il bersaglio ha [BurstPoison], infligge +2 Conteggio [Burst]"
                 }
               ]
             }
@@ -1451,20 +1451,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Gnawing Serpent Arm (蛇噛腕)",
-          "desc": "[WhenUse] Final Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on target) (max 3)\n[WhenUse] Gain 4 [Breath] Potency",
+          "name": "Braccio Serpentino Allungabile (蛇噛腕)",
+          "desc": "[WhenUse] Potere Finale +1 per ogni 6 ([Breath] su di sé + [Burst] sul bersaglio) (max 3)\n[WhenUse] Ottiene 4 [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge +3 Conteggio [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] If target has [BurstPoison], inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Se il bersaglio ha [BurstPoison], infligge 2 [Burst]"
                 }
               ]
             }
@@ -1477,22 +1477,22 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Serpent's Shadowed Puncture (陰擊貫蛇)",
-          "desc": "<color=#ff6000><mark color=#ff000040><b><u>If this unit has [SnakeStance] and target has [BurstPoison], this Skill becomes an Unclashable Skill</color></mark></b></u>\n[WhenUse] Final Power +2 for every 6 ([Breath] Potency on self + [Burst] Potency on target) (max 10)\n[WinDuel] Inflict +2 [Burst] Count and gain +2 [Breath] Count",
+          "name": "Puntura Nascosta del Serpente (陰擊貫蛇)",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>Se quest'unità ha [SnakeStance] e se il bersaglio ha [BurstPoison], quest'Abilità diventa Non Scontrabile</color></mark></b></u>\n[WhenUse] Potere Finale +2 per ogni 6 ([Breath] su di sé + [Burst] sul bersaglio) (max 10)\n[WinDuel] Infligge +2 Conteggio [Burst] e ottiene +2 Conteggio [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "Deal +25% damage for every [SnakeStance] on self (max 50%)"
+                  "desc": "Infligge +25% danni per ogni [SnakeStance] su di sé (max 50%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 8 [Burst]"
+                  "desc": "[OnSucceedAttack] Infligge 8 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Consume 3 [BurstPoison] for every [SnakeStance] on self"
+                  "desc": "[OnSucceedAttack] Consume 3 [BurstPoison] per ogni [SnakeStance] su di sé"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict [BurstPoison]"
+                  "desc": "[OnSucceedAttack] Infligge [BurstPoison]"
                 }
               ]
             }
@@ -1505,8 +1505,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Observe for a Chance",
-          "desc": "[CanDuelGuard]\n[StartBattle] Gain 3 [SnakeStance] (once per Skill)\n[WhenUse] Final Power +1 for every 4 [Burst] on target (max 2)",
+          "name": "Adocchia l'Opportunità",
+          "desc": "[CanDuelGuard]\n[StartBattle] Ottiene 3 [SnakeStance] (una volta per Abilità)\n[WhenUse] Potere Finale +1 per ogni 4 [Burst] sul bersaglio (max 2)",
           "coinlist": [
             {
               "coindescs": [
@@ -1524,8 +1524,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Serpentine Sweep",
-          "desc": "[WhenUse] Final Power +1 and deal +15% damage for every 4 total sum of [Burst] Potency on all targets (max 5 / 75%)\n[DefeatDuel] Deal -75% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Spazzata del Serpente",
+          "desc": "[WhenUse] Potere Finale +1 e infligge +15% danni per ogni 4 [Burst] cumulativa su ogni nemico bersagliato (max 5 / 75%)\n[DefeatDuel] Infligge -75% danni e non può Stordire i bersagli",
           "coinlist": [
             {
               "coindescs": [
@@ -1533,10 +1533,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Burst]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 15 [Burst]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Infligge 15 [Burst]"
                 }
               ]
             },
@@ -1546,10 +1546,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict [BurstPoison]"
+                  "desc": "[OnSucceedAttack] Infligge [BurstPoison]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Consume all [BurstPoison] on target"
+                  "desc": "[OnSucceedAttack] Rimuove tutto il [BurstPoison] sul bersaglio"
                 }
               ]
             }
@@ -1563,12 +1563,12 @@
         {
           "level": 1,
           "name": "Equilibrium of Breaths [調息]",
-          "desc": "[WhenUse] Inflict +2 [Burst] Count\n[WhenUse] Apply 5 [Breath] and +3 [Breath] Count on all Sinners",
+          "desc": "[WhenUse] Infligge +2 Conteggio [Burst]\n[WhenUse] Applica 5 [Breath] e +3 Conteggio [Breath] su ogni Peccatore",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 6 [Burst]"
+                  "desc": "[OnSucceedAttack] Infligge 6 [Burst]"
                 }
               ]
             }
@@ -1582,7 +1582,7 @@
         {
           "level": 1,
           "name": "Might in Accord [助力]",
-          "desc": "[SupportAlly]\n[CantChangeTarget]\nThis Skill targets <color=#ff6000><mark color=#ff000040><b><u>the Sinner with the earliest Deployment order that is not immobilized[TabExplain]</color></mark></b></u>\n[EndSkill] If target is an ally, apply 2 [AttackDmgUp] and 3 [AttackUp] ",
+          "desc": "[SupportAlly]\n[CantChangeTarget]\nBersaglia <color=#ff6000><mark color=#ff000040><b><u>il Peccatore non-Immobile[TabExplain] schierato per primo</color></mark></b></u>\n[EndSkill] Applica 2 [AttackDmgUp] e 3 [AttackUp]",
           "coinlist": [
             {}
           ]
@@ -1594,16 +1594,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Formbreaker [破毀]",
-          "desc": "[WhenUse] Inflict +2 [Burst] Count\n[WhenUse] Apply 5 [Breath] and +3 [Breath] Count on all Sinners",
+          "name": "Spezzaforma [破毀]",
+          "desc": "[WhenUse] Infligge +2 Conteggio [Burst]\n[WhenUse] Applica 5 [Breath] e +3 Conteggio [Breath] su ogni peccatore",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 6 [Burst]"
+                  "desc": "[OnSucceedAttack] Infligge 6 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 4 [VulnerableShieldChun]"
+                  "desc": "[OnSucceedAttack] Infligge 4 [VulnerableShieldChun]"
                 }
               ]
             }
@@ -1616,19 +1616,19 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
-          "desc": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>This Skill targets the Night Drifter</color></mark></b></u>\n[WhenUse] Inflict +2 [Burst] Count\n[WhenUse] Gain 10 [Breath] and +2 [Breath] Count\n[StartDuel] This unit has 100% chance to flip Heads",
+          "name": "Ebbra Quiete, Onde Incessanti [醉睡浪浪]",
+          "desc": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>Bersaglia il Vagabondo Notturno</color></mark></b></u>\n[WhenUse] Infligge +2 Conteggio [Burst]\n[WhenUse] Ottiene 10 [Breath] e +2 Conteggio [Breath]\n[StartDuel] 100% di lanciare Testa",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 7 [Burst] and +2 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge 7 [Burst] e +2 Conteggio [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 4 [Vulnerable] next turn"
+                  "desc": "[OnSucceedAttack] Infligge 4 [Vulnerable] nel turno successivo"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] Deal +300% damage"
+                  "desc": "[CriticalOnSucceedAttack] Infligge +300% danni"
                 }
               ]
             }
