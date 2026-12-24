@@ -438,7 +438,7 @@
     {
       "id": 9256,
       "name": "Occhio della Precognizione Imperfetto",
-      "desc": "Abilità a Monetà Positiva degli alleati: Ottengono Potere Moneta +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Moneta, Abilità E.G.O incluse; arrotondato per difetto)\n\nAbilità a Moneta Negativa degli alleati: Ottengono Potere Finale +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Finale, Abilità E.G.O incluse; arrotondato per difetto)\n\n[Gli effetti si applicano solo alla 1° Identità Schierata]\n- Durante uno Scontro, ottieni 1 [LookingFutureMirror] per ogni Scontro. Infliggi 2 [Vibration] e [Combustion] al bersaglio (10 volte per Abilità)\n- A Scontro Vinto, attiva [Switch_Vibration] in [VibrationIgnition] e innesca [VibrationExplosion] sul bersaglio principale. Il bersaglio perde 1 Conteggio [Vibration]\n- Per Colpo con un'Abilità, se il bersaglio è Stordito, infliggi +30% di danni\n- Per Critico, innesca [VibrationExplosion]. Il bersaglio perde 1 Conteggio [Vibration] (2 volte per Abilità)",
+      "desc": "[Gli effetti si applicano solo alla 1° Identità Schierata]\n- Durante uno Scontro, ottieni 1 [LookingFutureMirror] per ogni Scontro. Infliggi 2 [Vibration] e [Combustion] al bersaglio (10 volte per Abilità)\n- A Scontro Vinto, attiva [Switch_Vibration] in [VibrationIgnition] e innesca [VibrationExplosion] sul bersaglio principale. Il bersaglio perde 1 Conteggio [Vibration]\n- Per Colpo con un'Abilità, se il bersaglio è Stordito, infliggi +30% di danni\n- Per Critico, innesca [VibrationExplosion]. Il bersaglio perde 1 Conteggio [Vibration] (2 volte per Abilità)",
       "simpleDesc": [
         {}
       ]
@@ -446,12 +446,8 @@
     {
       "id": 9257,
       "name": "L'Oracolo Abbandonato",
-      "desc": "Abilità a Monetà Positiva degli alleati: Ottengono Potere Moneta +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Moneta, Abilità E.G.O incluse; arrotondato per difetto)\n\nAbilità a Moneta Negativa degli alleati: Ottengono Potere Finale +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Finale, Abilità E.G.O incluse; arrotondato per difetto)\n\nDurante uno Scontro, ottieni Potere Scontro +1 per ogni 30 ([Sinking] al bersaglio + [Breath] su di sé) (max 5)\n\nInfliggi +25% di danni con [SuperCoin]\nSubisci -25% di danni da [SuperCoin]\n\n[Effetto Esclusivo per la fazione dell'Indice]\n- Entrando nell'Incontro per la prima volta, ottieni 6 [BlessingOfIndexPrescriptAlly]\n· Se l'unità è un'Identità che può ottenere [UnlockBuff_Base], ottieni anche [UnlockBuffAlly_2]\n- Infliggi +50% di danni contro [IndexPrescriptTargetToEnemy]",
+      "desc": "Durante uno Scontro, ottieni Potere Scontro +1 per ogni 30 ([Sinking] al bersaglio + [Breath] su di sé) (max 5)\n\nInfliggi +25% di danni con [SuperCoin]\nSubisci -25% di danni da [SuperCoin]\n\n[Effetto Esclusivo per la fazione dell'Indice]\n- Entrando nell'Incontro per la prima volta, ottieni 6 [BlessingOfIndexPrescriptAlly]\n· Se l'unità è un'Identità che può ottenere [UnlockBuff_Base], ottieni anche [UnlockBuffAlly_2]\n- Infliggi +50% di danni contro [IndexPrescriptTargetToEnemy]",
       "simpleDesc": [
-        {
-          "abilityID": 98270,
-          "simpleDesc": "Gli alleati ottengono una buona quantità di Potere Moneta o Potere Finale"
-        },
         {
           "abilityID": 9257,
           "simpleDesc": "Ottieni Potere Scontro in base alla somma di [Annegamento] sul bersaglio e [Breath] su di sé"
@@ -469,7 +465,7 @@
     {
       "id": 9258,
       "name": "Il Libro della Vendetta: Spin-Off",
-      "desc": "Abilità a Monetà Positiva degli alleati: Ottengono Potere Moneta +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Moneta, Abilità E.G.O incluse; arrotondato per difetto)\n\nAbilità a Moneta Negativa degli alleati: Ottengono Potere Finale +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Finale, Abilità E.G.O incluse; arrotondato per difetto)\n\nInizio Incontro: Tutti gli alleati guadagnano 50 di Scudo per ogni unità alleata della fazione del Medio sul campo (Riserve incluse; lo Scudo ottenuto grazie all'effetto non termina a Fine Turno)\n\nFine dell'Attacco con le Abilità Base Invidia o Contundenti degli alleati della fazione del Medio: Recupera come PV del 10% dei danni inflitti dall'Abilità\n- Se questo effetto viene attivato da un'Abilità Contrattacco, recupera come PV invece del 20% dei danni inflitti\n- Le cure che eccedono i PV verranno convertite in Scudo (lo Scudo ottenuto grazie all'effetto non termina a Fine Turno)\n\nInizio Combattimento: Le unità alleate della fazione del Medio ottengono Livello Offensivo per il turno in base al numero delle Abilità Difensive equipaggiate (max 12 Livelli Offensivi)\n- Se sono state equipaggiate 6+ Abilità Difensive, infliggi +30% di danni con Abilità Base Invidia\n- Infliggi +10% di danni addizionali per ogni Abilità Difensiva equipaggiata oltre a 6 (max 60%)",
+      "desc": "Inizio Incontro: Tutti gli alleati guadagnano 50 di Scudo per ogni unità alleata della fazione del Medio sul campo (Riserve incluse; lo Scudo ottenuto grazie all'effetto non termina a Fine Turno)\n\nFine dell'Attacco con le Abilità Base Invidia o Contundenti degli alleati della fazione del Medio: Recupera come PV del 10% dei danni inflitti dall'Abilità\n- Se questo effetto viene attivato da un'Abilità Contrattacco, recupera come PV invece del 20% dei danni inflitti\n- Le cure che eccedono i PV verranno convertite in Scudo (lo Scudo ottenuto grazie all'effetto non termina a Fine Turno)\n\nInizio Combattimento: Le unità alleate della fazione del Medio ottengono Livello Offensivo per il turno in base al numero delle Abilità Difensive equipaggiate (max 12 Livelli Offensivi)\n- Se sono state equipaggiate 6+ Abilità Difensive, infliggi +30% di danni con Abilità Base Invidia\n- Infliggi +10% di danni addizionali per ogni Abilità Difensiva equipaggiata oltre a 6 (max 60%)",
       "simpleDesc": [
         {}
       ]
@@ -477,7 +473,7 @@
     {
       "id": 9259,
       "name": "Anulare-Divenuto-Opera di Un Maestro",
-      "desc": "Abilità a Monetà Positiva degli alleati: Ottengono Potere Moneta +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Moneta, Abilità E.G.O incluse; arrotondato per difetto)\n\nAbilità a Moneta Negativa degli alleati: Ottengono Potere Finale +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Finale, Abilità E.G.O incluse; arrotondato per difetto)\n\nQuando le Identità della fazione dell'Anulare usano Abilità Attacco Base, applica i seguenti effetti in base al numero dei tipi di effetti negativi sul bersaglio:\n- 2+: Potere Scontro +2\n- 4+: Infliggi +15% di danni\n- 6+: Infliggi +1 Potenza e Conteggio degli effetti negativi inflitti tramite effetti delle Monete\n- 7+: Potere Base +2\n- 8+: Infliggi +35% di danni",
+      "desc": "Quando le Identità della fazione dell'Anulare usano Abilità Attacco Base, applica i seguenti effetti in base al numero dei tipi di effetti negativi sul bersaglio:\n- 2+: Potere Scontro +2\n- 4+: Infliggi +15% di danni\n- 6+: Infliggi +1 Potenza e Conteggio degli effetti negativi inflitti tramite effetti delle Monete\n- 7+: Potere Base +2\n- 8+: Infliggi +35% di danni",
       "simpleDesc": [
         {}
       ]
