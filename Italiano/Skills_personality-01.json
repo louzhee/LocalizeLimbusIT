@@ -2427,7 +2427,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Carica della Cavalleria di Avanguardia",
+          "name": "Carica della Cavalleria di Avanguardia [先鋒走破]",
           "desc": "Se la Velocità di questa unità è maggiore del bersaglio:\n- Potere Finale +1\n- Infligge +([BreakthroughHorse] su di sé x 10)% danni (max 40%)\n\nInfligge +(Scudo PV su di sé x 2)% danni (max 50%)\n\n[BeforeUse] A 5 [BreakthroughHorse], le consuma tutte per attivare al suo posto \"Decapitazione a Mezzaluna del Falcatempesta d'Ossidiana\"\n[WhenUse] Ottiene 3 [LegStrengthHorseYisang]\n[WhenUse] Potere Moneta +1 per ogni 5 ([Burst] + [Vibration]) sul bersaglio (max 2)",
           "coinlist": [
             {
@@ -2464,7 +2464,7 @@
         },
         {
           "level": 4,
-          "name": "Carica della Cavalleria di Avanguardia",
+          "name": "Carica della Cavalleria di Avanguardia [先鋒走破]",
           "desc": "Se la Velocità di questa unità è maggiore del bersaglio:\n- Potere Finale +1\n- Infligge +([BreakthroughHorse] su di sé x <style=\"highlight\">20</style>)% danni (max <style=\"highlight\">80</style>%)\n\nInfligge +(Scudo PV su di sé x 2)% danni (max 50%)\n\n[BeforeUse] A 5 [BreakthroughHorse], le consuma tutte per attivare al suo posto \"Decapitazione a Mezzaluna del Falcatempesta d'Ossidiana\"\n[WhenUse] Ottiene 3 [LegStrengthHorseYisang]\n[WhenUse] Potere Moneta +1 per ogni 5 ([Burst] + [Vibration]) sul bersaglio (max 2)\n<style=\"highlight\">[WhenUse] A 3+ [BreakthroughHorse], converte tutte le Monete in [SuperCoin]</style>",
           "coinlist": [
             {
@@ -3492,7 +3492,7 @@
                   "desc": "Spend 6 [BulletJoesu]"
                 },
                 {
-                  "desc": "This Coin hits all targets of the attack"
+                  "desc": "This Coin attacks all targets of the attack"
                 },
                 {
                   "desc": "[OnSucceedAttack] Inflict +1 [Vibration] Count"
@@ -3529,7 +3529,7 @@
                   "desc": "Spend 6 [BulletJoesu]"
                 },
                 {
-                  "desc": "This Coin hits all targets of the attack"
+                  "desc": "This Coin attacks all targets of the attack"
                 },
                 {
                   "desc": "[OnSucceedAttack] Inflict +<style=\"highlight\">2</style> [Vibration] Count"
