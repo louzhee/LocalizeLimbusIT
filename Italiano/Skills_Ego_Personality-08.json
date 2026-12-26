@@ -1085,15 +1085,14 @@
           ]
         }
       ]
-    },
-    {
+    },{
       "id": 2081111,
       "levelList": [
         {
           "level": 1,
-          "name": "Tears of the Tarnished Blood [汚血泣淚]",
+          "name": "Lacrime del Sangue Impuro [汚血泣淚]",
           "abName": "Yinglong",
-          "desc": "When used for the first time in an Encounter, consume 10 less SP, 2 fewer Gluttony, 2 fewer Gloom, and 2 fewer Envy E.G.O Resources\n[BeforeAttack] Gain 5 [Breath]\n[BeforeAttack] Gain +3 [Breath] Count\n[BeforeAttack] If this unit has [YesdragonHarpoon], Final Power +2\n[EndSkill] Gain 1 [YesdragonHarpoon]\n[EndSkill] Lose 10 SP at Turn End for 3 turns",
+          "desc": "Al primo utilizzo in un Incontro, consuma 10 PS in meno e risparmia le seguenti Risorse E.G.O: 2 di Gola, 2 di Tristezza e 2 di Invidia\n[BeforeAttack] Ottiene 5 [Breath]\n[BeforeAttack] Ottiene +3 Conteggio [Breath]\n[BeforeAttack] Se questa unità ha [YesdragonHarpoon], Potere Finale +2\n[EndSkill] Ottiene 1 [YesdragonHarpoon]\n[EndSkill] Perde 10 PS a Fine Turno per 3 turni",
           "coinlist": [
             {
               "coindescs": [
@@ -1101,7 +1100,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge +3 Conteggio [Burst]"
                 }
               ]
             },
@@ -1111,13 +1110,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin] If this unit has [YesdragonHarpoon], this Coin gains Final Power +3"
+                  "desc": "[OnStartCoin] Se questa unità ha [YesdragonHarpoon], questa Moneta ottiene Potere Finale +3"
                 },
                 {
-                  "desc": "[OnStartCoin] Consume 10% HP (including Shield HP) and deal +30% damage (cannot be Staggered or defeated due to this effect)"
+                  "desc": "[OnStartCoin] Consuma il 10% dei PV (inclusi i PV dello Scudo) e infligge +30% danni (questo effetto non può Stordire o sconfiggere questa unità)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Burst]"
                 }
               ]
             }
@@ -1125,9 +1124,9 @@
         },
         {
           "level": 3,
-          "name": "Tears of the Tarnished Blood [汚血泣淚]",
+          "name": "Lacrime del Sangue Impuro [汚血泣淚]",
           "abName": "Yinglong",
-          "desc": "When used for the first time in an Encounter, consume 10 less SP, 2 fewer Gluttony, 2 fewer Gloom, and 2 fewer Envy E.G.O Resources\n[BeforeAttack] Gain 5 [Breath]\n[BeforeAttack] Gain +3 [Breath] Count\n[BeforeAttack] If this unit has [YesdragonHarpoon], Final Power +2\n<style=\"highlight\">[BeforeAttack] Deal +10% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)</style>\n[EndSkill] Gain 1 [YesdragonHarpoon]\n[EndSkill] Lose 10 SP at Turn End for 3 turns",
+          "desc": "Al primo utilizzo in un Incontro, consuma 10 PS in meno e risparmia le seguenti Risorse E.G.O: 2 di Gola, 2 di Tristezza e 2 di Invidia\n[BeforeAttack] Ottiene 5 [Breath]\n[BeforeAttack] Ottiene +3 Conteggio [Breath]\n[BeforeAttack] Se questa unità ha [YesdragonHarpoon], Potere Finale +2\n<style=\"highlight\">[BeforeAttack] Infligge +10% danni per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Scontri Mirati)</style>\n[EndSkill] Ottiene 1 [YesdragonHarpoon]\n[EndSkill] Perde 10 PS a Fine Turno per 3 turni",
           "coinlist": [
             {
               "coindescs": [
@@ -1135,10 +1134,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge +3 Conteggio [Burst]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict 1 [ShamrockTakeDamageUp] and 1 [AttackDmgDown] next turn</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Infligge 1 [ShamrockTakeDamageUp] e 1 [AttackDmgDown] il turno successivo</style>"
                 }
               ]
             },
@@ -1148,16 +1147,16 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnStartCoin] If this unit has [YesdragonHarpoon], this Coin gains Final Power +3<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Se questa unità ha [YesdragonHarpoon], questa Moneta ottiene Potere Finale +3<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnStartCoin] Consume 10% HP (including Shield HP) and deal +30% damage (cannot be Staggered or defeated due to this effect)<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Consuma il 10% dei PV (inclusi i PV dello Scudo) e infligge +30% danni (questo effetto non può Stordire o sconfiggere questa unità)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Burst]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict 5 [YesdragonBlood]</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Infligge 5 [YesdragonBlood]</style>"
                 }
               ]
             }
@@ -1165,9 +1164,9 @@
         },
         {
           "level": 4,
-          "name": "Tears of the Tarnished Blood [汚血泣淚]",
+          "name": "Lacrime del Sangue Impuro [汚血泣淚]",
           "abName": "Yinglong",
-          "desc": "When used for the first time in an Encounter, consume 10 less SP, 2 fewer Gluttony, 2 fewer Gloom, and 2 fewer Envy E.G.O Resources\n[BeforeAttack] Gain 5 [Breath]\n[BeforeAttack] Gain +3 [Breath] Count\n[BeforeAttack] If this unit has [YesdragonHarpoon], Final Power +2\n[BeforeAttack] Deal +<style=\"highlight\">15%</style> damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)\n[EndSkill] Gain 1 [YesdragonHarpoon]\n[EndSkill] Lose 10 SP at Turn End for 3 turns",
+          "desc": "Al primo utilizzo in un Incontro, consuma 10 PS in meno e risparmia le seguenti Risorse E.G.O: 2 di Gola, 2 di Tristezza e 2 di Invidia\n[BeforeAttack] Ottiene 5 [Breath]\n[BeforeAttack] Ottiene +3 Conteggio [Breath]\n[BeforeAttack] Se questa unità ha [YesdragonHarpoon], Potere Finale +2\n[BeforeAttack] Infligge +<style=\"highlight\">15%</style> danni per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Scontri Mirati)\n[EndSkill] Ottiene 1 [YesdragonHarpoon]\n[EndSkill] Perde 10 PS a Fine Turno per 3 turni",
           "coinlist": [
             {
               "coindescs": [
@@ -1175,10 +1174,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge +3 Conteggio [Burst]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [ShamrockTakeDamageUp] and 1 [AttackDmgDown] next turn<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge 1 [ShamrockTakeDamageUp] e 1 [AttackDmgDown] il turno successivo<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -1188,19 +1187,19 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">Deal +50% Damage on Critical Hit</style>"
+                  "desc": "<style=\"highlight\">Infligge +50% danni su Colpo Critico</style>"
                 },
                 {
-                  "desc": "[OnStartCoin] If this unit has [YesdragonHarpoon], this Coin gains Final Power +3<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Se questa unità ha [YesdragonHarpoon], questa Moneta ottiene Potere Finale +3<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnStartCoin] Consume 10% HP (including Shield HP) and deal +<style=\"highlight\">50</style>% damage (cannot be Staggered or defeated due to this effect)"
+                  "desc": "[OnStartCoin] Consuma il 10% dei PV (inclusi i PV dello Scudo) e infligge +<style=\"highlight\">50</style>% danni (questo effetto non può Stordire o sconfiggere questa unità)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Burst]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [YesdragonBlood]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge 5 [YesdragonBlood]<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -1213,9 +1212,9 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Tears of the Tarnished Blood [汚血泣淚]",
+          "name": "Lacrime del Sangue Impuro [汚血泣淚]",
           "abName": "Yinglong",
-          "desc": "[CantIdentify]\nTargets randomly\n[WinDuel] Inflict +1 [Burst] Count on all targets\n[BeforeAttack] Gain 5 [Breath]\n[BeforeAttack] Gain +3 [Breath] Count\n[BeforeAttack] If this unit has [YesdragonHarpoon], gain +3 Atk Weight and Final Power +2\n[BeforeAttack] Base Power -3 for every Cracked Coin (max -9)\n[EndSkill] Gain 1 [YesdragonHarpoon]",
+          "desc": "[CantIdentify]\nBersaglia casualmente\n[WinDuel] Infligge +1 Conteggio [Burst] a tutti i bersagli\n[BeforeAttack] Ottiene 5 [Breath]\n[BeforeAttack] Ottiene +3 Conteggio [Breath]\n[BeforeAttack] Se questa unità ha [YesdragonHarpoon], ottiene +3 Portata Attacco e Potere Finale +2\n[BeforeAttack] Potere Base -3 per ogni Moneta Rotta (max -9)\n[EndSkill] Ottiene 1 [YesdragonHarpoon]",
           "coinlist": [
             {
               "coindescs": [
@@ -1223,7 +1222,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Burst]"
                 }
               ]
             },
@@ -1233,7 +1232,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Burst]"
                 }
               ]
             },
@@ -1243,13 +1242,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "This Coin gains Final Power +5"
+                  "desc": "Questa Moneta ottiene Potere Finale +5"
                 },
                 {
-                  "desc": "[OnStartCoin] Consume 51% of this unit's current HP (including Shield HP; cannot be Staggered or defeated due to this effect)\n- [OnSucceedAttack] Deal Gluttony damage equal to (HP consumed / 10)% of this Coin's final damage (max 20%)"
+                  "desc": "[OnStartCoin] Consuma il 51% dei PV attuali di questa unità (inclusi i PV dello Scudo, questo effetto non può Stordire o sconfiggere questa unità)\n- [OnSucceedAttack] Infligge danno da Gola pari al (PV consumati / 10)% del danno finale di questa Moneta (max 20%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge +3 Conteggio [Burst]"
                 }
               ]
             }
@@ -1257,9 +1256,9 @@
         },
         {
           "level": 3,
-          "name": "Tears of the Tarnished Blood [汚血泣淚]",
+          "name": "Lacrime del Sangue Impuro [汚血泣淚]",
           "abName": "Yinglong",
-          "desc": "[CantIdentify]\nTargets randomly\n[WinDuel] Inflict +1 [Burst] Count on all targets\n[BeforeAttack] Gain 5 [Breath]\n[BeforeAttack] Gain +3 [Breath] Count\n[BeforeAttack] If this unit has [YesdragonHarpoon], gain +3 Atk Weight and Final Power +2\n[BeforeAttack] Base Power -3 for every Cracked Coin (max -9)\n<style=\"highlight\">[BeforeAttack] Deal +10% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)</style>\n[EndSkill] Gain 1 [YesdragonHarpoon]",
+          "desc": "[CantIdentify]\nBersaglia casualmente\n[WinDuel] Infligge +1 Conteggio [Burst] a tutti i bersagli\n[BeforeAttack] Ottiene 5 [Breath]\n[BeforeAttack] Ottiene +3 Conteggio [Breath]\n[BeforeAttack] Se questa unità ha [YesdragonHarpoon], ottiene +3 Portata Attacco e Potere Finale +2\n[BeforeAttack] Potere Base -3 per ogni Moneta Rotta (max -9)\n<style=\"highlight\">[BeforeAttack] Infligge +10% danni per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Scontri Mirati)</style>\n[EndSkill] Ottiene 1 [YesdragonHarpoon]",
           "coinlist": [
             {
               "coindescs": [
@@ -1267,10 +1266,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict 1 [ShamrockTakeDamageUp] and 1 [AttackDmgDown] next turn</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Infligge 1 [ShamrockTakeDamageUp] e 1 [AttackDmgDown] il turno successivo</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Burst]<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -1280,7 +1279,7 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Burst]<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -1290,19 +1289,19 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "This Coin gains Final Power +5<style=\"highlight\"></style>"
+                  "desc": "Questa Moneta ottiene Potere Finale +5<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnStartCoin] Consume 51% of this unit's current HP (including Shield HP; cannot be Staggered or defeated due to this effect)\n- [OnSucceedAttack] Deal Gluttony damage equal to (HP consumed / 10)% of this Coin's final damage (max 20%)<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Consuma il 51% dei PV attuali di questa unità (inclusi i PV dello Scudo, questo effetto non può Stordire o sconfiggere questa unità)\n- [OnSucceedAttack] Infligge danno da Gola pari al (PV consumati / 10)% del danno finale di questa Moneta (max 20%)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge +3 Conteggio [Burst]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Gain 1 [AttackUp] next turn (once per turn)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Ottiene 1 [AttackUp] il turno successivo (una volta per turno)</style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict 5 [YesdragonBlood]</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Infligge 5 [YesdragonBlood]</style>"
                 }
               ]
             }
@@ -1310,9 +1309,9 @@
         },
         {
           "level": 4,
-          "name": "Tears of the Tarnished Blood [汚血泣淚]",
+          "name": "Lacrime del Sangue Impuro [汚血泣淚]",
           "abName": "Yinglong",
-          "desc": "[CantIdentify]\nTargets randomly\n[WinDuel] Inflict +1 [Burst] Count on all targets\n[BeforeAttack] Gain 5 [Breath]\n[BeforeAttack] Gain +3 [Breath] Count\n[BeforeAttack] If this unit has [YesdragonHarpoon], gain +3 Atk Weight and Final Power +2\n[BeforeAttack] Base Power -3 for every Cracked Coin (max -9)\n[BeforeAttack] Deal +<style=\"highlight\">15</style>% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)\n[EndSkill] Gain 1 [YesdragonHarpoon]",
+          "desc": "[CantIdentify]\nBersaglia casualmente\n[WinDuel] Infligge +1 Conteggio [Burst] a tutti i bersagli\n[BeforeAttack] Ottiene 5 [Breath]\n[BeforeAttack] Ottiene +3 Conteggio [Breath]\n[BeforeAttack] Se questa unità ha [YesdragonHarpoon], ottiene +3 Portata Attacco e Potere Finale +2\n[BeforeAttack] Potere Base -3 per ogni Moneta Rotta (max -9)\n[BeforeAttack] Infligge +<style=\"highlight\">15</style>% danni per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Scontri Mirati)\n[EndSkill] Ottiene 1 [YesdragonHarpoon]",
           "coinlist": [
             {
               "coindescs": [
@@ -1320,10 +1319,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [ShamrockTakeDamageUp] and 1 [AttackDmgDown] next turn<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge 1 [ShamrockTakeDamageUp] e 1 [AttackDmgDown] il turno successivo<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Burst]<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -1333,7 +1332,7 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Burst]<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -1343,22 +1342,22 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "This Coin gains Final Power +5<style=\"highlight\"></style>"
+                  "desc": "Questa Moneta ottiene Potere Finale +5<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">Deal +50% Damage on Critical Hit</style>"
+                  "desc": "<style=\"highlight\">Infligge +50% danni su Colpo Critico</style>"
                 },
                 {
-                  "desc": "[OnStartCoin] Consume 51% of this unit's current HP (including Shield HP; cannot be Staggered or defeated due to this effect)\n- [OnSucceedAttack] Deal Gluttony damage equal to (HP consumed / 10)% of this Coin's final damage (max 20%)<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Consuma il 51% dei PV attuali di questa unità (inclusi i PV dello Scudo, questo effetto non può Stordire o sconfiggere questa unità)\n- [OnSucceedAttack] Infligge danno da Gola pari al (PV consumati / 10)% del danno finale di questa Moneta (max 20%)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge +3 Conteggio [Burst]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain 1 [AttackUp] next turn (once per turn)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Ottiene 1 [AttackUp] il turno successivo (una volta per turno)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [YesdragonBlood]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge 5 [YesdragonBlood]<style=\"highlight\"></style>"
                 }
               ]
             }
