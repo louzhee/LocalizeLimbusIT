@@ -3917,8 +3917,196 @@
       "undefined": "-",
       "flavor": "\"When the light of the third match goes out, and the fourth bursts into flame...\""
     },
-   
-
+       {
+      "id": "BulletJoesu",
+      "name": "Munizioni - Prigioniero",
+      "excludeAutoLink": true,
+      "desc": "- Munizioni Uniche\n- Capacità massima: 6\n- Sul Colpo, se ha consumato Munizioni - Prigioniero, infligge al bersaglio principale (Munizioni - Prigioniero consumate) Stack di Prigioniero Conciato\n- L'unico effetto esterno che permette di ottenere o aumentare queste Munizioni è \"Rimpiazzo del Personale\"\n- Non termina a 0 Stack",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "MoodooJoesu",
+      "name": "Prigioniero Conciato",
+      "excludeAutoLink": true,
+      "desc": "- Stack Max: 6\n- Livello Offensivo -(Stack / 3) (arrotondato per eccesso)\n- Livello Difensivo -(Stack / 2) (arrotondato per eccesso)\n- Fine Turno: Perde 1 Stack",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleDontA",
+      "name": "Regola: Proibito Attaccare i Le Noir",
+      "excludeAutoLink": true,
+      "desc": "- <color=#ff0000>Inizio Combattimento:</color> Se il bersaglio principale dell'Abilità Offensiva più a sinistra tra gli Slot Abilità di questa unità <color=#ff0000>è un nemico \"Le Noir\",</color> si attivano i seguenti effetti (anche per le Unità di Supporto):\n  · Ottiene 1 Regole Conciatura Violate\n  · Questo effetto termina\n- Fine Turno: Questo effetto termina",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleDontB",
+      "name": "Regola: Proibito Bersagliare Abilità Offensive",
+      "excludeAutoLink": true,
+      "desc": "- <color=#ff0000>Inizio Combattimento:</color> Se il bersaglio principale dell'Abilità Offensiva più a sinistra tra gli Slot Abilità di questa unità <color=#ff0000>è un'Abilità Offensiva nemica,</color> si attivano i seguenti effetti (anche per le Unità di Supporto):\n  · Ottiene 1 Regole Conciatura Violate\n  · Questo effetto termina\n- Fine Turno: Questo effetto termina",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleDontC",
+      "name": "Regola: Proibito Bersagliare Abilità Difensive",
+      "excludeAutoLink": true,
+      "desc": "- <color=#ff0000>Inizio Combattimento:</color> Se il bersaglio principale dell'Abilità Offensiva più a sinistra tra gli Slot Abilità di questa unità <color=#ff0000>è un'Abilità Difensiva nemica,</color> si attivano i seguenti effetti (anche per le Unità di Supporto):\n  · Ottiene 1 Regole Conciatura Violate\n  · Questo effetto termina\n- Fine Turno: Questo effetto termina",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleViolation",
+      "name": "Regole Conciatura Violate",
+      "excludeAutoLink": true,
+      "desc": "- Stack Max: 3\n- Subisce +(Stack x 5)% danni dalle Abilità Offensive Base di Haute Couture::Le Noir Camera di Essicazzione del PI3 Yi Sang\n- Subisce +(Stack x 20)% danni dall'Abilità \"Punire, Lucidare, Rifinire\" di Haute Couture::Le Noir Camera di Essicazzione del PI3 Yi Sang\n- Se questa unità viene sconfitta, a Inizio Turno successivo trasferisce questo effetto e tutte le sue Stack all'alleato (Parte) con più PV del Nucleo (esclusi gli alleati non bersagliabili). L'effetto non si trasferisce all'ondata successiva\n- Inizio Turno: Se Haute Couture::Le Noir Camera di Essicazzione del PI3 Yi Sang non è tra i nemici, questo effetto termina",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleSanction",
+      "name": "<size=120%>V</size>IOLENZA <size=120%>P</size>ER <size=120%>R</size>EGOLE <size=120%>V</size>IOLATE",
+      "excludeAutoLink": true,
+      "desc": "- Stack Max: 5",
+      "summary": "",
+      "undefined": "-"
+    },
+        {
+      "id": "MoreJoesu",
+      "name": "Rifornimento Staff",
+      "excludeAutoLink": true,
+      "desc": "- Effetto applicato a Munizioni - Prigioniero\n- Consuma Conteggio Preservazione fino a raggiungere il massimo di Stack di Munizioni - Prigioniero (ottiene 1 Munizione - Prigioniero ogni 2 Conteggio Preservazione consumati)\n- Se questa unità ha meno di 2 Conteggio Preservazione, l'effetto non si attiva",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RougeGregRed",
+      "name": "Filo Vermiglio della Brama",
+      "desc": "- Se questa unità ottiene Conteggio Pulsazione oltre il limite massimo, conferisce agli alleati con Filo Catena una quantità di Conteggio Carica pari al Conteggio Pulsazione in eccesso (max 10 per turno)",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregYellow",
+      "name": "Filo Dorato del Desiderio",
+      "desc": "- Gli alleati con Filo Catena infliggono +(Rison. Lussuria x 5)% danni con le Abilità (max 20%)",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregBlue",
+      "name": "Filo Zaffiro del Conforto",
+      "desc": "- Quando questa unità recupera PV, ripristina altrettanti PV all'alleato con Filo Catena (incluse le cure in eccesso)",
+      "summary": ""
+    },
+        {
+      "id": "RougeGregWarmUp",
+      "name": "Vincolato in Cremisi",
+      "desc": "- Stack Max: 2\n- Le Abilità infliggono +5% danni per ogni Stack (incluse le Abilità E.G.O)",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregLink",
+      "name": "Filo Catena",
+      "desc": "- Termina quando chi ha applicato questo effetto si ritira, viene sconfitto o applica l'effetto a un altro bersaglio",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregAutoHeal",
+      "name": "Sutura",
+      "desc": "- Stack Max: 3\n- Quando perde PV, recupera il 6% dei PV e perde 1 Stack",
+      "summary": ""
+    },
+    {
+      "id": "GoldBuffet",
+      "name": "Manto Dorato",
+      "desc": "- Stack Max: 1\n- Livello Difensivo +3\n- Fine Turno: Se questa unità è stata Stordita per la prima volta in questo Incontro, si riprende dallo Stordimento (escluso lo Stordimento forzato, una volta per Incontro)",
+      "summary": ""
+    },
+        {
+      "id": "SnakeHeatMeursault",
+      "name": "Tenembre del Serpente Maggiore [伯巳暗夜]",
+      "desc": "- Stack Max: 20\n- Livello Offensivo +1 ogni 10 Stack\n- Può ottenere fino a 10 Stack per turno",
+      "summary": ""
+    },
+    {
+      "id": "SnakePoison",
+      "name": "Veleno del Serpente",
+      "desc": "- Stack Max: 2\n- Potere Scontro -1\n- Livello Offensivo -1\n- Livello Difensivo -1\n- Fine Turno: Perde 1 Stack",
+      "summary": ""
+    },
+    {
+      "id": "YesdragonBlood",
+      "name": "Lacrime di Sangue Impuro",
+      "desc": "- Stack Max: 10\n- Subisce +(Stack)% danni dalle Abilità Base che infliggono Potenza o Conteggio Lacerazione\n- Fine Turno: Perde 1 Stack",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonHarpoon",
+      "name": "Cuneo Tumula-Fiori - Primavera [埋花櫼-春]",
+      "desc": "- Stack Max: 1\n- Tutte le Monete dell'Abilità Offensiva Base più a sinistra di questa unità sul Pannello di Controllo diventano Monete Infrangibili\n- Inizio Turno: Ottiene 3 Livello Offensivo Aumentato e 3 Livello Difensivo Diminuito\n- Termina alla morte o alla Ritirata\n\n- Quando questa unità subisce danni che porterebbero i suoi PV sotto 1, i suoi PV non possono scendere sotto 1 per questo turno e l'unità si riprende dallo Stordimento causato dai danni\n- Per il resto del turno, questa unità non può essere Stordita o sconfitta a causa dei danni. Come ultima azione del turno, usa l'Abilità di Risveglio dell'E.G.O \"Lacrime del Sangue Impuro\". A Fine Abilità, rimuove Lancia Tumula-Fiori - Primavera\n\n- Se a Fine Turno questa unità subisce danni che porterebbero i suoi PV sotto 1, nel turno successivo usa l'Abilità di Risveglio dell'E.G.O \"Lacrime del Sangue Impuro\" in base alla propria Velocità",
+      "summary": "",
+      "undefined": "-"
+    },
+        {
+      "id": "YesdragonEnhance",
+      "name": "Vendetta del Dragone [龍取]",
+      "desc": "- Stack Max: 2\n- Subisce -5% danni per ogni Stack\n\n- Se questa Identità possiede entrambi i Tratti <Est> e <Coloro che Servono>:\n  · Le Abilità Offensive Base ottengono Potere Finale +1\n  · A 2 Stack, le Abilità Offensive Base infliggono +20% danni\n\n- Se questa Identità possiede entrambi i Tratti <Est> e <Coloro che Governano>:\n  · All'uso di un'Abilità Offensiva Base, ottiene +1 Conteggio Equilibrio\n  · Le Abilità Offensive Base ottengono Potere Finale +(Stack)\n  · All'uso dell'Abilità 3, Potere Finale +(Stack) ogni 2 tipi di effetti negativi sul bersaglio principale (max 4)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+       "id": "YesdragonEnhanceHead",
+      "name": "Resistenza Solitaria - Sovrano [孑孑單身-君]",
+      "desc": "- Stack Max: 1\n- Quando questa unità subisce danni che porterebbero i suoi PV sotto 1, i suoi PV non possono scendere sotto 1 per questo turno e l'unità si riprende dallo Stordimento causato dai danni (una volta per Incontro)\n  · Per il resto del turno, questa unità non può essere Stordita o sconfitta a causa dei danni. Come ultima azione del turno, usa l'Abilità di Risveglio dell'E.G.O \"Lacrime del Sangue Impuro\"\n  · A Fine Abilità, recupera il 60% dei PV, poi ottiene Raccogliere la Pioggia [積雨]\n  · Per Hong Lu, si attiva come \"Lacrime del Sangue Impuro - La Fine\". A Fine Abilità, rimuove Lancia Tumula-Fiori\n  · Per Sinclair, a Fine Abilità, rimuove Abiura\n  · Per Ishmael, a Fine Abilità, rimuove Cuneo Tumula-Fiori - Primavera\n  · Se questa unità ha Cuneo Tumula-Fiori - Primavera o Lancia Tumula-Fiori, questo effetto ha la precedenza\n  · L'E.G.O attivato da questo effetto non consuma risorse E.G.O\n\n- L'E.G.O \"Lacrime del Sangue Impuro\" ottiene i seguenti effetti:\n  · Infligge +30% danni\n  · Prima dell'Attacco: Infligge +10% danni per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Incontri Mirati)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonBloodAlly",
+      "name": "Raccogliere la Pioggia [積雨]",
+      "desc": "- Stack Max: 1\n- Sul Colpo con un'Abilità Offensiva Base, infligge 1 Lacrime di Sangue Impuro (10 volte per turno)",
+      "summary": "",
+      "undefined": "-"
+    },
+        {
+      "id": "DrunkAwakeningAlly",
+      "name": "Risveglio Mentale [Foschia Ubriaca]",
+      "desc": "- Le Abilità Offensive Base infliggono +20% danni quando mettono a segno un Colpo Critico sul bersaglio principale",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "Per quanto il vino faccia vorticare il mondo attorno a me, l'immagine di mia figlia che precipita nel vuoto... continua a tormentarmi con una nitidezza agghiacciante"
+    },
+    {
+      "id": "SamjaeGeombeop",
+      "name": "Arti di Spada delle Onde Incessanti",
+      "desc": "- Livello Offensivo +2\n- Le Abilità Base infliggono +(60 / numero di Monete)% danni (arrotondato per difetto)\n- Termina a Fine Turno",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "SipOfAlcoholAlly",
+      "name": "Bevuta (眞)",
+      "desc": "- Stack Max: 12\n- Quando aumentano le Stack di questo effetto, ottiene +1 Conteggio Equilibrio\n- Fine Combattimento: Ottiene +(Stack / 2) Conteggio Equilibrio (max 4, arrotondato per difetto)\n- Fine Turno: Ottiene (Stack / 2) Rapidità il turno successivo (max 3, arrotondato per difetto)\n- Fine Turno: Recupera l'1% dei PV per ogni Stack (max 8%)",
+      "summary": "",
+      "undefined": "-"
+    },
+        {
+      "id": "Paju",
+      "name": "Rovina Dilagante",
+      "desc": "- Subisce +10% danni da Lacerazione\n- Subisce +10% danni dalle Identità Lacerazione o Equilibrio\n- Termina a Fine Turno",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "Hoegwangbanjo",
+      "name": "Onde Incessanti [浪浪]",
+      "desc": "- Quando usa \"Ebbra Quiete, Onde Incessanti\", i PV di questa unità non possono scendere sotto 10 fino a Fine Attacco di quella Abilità",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
       "id": "SpreadingDyeAlly",
       "name": "Medium Brillante",
       "desc": "- Stack Max: 5\n- All'uso di un'Abilità Base, se il bersaglio principale ha Lentezza o Filo Colorato, l'Abilità ottiene i seguenti effetti:\n · Infligge +20% danni\n · Quando infligge Conteggio Vibrazione, +1 al Conteggio Inflitto\n\n- Fine Turno: Perde 1 Stack e ottiene 1 Rapidità il turno successivo",
@@ -3962,3 +4150,4 @@
     }
   ]
 }
+
