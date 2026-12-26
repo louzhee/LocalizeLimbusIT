@@ -3555,110 +3555,111 @@
       "desc": "Fine Turno: Applica 1 [Agility] il turno successivo all'Identità alleata con la Velocità minore (priorità alle Identità \"Fixer\")\n- Se la suddetta Identità è un \"Fixer\", applica invece 1 [AttackUp] e 1 [Agility] il turno successivo instead",
       "summary": "Applica [Agility] il turno successivo all'alleato più lento\nSe quell'alleato è un \"Fixer\", applica [Agility] e [AttackUp] il turno successivo"
     },
-    {
+   
+{
       "id": 1011701,
-      "name": "Expiatory Embossing",
-      "desc": "At 3+ [ChargeNoirAlly] Potency, On Base Attack Skill Use, convert the final Coin to [SuperCoin]\n\nWhen gaining [BulletJoesu] from [MoreJoesu], heal 2% HP for every [BulletJoesu] gained (10% per turn)\n- If this effect healed beyond max HP, gain excess healing as Shield next turn"
+      "name": "Marchiatura Espiatoria",
+      "desc": "A 3+ Potenza [ChargeNoirAlly], quando usa un'Abilità Attacco Base, converte l'ultima Moneta in [SuperCoin]\n\nQuando ottiene [BulletJoesu] tramite [MoreJoesu], recupera il 2% dei PV per ogni [BulletJoesu] ottenuto (10% per turno)\n- Se la cura supera i PV max, ottiene la cura in eccesso come Scudo il turno successivo"
     },
     {
       "id": 1011702,
-      "name": "Reaping Raw Hide: Original Sin Style",
-      "desc": "Always Active: Begin Encounters with 6 [BulletJoesu]\n\nTurn End: At fewer than 6 [BulletJoesu], [MoreJoesu]\n\nAt Coin Start of a Coin that spends [BulletJoesu], if this unit does not have enough [BulletJoesu], take (missing [BulletJoesu] x 3)% HP damage (including Shield damage) and gain necessary amount of [BulletJoesu] for the Coin\n- This damage does not Stagger or reduce this unit's HP below 1\n\nGain 1 [ChargeNoirAlly] Potency every time this unit consumes 10 cumulative [ChargeNoirAlly] Count in this Encounter"
+      "name": "Raccogliere la pelle grezza: Stile Peccato Originale",
+      "desc": "Sempre Attiva: Inizia gli Incontri con 6 [BulletJoesu]\n\nFine Turno: A meno di 6 [BulletJoesu], [MoreJoesu]\n\nAll'inizio di una Moneta che usa [BulletJoesu], se questa unità non ha abbastanza [BulletJoesu], subisce ([BulletJoesu] mancanti x 3)% danni ai PV (inclusi i danni allo Scudo) e ottiene la quantità di [BulletJoesu] necessaria per la Moneta\n- Questi danni non Stordiscono questa unità né riducono i suoi PV al di sotto di 1\n\nOttiene 1 Potenza [ChargeNoirAlly] ogni volta che consuma un totale di 10 Conteggio [ChargeNoirAlly] in questo Incontro"
     },
     {
       "id": 1011703,
-      "name": "Rules of the Tannery",
-      "desc": "Turn Start: If no enemies have 3 [RuleViolation], randomly impose one of the following Rules on 1 enemy that has an Attack Skill equipped (in Focused Encounters, a random Part)\n- [RuleDontA]\n- [RuleDontB]\n- [RuleDontC]\n\nRule imposition prioritizes the enemy this unit most recently attacked as the main target. If no enemies meet that criteria, or if the enemy that does is defeated, prioritizes the enemy that has the highest Core HP (excluding untargetable enemies)\n\nIf any of the following conditions are met, gain 1 [RuleSanction] and +4 [ChargeNoirAlly] Count\n- When the target violates a Rule this unit imposed\n- When there is an enemy that has 3 [RuleViolation] at Turn Start\n\nAt 3+ [RuleSanction], at Base Attack Skill End, use \"Punishing Burnishing Finishing\" as an Unopposed Attack against the target that has the highest [RuleViolation] on the field (once per turn; in Focused Encounters, the Part)"
+      "name": "Regole della Conciatura",
+      "desc": "Inizio Turno: Se nessun nemico ha 3 [RuleViolation], impone a caso una delle seguenti Regole a 1 nemico con un'Abilità Attacco equipaggiata (negli Scontri Mirati, a una Parte casuale)\n- [RuleDontA]\n- [RuleDontB]\n- [RuleDontC]\n\nNell'imporre una Regola, dà priorità all'ultimo nemico attaccato da questa unità come bersaglio principale. Se nessun nemico soddisfa questo criterio o se quel nemico è stato sconfitto, dà priorità al nemico con i PV del Nucleo più alti (esclusi i nemici non selezionabili come bersaglio)\n\nSe si verifica almeno una delle seguenti condizioni, ottiene 1 [RuleSanction] e +4 Conteggio [ChargeNoirAlly]\n- Quando il bersaglio viola una Regola imposta da questa unità\n- Quando a Inizio Turno c'è un nemico con 3 [RuleViolation]\n\nA 3+ [RuleSanction], alla fine di un'Abilità Attacco Base, usa \"Punire, Lucidare, Rifinire\" come Attacco Incontrastato contro il bersaglio in campo con più [RuleViolation] (una volta per turno, negli Scontri Mirati si considera la Parte)"
     },
     {
       "id": 1011711,
-      "name": "Expiatory Embossing",
-      "desc": "At 3+ [ChargeNoirAlly] Potency, On Base Attack Skill Use, convert the final Coin to [SuperCoin]\n\nWhen gaining [BulletJoesu] from [MoreJoesu], heal <style=\"highlight\">4</style>% HP for every [BulletJoesu] gained (<style=\"highlight\">20</style>% per turn)\n- If this effect healed beyond max HP, gain excess healing as Shield next turn"
+      "name": "Marchiatura Espiatoria",
+      "desc": "A 3+ Potenza [ChargeNoirAlly], quando usa un'Abilità Attacco Base, converte l'ultima Moneta in [SuperCoin]\n\nQuando ottiene [BulletJoesu] tramite [MoreJoesu], recupera il <style=\"highlight\">4</style>% dei PV per ogni [BulletJoesu] ottenuto (<style=\"highlight\">20</style>% per turno)\n- Se la cura supera i PV max, ottiene la cura in eccesso come Scudo il turno successivo"
     },
     {
       "id": 1011721,
-      "name": "The Difference Between a Rule and a Law",
-      "desc": "Combat End: 1 allied [PersonalityCharge] that has the lowest [Charge] Count gains +1 [Charge] Count (if the said ally is a \"Sisyphe\" Identity, it gains +2 [Charge] Count instead)\n- Does not interact with Unique [Charge] that has fixed Potency"
+      "name": "La differenza tra una legge e una regola",
+      "desc": "Fine Combattimento: 1 [PersonalityCharge] alleata con il Conteggio [Charge] più basso ottiene +1 Conteggio [Charge] (se è un'Identità \"Sisyphe\", ottiene invece +2 Conteggio [Charge])\n- Non interagisce con le varianti uniche di [Charge] a Potenza fissa"
     },
     {
       "id": 1121701,
-      "name": "All right, suppose I'll get wheeling then, huh?",
-      "desc": "Combat Start: Gain 1 [RougeGregAutoHeal]\nCombat Start: Gain +(Lust Reson.) [ChargeRougeAlly] Count (max 7)"
+      "name": "va bene, penso che mi toccherà srotellare ora, huh?",
+      "desc": "Inizio Combattimento: Ottiene 1 [RougeGregAutoHeal]\nInizio Combattimento: Ottiene +(Rison. Lussuria) Conteggio [ChargeRougeAlly] (max 7)"
     },
     {
       "id": 1121702,
-      "name": "A new Voice... A new, <i>Crimson</i> Voice",
-      "desc": "Gain 1 [ChargeRougeAlly] Potency for every 10 cumulative [ChargeRougeAlly] Count this unit consumes in this Encounter\n\nIf Haute Couture::The Crimson God of Le Rouge Sinclair is on the field, apply 1 [GoldBuffet]\n\nTurn Start: At max [RougeGregWarmUp], allied Haute Couture::The Crimson God of Le Rouge Sinclair Identity gains the following effects while under the [TransformSinclair] state (once per Encounter):\n- Gain 1 [RougeFamilySinclair]\n- [ChargeRougeAlly] Count max cap +5\n- Gain +5 [ChargeRougeAlly] Count before using the \"La Voracité\" and \"La Castration\" Skills"
+      "name": "Una nuova voce.... Una nuova voce <i>cremisi</i>",
+      "desc": "Ottiene 1 Potenza [ChargeRougeAlly] ogni volta che consuma un totale di 10 Conteggio [ChargeRougeAlly] in questo Incontro\n\nSe Haute Couture::Il Dio Cremisi dei Le Rouge Sinclair è in campo, applica 1 [GoldBuffet]\n\nInizio Turno: Con [RougeGregWarmUp] al massimo, l'Identità alleata Haute Couture::Il Dio Cremisi dei Le Rouge Sinclair ottiene i seguenti effetti mentre è nello stato [TransformSinclair] (una volta per Incontro):\n- Ottiene 1 [RougeFamilySinclair]\n- Limite massimo del Conteggio [ChargeRougeAlly] +5\n- Ottiene +5 Conteggio [ChargeRougeAlly] prima di usare le Abilità \"La Voracité\" e \"La Castration\""
     },
     {
       "id": 1121703,
-      "name": "Skein in a Snarl",
-      "desc": "HP consumption effects from this unit's Base Skills do not Stagger or reduce this unit's HP below 1 (At 1 HP, Base Skill effects that consume HP will be activated for free)\n\nAt Attack End of Lust Skill used against an enemy by the ally that has [RougeGregLink], this unit uses the \"Draw Forth the Thread\" Skill against the main target of the said attack (once per turn)\n- If the main target is already defeated, the \"Draw Forth the Thread\" Skill is used against a random enemy\n- When using the \"Draw Forth the Thread\" Skill due to this effect, gain 1 [RougeGregWarmUp]"
+      "name": "groviglio in un intreccio",
+      "desc": "Gli effetti delle Abilità Base che consumano PV non Stordiscono questa unità né riducono i suoi PV al di sotto di 1 (a 1 PV, gli effetti delle Abilità Base che consumano PV si attivano senza alcun costo)\n\nA Fine Attacco di un'Abilità di Lussuria usata contro un nemico dall'alleato con [RougeGregLink], questa unità usa \"Tirare fuori il filo\" contro il bersaglio principale dell'attacco (una volta per turno)\n- Se il bersaglio principale è già stato sconfitto, usa \"Tirare fuori il filo\" contro un nemico casuale\n- Quando usa \"Tirare fuori il filo\" grazie a questo effetto, ottiene 1 [RougeGregWarmUp]"
     },
     {
       "id": 1121721,
-      "name": "Darning",
-      "desc": "Combat Start: Apply 1 [RougeGregAutoHeal] on 1 ally that has the lowest current HP percentage"
+      "name": "rattoppo",
+      "desc": "Inizio Combattimento: Applica 1 [RougeGregAutoHeal] a 1 alleato con la percentuale di PV attuali più bassa"
     },
     {
       "id": 1051601,
-      "name": "Heishou Mutation [Si] / Si Branch Adept",
-      "desc": "When allies, including this unit, reduce [BurstPoison] on targets, gain [SnakeHeatMeursault] equal to the amount reduced\nCombat End: Gain [SnakeHeatMeursault] equal to [Breath] Count on self (max 3)\n\nDeal +5% damage for every [SnakeStance] on self (max 15%)\nIf target has [BurstPoison], deal +5% damage"
+      "name": "Mutazione Heishou [Si] / Eccelso del Ramo Si",
+      "desc": "Quando gli alleati, inclusa questa unità, riducono [BurstPoison] sui bersagli, ottiene [SnakeHeatMeursault] pari alla quantità rimossa\nFine Combattimento: Ottiene [SnakeHeatMeursault] pari al Conteggio [Breath] su di sé (max 3)\n\nInfligge +5% danni per ogni [SnakeStance] su di sé (max 15%)\nSe il bersaglio ha [BurstPoison], infligge +5% danni"
     },
     {
       "id": 1051602,
-      "name": "Past the Penumbra, a Fang Slithers into View [暗林出牙]",
-      "desc": "When activating [HeishouCombo] with The Lord of Hongyuan Hong Lu, Hong Lu gains the following as the [HeishouComboCountHonglu] effect:\n- Base Skill Final Power +2\n- When bestowing [HeishouCombo] on allied <H Corp.> Identities, apply 2 [AttackDmgUp] on the said Identity\n- When an allied <H Corp.> Identity Substitutes in or Returns to the field, apply 2 [AttackDmgUp] on the said Identity\n\nOn the turn this unit Substituted in or Returned to the field, gain 3 [SnakeStance] and +3 [Breath] Count"
+      "name": "Dalla Penombra Affiora una Zanna [暗林出牙]",
+      "desc": "Quando attiva [HeishouCombo] con Il Lord di Hongyuan Hong Lu, Hong Lu ottiene i seguenti effetti tramite [HeishouComboCountHonglu]:\n- Potere Finale delle Abilità Base +2\n- Quando conferisce [HeishouCombo] a un'Identità alleata <H Corp.>, le applica 2 [AttackDmgUp]\n- Quando un'Identità alleata <H Corp.> entra in campo come Rinforzo o Ritorna in campo, le applica 2 [AttackDmgUp]\n\nNel turno in cui questa unità entra in campo come Rinforzo o Ritorna in campo, ottiene 3 [SnakeStance] e +3 Conteggio [Breath]"
     },
     {
       "id": 1051621,
-      "name": "To Fell Your Enemies, Slay Their King [擒賊擒王]",
-      "desc": "Combat Start: The ally with the earliest Deployment order gains +2 [Breath] Count"
+      "name": "Per Abbattere i Tuoi Nemici, Uccidi il Loro Re [擒賊擒王]",
+      "desc": "Inizio Combattimento: Il primo alleato nell'Ordine di Schieramento ottiene +2 Conteggio [Breath]"
     },
     {
       "id": 1101801,
-      "name": "Teachings of the Drunken Palm",
-      "desc": "Combat Start: Apply [SamjaeGeombeop] to this unit and (highest Reson.) other <H Corp.> allies with the earliest Deployment order (max 8 units)\n\nCombat Start: Inflict [Paju] on all enemies (in Focused Encounters, the Parts)"
+      "name": "Insegnamenti del Palmo Ubriaco",
+      "desc": "Inizio Combattimento: Applica [SamjaeGeombeop] a questa unità e a (Rison. più alta) altri alleati <H Corp.> secondo l'Ordine di Schieramento (max 8 unità)\n\nInizio Combattimento: Infligge [Paju] a tutti i nemici (negli Scontri Mirati, alle Parti)"
     },
     {
       "id": 1101802,
-      "name": "The unsieved dregs of old, cloudy wine will settle... and the clear, crisp waters shall spring forth.",
-      "desc": "Turn Start: At 8+ [SipOfAlcoholAlly], if this unit does not have [DrunkAwakeningAlly], consume 8 [SipOfAlcoholAlly] to gain [DrunkAwakeningAlly]\n\nOn the turn this unit Substitutes in or Returns to the battlefield, gain 4 [SipOfAlcoholAlly]\n\nWhen this unit activates an Unopposed Attack due to The Lord of Hongyuan Hong Lu's \"The Heishou Lord\" Passive, treat this unit as a <Heishou Pack> or <Jia Family> Identity"
+      "name": "I residui del vecchio vino torbido si depositeranno sul fondo… e sgorgherà acqua fresca e limpida",
+      "desc": "Inizio Turno: A 8+ [SipOfAlcoholAlly], se questa unità non ha [DrunkAwakeningAlly], consuma 8 [SipOfAlcoholAlly] per ottenere [DrunkAwakeningAlly]\n\nNel turno in cui questa unità entra in campo come Rinforzo o Ritorna sul campo di battaglia, ottiene 4 [SipOfAlcoholAlly]\n\nQuando questa unità attiva un Attacco Incontrastato grazie alla Passiva \"Il Sovrano degli Heishou\" del Lord di Hongyuan Hong Lu, viene considerata un'Identità del <Branco Heishou> o della <Famiglia Jia>"
     },
     {
       "id": 1101811,
-      "name": "Teachings of the Drunken Palm",
-      "desc": "Combat Start: Apply [SamjaeGeombeop] to this unit and (highest Reson. + 1) other allied <H Corp.> Identities with the earliest Deployment order (max 8 units)\n\nCombat Start: Inflict [Paju] on all enemies (in Focused Encounters, the Parts)"
+      "name": "Insegnamenti del Palmo Ubriaco",
+      "desc": "Inizio Combattimento: Applica [SamjaeGeombeop] a questa unità e a (Rison. più alta + 1) altre Identità alleate <H Corp.> secondo l'Ordine di Schieramento (max 8 unità)\n\nInizio Combattimento: Infligge [Paju] a tutti i nemici (negli Scontri Mirati, alle Parti)"
     },
     {
       "id": 1101821,
-      "name": "Plastered Training",
-      "desc": "The ally with the earliest Deployment Order deals +(missing HP percentage on self / 2)% damage using Base Attack Skills that inflict [Burst] Potency or [Burst] Count (max 20%, rounded down)"
+      "name": "Allenamento Inebriato",
+      "desc": "Il primo alleato nell'Ordine di Schieramento infligge +(percentuale dei propri PV mancanti / 2)% danni con le Abilità Attacco Base che infliggono Potenza [Burst] o Conteggio [Burst] (max 20%, arrotondato per difetto)"
     },
     {
       "id": 1081701,
-      "name": "Automatic Safestitch Mode",
-      "desc": "Combat Start: Gain Shield equal to ([ChargeNoirAlly] Potency + [Agility] x 2)% of this unit's max HP (max 8%)\n\nIf an enemy's Skill hit allied <Le Noir> Identities including this unit, at Attack End of the said Skill, use \"Threading\" against the attacker as an Unopposed Attack (once per turn)"
+      "name": "Modalità Automatica a Punto di Sicurezza",
+      "desc": "Inizio Combattimento: Ottiene uno Scudo pari al (Potenza [ChargeNoirAlly] + [Agility] x 2)% dei PV max di questa unità (max 8%)\n\nSe un'Abilità nemica colpisce una o più Identità alleate <Le Noir>, inclusa questa unità, a Fine Attacco di quell'Abilità usa \"Infilatura\" contro l'attaccante come Attacco Incontrastato (una volta per turno)"
     },
     {
       "id": 1081702,
-      "name": "Ultra-High-Speed SPM",
-      "desc": "Gain 1 [ChargeNoirAlly] Potency for every 10 cumulative [ChargeNoirAlly] Count this unit consumes in this Encounter\n\nCombat End: Consume 2 [ChargeNoirAlly] Count to gain 1 [Agility] next turn (max 2)\n\nWhen gaining [Agility], gain [CompressedCylinderIgnition] this turn equal to the amount gained"
+      "name": "Cucitura Ultrarapida",
+      "desc": "Ottiene 1 Potenza [ChargeNoirAlly] ogni volta che consuma un totale di 10 Conteggio [ChargeNoirAlly] in questo Incontro\n\nFine Combattimento: Consuma 2 Conteggio [ChargeNoirAlly] per ottenere 1 [Agility] il turno successivo (max 2)\n\nQuando ottiene [Agility], ottiene per questo turno una quantità di [CompressedCylinderIgnition] pari alla quantità ottenuta"
     },
     {
       "id": 1081703,
-      "name": "Color Stitch",
-      "desc": "On Base Skill Hit, inflict 1 [ThreadDyeAlly] on target (once per Skill; in Focused Encounters, the Part)\n- If this unit has [SpreadingDyeAlly], inflict 1 [ThreadDyeAlly] on 2 more random enemies in addition to the target hit"
+      "name": "Punto di Colore",
+      "desc": "Quando colpisce con un'Abilità Base, infligge 1 [ThreadDyeAlly] al bersaglio (una volta per Abilità, negli Scontri Mirati alla Parte)\n- Se questa unità ha [SpreadingDyeAlly], infligge 1 [ThreadDyeAlly] ad altri 2 nemici casuali oltre al bersaglio colpito"
     },
     {
       "id": 1081711,
-      "name": "Automatic Safestitch Mode",
-      "desc": "Combat Start: Gain Shield equal to ([ChargeNoirAlly] Potency <style=\"highlight\">x 2</style> + [Agility] x <style=\"highlight\">4</style>)% of this unit's max HP (max <style=\"highlight\">16%</style>)\n\nIf an enemy's Skill hit allied <Le Noir> Identities including this unit, at Attack End of the said Skill, use \"Threading\" against the attacker as an Unopposed Attack (once per turn)"
+      "name": "Modalità Automatica a Punto di Sicurezza",
+      "desc": "Inizio Combattimento: Ottiene uno Scudo pari al (Potenza [ChargeNoirAlly] <style=\"highlight\">x 2</style> + [Agility] x <style=\"highlight\">4</style>)% dei PV max di questa unità (max <style=\"highlight\">16%</style>)\n\nSe un'Abilità nemica colpisce una o più Identità alleate <Le Noir>, inclusa questa unità, a Fine Attacco di quell'Abilità usa \"Infilatura\" contro l'attaccante come Attacco Incontrastato (una volta per turno)"
     },
     {
       "id": 1081721,
-      "name": "Nailed Stitch",
-      "desc": "Combat End: Inflict 1 [Binding] next turn on 1 enemy with the highest max HP, among enemies that have 6 or more types of negative effect (in Focused Encounters, the Part)\n- If there are 3 or more allied <Le Noir> Identities on the field, select among enemies that have 4 or more types of negative effect instead"
+      "name": "Punto Fermo",
+      "desc": "Fine Combattimento: Infligge 1 [Binding] per il turno successivo a 1 nemico con i PV max più alti tra quelli con almeno 6 tipi di effetti negativi (negli Scontri Mirati, alla Parte)\n- Se in campo ci sono 3 o più Identità alleate <Le Noir>, sceglie invece tra i nemici con almeno 4 tipi di effetti negativi"
     }
   ]
 }
