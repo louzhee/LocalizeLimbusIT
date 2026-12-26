@@ -3575,19 +3575,20 @@
         }
       ]
     },
-    {
+    
+{
       "id": 1101801,
       "levelList": [
         {
           "level": 1,
-          "name": "Frontal Swirl [前旋斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [Breath] and 3 [SipOfAlcoholAlly] (once per turn)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] Gain +1 [Breath] Count",
+          "name": "Vortice Frontale [前旋斬]",
+          "desc": "Quando quest'Abilità viene Scartata dallo Slot più a sinistra, ottiene 2 [Breath] e 3 [SipOfAlcoholAlly] (una volta per turno)\n\n[WhenUse] [Discard] l'altra Abilità nello stesso Slot Abilità\n[WhenUse] Ottiene +1 Conteggio [Breath]",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]"
+                  "desc": "[OnSucceedAttack] Ottiene 2 [Breath]"
                 }
               ]
             }
@@ -3595,23 +3596,23 @@
         },
         {
           "level": 2,
-          "name": "Frontal Swirl [前旋斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [Breath] and 3 [SipOfAlcoholAlly] (once per turn)\n<style=\"highlight\">If this unit's Speed is faster than the target's by 2 or more, Coin Power +1</style>\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] Gain +1 [Breath] Count",
+          "name": "Vortice Frontale [前旋斬]",
+          "desc": "Quando quest'Abilità viene Scartata dallo Slot più a sinistra, ottiene 2 [Breath] e 3 [SipOfAlcoholAlly] (una volta per turno)\n<style=\"highlight\">Se la Velocità di questa unità supera di almeno 2 quella del bersaglio, Potere Moneta +1</style>\n\n[WhenUse] [Discard] l'altra Abilità nello stesso Slot Abilità\n[WhenUse] Ottiene +1 Conteggio [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict +1 [Burst] Count</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Infligge +1 Conteggio [Burst]</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max 10%)</style>"
+                  "desc": "<style=\"highlight\">[OnStartCoin] Infligge +(Potenza [Breath] su di sé x Conteggio [Breath] su di sé)% danni (max 10%)</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Ottiene 2 [Breath]<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3619,23 +3620,23 @@
         },
         {
           "level": 4,
-          "name": "Frontal Swirl [前旋斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [Breath] and 3 [SipOfAlcoholAlly] (once per turn)\nIf this unit's Speed is faster than the target's by 2 or more, Coin Power +1\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n<style=\"highlight\">[WhenUse] Final Power +1 for every 4 ([Breath] Potency on self + [Burst] Potency on target) (max 3)</style>\n[WhenUse] Gain +1 [Breath] Count",
+          "name": "Vortice Frontale [前旋斬]",
+          "desc": "Quando quest'Abilità viene Scartata dallo Slot più a sinistra, ottiene 2 [Breath] e 3 [SipOfAlcoholAlly] (una volta per turno)\nSe la Velocità di questa unità supera di almeno 2 quella del bersaglio, Potere Moneta +1\n\n[WhenUse] [Discard] l'altra Abilità nello stesso Slot Abilità\n<style=\"highlight\">[WhenUse] Potere Finale +1 per ogni 4 (Potenza [Breath] su di sé + Potenza [Burst] sul bersaglio) (max 3)</style>\n[WhenUse] Ottiene +1 Conteggio [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">+2</style> [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge <style=\"highlight\">+2</style> Conteggio [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max <style=\"highlight\">20%</style>)"
+                  "desc": "[OnStartCoin] Infligge +(Potenza [Breath] su di sé x Conteggio [Breath] su di sé)% danni (max <style=\"highlight\">20%</style>)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Ottiene 2 [Breath]<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3648,30 +3649,30 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunklaim [取]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 4 [SipOfAlcoholAlly]; and gain 1 [Agility] next turn (once per turn)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] Gain 2 [Breath]",
+          "name": "Ebbricidio [取]",
+          "desc": "Quando quest'Abilità viene Scartata dallo Slot più a sinistra, ottiene 4 [SipOfAlcoholAlly]e ottiene 1 [Agility] il turno successivo (una volta per turno)\n\n[WhenUse] [Discard] l'altra Abilità nello stesso Slot Abilità\n[WhenUse] Ottiene 2 [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge +1 Conteggio [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain 1 [Breath]"
+                  "desc": "[OnSucceedAttack] Ottiene 1 [Breath]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 4+ [SipOfAlcoholAlly], Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] A 4+ [SipOfAlcoholAlly], Riusa questa Moneta (una volta per Abilità)"
                 }
               ]
             }
@@ -3679,30 +3680,30 @@
         },
         {
           "level": 2,
-          "name": "Drunklaim [取]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 4 [SipOfAlcoholAlly]; and gain 1 [Agility] next turn (once per turn)\n<style=\"highlight\">If this unit's Speed is higher than the target's, Clash Power +(Speed difference) (max 4)</style>\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] Gain 2 [Breath]",
+          "name": "Ebbricidio [取]",
+          "desc": "Quando quest'Abilità viene Scartata dallo Slot più a sinistra, ottiene 4 [SipOfAlcoholAlly]e ottiene 1 [Agility] il turno successivo (una volta per turno)\n<style=\"highlight\">Se la Velocità di questa unità supera quella del bersaglio, Potere Scontro +(differenza di Velocità) (max 4)</style>\n\n[WhenUse] [Discard] l'altra Abilità nello stesso Slot Abilità\n[WhenUse] Ottiene 2 [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge +1 Conteggio [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain <style=\"highlight\">2</style> [Breath]"
+                  "desc": "[OnSucceedAttack] Ottiene <style=\"highlight\">2</style> [Breath]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 4+ [SipOfAlcoholAlly], Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] A 4+ [SipOfAlcoholAlly], Riusa questa Moneta (una volta per Abilità)"
                 }
               ]
             }
@@ -3710,30 +3711,30 @@
         },
         {
           "level": 4,
-          "name": "Drunklaim [取]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 4 [SipOfAlcoholAlly]; and gain 1 [Agility] next turn (once per turn)\nIf this unit's Speed is higher than the target's, Clash Power +(Speed difference) (max 4)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n<style=\"highlight\">[WhenUse] At 6+ ([Breath] Potency on self + [Burst] Potency on target), Coin Power +1</style>\n[WhenUse] Gain 2 [Breath]",
+          "name": "Ebbricidio [取]",
+          "desc": "Quando quest'Abilità viene Scartata dallo Slot più a sinistra, ottiene 4 [SipOfAlcoholAlly]e ottiene 1 [Agility] il turno successivo (una volta per turno)\nSe la Velocità di questa unità supera quella del bersaglio, Potere Scontro +(differenza di Velocità) (max 4)\n\n[WhenUse] [Discard] l'altra Abilità nello stesso Slot Abilità\n<style=\"highlight\">[WhenUse] A 6+ (Potenza [Breath] su di sé + Potenza [Burst] sul bersaglio), Potere Moneta +1</style>\n[WhenUse] Ottiene 2 [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">+2</style> [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge <style=\"highlight\">+2</style> Conteggio [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Ottiene 2 [Breath]<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 4+ [SipOfAlcoholAlly], Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] A 4+ [SipOfAlcoholAlly], Riusa questa Moneta (una volta per Abilità)"
                 }
               ]
             }
@@ -3746,36 +3747,36 @@
       "levelList": [
         {
           "level": 3,
-          "name": "True Decapitation Deathblow [眞鎭終斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [ResultEnhancement] and 6 [SipOfAlcoholAlly] (once per turn)\nIf this unit's Speed is higher than the target's by 2 or more, Coin Power +1\n\n[TurnStartBattle] If no Skill Slot has \"Plastered Sleep, Unrestrained Ripples\" and this unit has both [Hoegwangbanjo] and [DrunkAwakeningAlly], replace this Skill with \"Plastered Sleep, Unrestrained Ripples\" (once per turn; prioritizes the Skill on the leftmost Slot's bottom row on the Dashboard)\n[BeforeUse] If this unit has [DrunkAwakeningAlly], use \"Ultimate True Decapitation Deathblow\" instead (once per turn)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] At 6+ ([Breath] Potency on self + [Burst] Potency on target), Coin Power +1\n[WhenUse] If this unit has [SamjaeGeombeop], Final Power +1 and convert all Coins into [SuperCoin]s\n[WhenUse] Gain 3 [Breath]",
+          "name": "Decapitazione Letale Sicura [眞鎭終斬]",
+          "desc": "Quando quest'Abilità viene Scartata dallo Slot più a sinistra, ottiene 2 [ResultEnhancement] e 6 [SipOfAlcoholAlly] (una volta per turno)\nSe la Velocità di questa unità supera di almeno 2 quella del bersaglio, Potere Moneta +1\n\n[TurnStartBattle] Se nessuno Slot Abilità contiene \"Ebbra Quiete, Onde Incessanti\" e questa unità ha sia [Hoegwangbanjo] sia [DrunkAwakeningAlly], sostituisce quest'Abilità con \"Ebbra Quiete, Onde Incessanti\" (una volta per turno, con priorità all'Abilità nella riga inferiore dello Slot più a sinistra sul Pannello di Controllo)\n[BeforeUse] Se questa unità ha [DrunkAwakeningAlly], usa invece \"Decapitazione Letale Sicura Perfezionata\" (una volta per turno)\n\n[WhenUse] [Discard] l'altra Abilità nello stesso Slot Abilità\n[WhenUse] A 6+ (Potenza [Breath] su di sé + Potenza [Burst] sul bersaglio), Potere Moneta +1\n[WhenUse] Se questa unità ha [SamjaeGeombeop], Potere Finale +1 e converte tutte le Monete in [SuperCoin]\n[WhenUse] Ottiene 3 [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge +1 Conteggio [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge +1 Conteggio [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Deal +30% damage"
+                  "desc": "Infligge +30% danni"
                 },
                 {
-                  "desc": "[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max 60%)"
+                  "desc": "[OnStartCoin] Infligge +(Potenza [Breath] su di sé x Conteggio [Breath] su di sé)% danni (max 60%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]"
+                  "desc": "[OnSucceedAttack] Ottiene 2 [Breath]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to 10% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Infligge danno da Superbia pari al 10% del danno finale di questa Moneta"
                 }
               ]
             }
@@ -3783,36 +3784,36 @@
         },
         {
           "level": 4,
-          "name": "True Decapitation Deathblow [眞鎭終斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [ResultEnhancement] and 6 [SipOfAlcoholAlly] (once per turn)\nIf this unit's Speed is higher than the target's by 2 or more, Coin Power +1\n\n[TurnStartBattle] If no Skill Slot has \"Plastered Sleep, Unrestrained Ripples\" and this unit has both [Hoegwangbanjo] and [DrunkAwakeningAlly], replace this Skill with \"Plastered Sleep, Unrestrained Ripples\" (once per turn; prioritizes the Skill on the leftmost Slot's bottom row on the Dashboard)\n[BeforeUse] If this unit has [DrunkAwakeningAlly], use \"Ultimate True Decapitation Deathblow\" instead (once per turn)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n<style=\"highlight\">[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on target) (max 2)</style>\n[WhenUse] If this unit has [SamjaeGeombeop], Final Power +1 and convert all Coins into [SuperCoin]s\n[WhenUse] Gain 3 [Breath]",
+          "name": "Decapitazione Letale Sicura [眞鎭終斬]",
+          "desc": "Quando quest'Abilità viene Scartata dallo Slot più a sinistra, ottiene 2 [ResultEnhancement] e 6 [SipOfAlcoholAlly] (una volta per turno)\nSe la Velocità di questa unità supera di almeno 2 quella del bersaglio, Potere Moneta +1\n\n[TurnStartBattle] Se nessuno Slot Abilità contiene \"Ebbra Quiete, Onde Incessanti\" e questa unità ha sia [Hoegwangbanjo] sia [DrunkAwakeningAlly], sostituisce quest'Abilità con \"Ebbra Quiete, Onde Incessanti\" (una volta per turno, con priorità all'Abilità nella riga inferiore dello Slot più a sinistra sul Pannello di Controllo)\n[BeforeUse] Se questa unità ha [DrunkAwakeningAlly], usa invece \"Decapitazione Letale Sicura Perfezionata\" (una volta per turno)\n\n[WhenUse] [Discard] l'altra Abilità nello stesso Slot Abilità\n<style=\"highlight\">[WhenUse] Potere Moneta +1 per ogni 6 (Potenza [Breath] su di sé + Potenza [Burst] sul bersaglio) (max 2)</style>\n[WhenUse] Se questa unità ha [SamjaeGeombeop], Potere Finale +1 e converte tutte le Monete in [SuperCoin]\n[WhenUse] Ottiene 3 [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">+2</style> [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge <style=\"highlight\">+2</style> Conteggio [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge +1 Conteggio [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Deal +<style=\"highlight\">40</style>% damage"
+                  "desc": "Infligge +<style=\"highlight\">40</style>% danni"
                 },
                 {
-                  "desc": "[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max <style=\"highlight\">100%</style>)"
+                  "desc": "[OnStartCoin] Infligge +(Potenza [Breath] su di sé x Conteggio [Breath] su di sé)% danni (max <style=\"highlight\">100%</style>)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]"
+                  "desc": "[OnSucceedAttack] Ottiene 2 [Breath]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to <style=\"highlight\">20</style>% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Infligge danno da Superbia pari al <style=\"highlight\">20</style>% del danno finale di questa Moneta"
                 }
               ]
             }
@@ -3825,16 +3826,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunken Shadowwalking [醉影步]",
-          "desc": "[StartBattle] [Discard] the other Skill in the same Skill Slot\n\n[OnSucceedEvade] Gain 1 [Agility] next turn (once per turn)\n\n[OnBattleEnd] Consume [SamjaeGeombeop] to heal 8 SP (once per turn)\n- If this unit was already at max SP when healing SP due to this effect, gain 1 [SlashResultUp] next turn",
+          "name": "Passo d'Ombra Inebriato [醉影步]",
+          "desc": "[StartBattle] [Discard] l'altra Abilità nello stesso Slot Abilità\n\n[OnSucceedEvade] Ottiene 1 [Agility] il turno successivo (una volta per turno)\n\n[OnBattleEnd] Consuma [SamjaeGeombeop] per recuperare 8 PS (una volta per turno)\n- Se i PS di questa unità erano già al massimo al momento del recupero dovuto a questo effetto, ottiene 1 [SlashResultUp] il turno successivo",
           "coinlist": [
             {}
           ]
         },
         {
           "level": 4,
-          "name": "Drunken Shadowwalking [醉影步]",
-          "desc": "<style=\"highlight\">If this unit's Speed is faster than the attacker's by 2 or more, Coin Power +1</style>\n[StartBattle] [Discard] the other Skill in the same Skill Slot\n\n[OnSucceedEvade] Gain 1 [Agility] next turn (once per turn)\n\n[OnBattleEnd] Consume [SamjaeGeombeop] to heal 8 SP (once per turn)\n- If this unit was already at max SP when healing SP due to this effect, gain 1 [SlashResultUp] next turn",
+          "name": "Passo d'Ombra Inebriato [醉影步]",
+          "desc": "<style=\"highlight\">Se la Velocità di questa unità supera di almeno 2 quella dell'attaccante, Potere Moneta +1</style>\n[StartBattle] [Discard] l'altra Abilità nello stesso Slot Abilità\n\n[OnSucceedEvade] Ottiene 1 [Agility] il turno successivo (una volta per turno)\n\n[OnBattleEnd] Consuma [SamjaeGeombeop] per recuperare 8 PS (una volta per turno)\n- Se i PS di questa unità erano già al massimo al momento del recupero dovuto a questo effetto, ottiene 1 [SlashResultUp] il turno successivo",
           "coinlist": [
             {}
           ]
@@ -3846,8 +3847,8 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Ultimate True Decapitation Deathblow [眞-眞鎭終斬]",
-          "desc": "External effects cannot trigger this Skill to be Reused\n\n[WhenUse] Final Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max 2)\n[WhenUse] Deal +50% damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Gain 4 [Breath]\n\n[EndSkill] Consume all [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly]\n[EndSkill] Gain [Hoegwangbanjo] (once per Encounter)",
+          "name": "Decapitazione Letale Sicura Perfezionata [眞-眞鎭終斬]",
+          "desc": "Gli effetti esterni non possono far Riusare quest'Abilità\n\n[WhenUse] Potere Finale +1 per ogni 6 (Potenza [Breath] su di sé + Potenza [Burst] su tutti i bersagli di quest'attacco) (max 2)\n[WhenUse] Infligge +50% danni al bersaglio principale per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Scontri Mirati)\n[WhenUse] Ottiene 4 [Breath]\n\n[EndSkill] Consuma tutte le Stack di [Agility], [SamjaeGeombeop] e [DrunkAwakeningAlly]\n[EndSkill] Ottiene [Hoegwangbanjo] (una volta per Incontro)",
           "coinlist": [
             {
               "coindescs": [
@@ -3855,14 +3856,14 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin] If this unit has:\n- [Agility]: Deal +([Agility] on self x 20)% damage to the main target (max 60%)\n- [SamjaeGeombeop]: This Coin gains Final Power +3\n- [DrunkAwakeningAlly]: +0.3 to the main target's Slash Resist. until Attack End",
-                  "summary": "[OnStartCoin] If this unit has [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly], deal more damage, gain Final Power, and weaken the main target against Slash, respectively"
+                  "desc": "[OnStartCoin] Se questa unità ha:\n- [Agility]: Infligge +([Agility] su di sé x 20)% danni al bersaglio principale (max 60%)\n- [SamjaeGeombeop]: Questa Moneta ottiene Potere Finale +3\n- [DrunkAwakeningAlly]: +0.3 alla Resistenza a Tagliente del bersaglio principale fino alla fine dell'attacco",
+                  "summary": "[OnStartCoin] Se questa unità ha [Agility], [SamjaeGeombeop] e [DrunkAwakeningAlly], rispettivamente infligge più danni, ottiene Potere Finale e rende il bersaglio principale più vulnerabile ai danni Taglienti"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst] and +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge 5 [Burst] e +3 Conteggio [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to 10% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Infligge danno da Superbia pari al 10% del danno finale di questa Moneta"
                 }
               ]
             }
@@ -3870,8 +3871,8 @@
         },
         {
           "level": 4,
-          "name": "Ultimate True Decapitation Deathblow [眞-眞鎭終斬]",
-          "desc": "External effects cannot trigger this Skill to be Reused\n\n[WhenUse] Final Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max <style=\"highlight\">4</style>)\n[WhenUse] Deal +50% damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Gain 4 [Breath]\n\n[EndSkill] Consume all [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly]\n[EndSkill] Gain [Hoegwangbanjo] (once per Encounter)",
+          "name": "Decapitazione Letale Sicura Perfezionata [眞-眞鎭終斬]",
+          "desc": "Gli effetti esterni non possono far Riusare quest'Abilità\n\n[WhenUse] Potere Finale +1 per ogni 6 (Potenza [Breath] su di sé + Potenza [Burst] su tutti i bersagli di quest'attacco) (max <style=\"highlight\">4</style>)\n[WhenUse] Infligge +50% danni al bersaglio principale per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Scontri Mirati)\n[WhenUse] Ottiene 4 [Breath]\n\n[EndSkill] Consuma tutte le Stack di [Agility], [SamjaeGeombeop] e [DrunkAwakeningAlly]\n[EndSkill] Ottiene [Hoegwangbanjo] (una volta per Incontro)",
           "coinlist": [
             {
               "coindescs": [
@@ -3879,14 +3880,14 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin] If this unit has:\n- [Agility]: Deal +([Agility] on self x <style=\"highlight\">30</style>)% damage to the main target (max 60%)\n- [SamjaeGeombeop]: This Coin gains Final Power +<style=\"highlight\">4</style>\n- [DrunkAwakeningAlly]: +<style=\"highlight\">0.5</style> to the main target's Slash Resist. until Attack End",
-                  "summary": "[OnStartCoin] If this unit has [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly], deal more damage, gain Final Power, and weaken the main target against Slash, respectively"
+                  "desc": "[OnStartCoin] Se questa unità ha:\n- [Agility]: Infligge +([Agility] su di sé x <style=\"highlight\">30</style>)% danni al bersaglio principale (max 60%)\n- [SamjaeGeombeop]: Questa Moneta ottiene Potere Finale +<style=\"highlight\">4</style>\n- [DrunkAwakeningAlly]: +<style=\"highlight\">0.5</style> alla Resistenza a Tagliente del bersaglio principale fino alla fine dell'attacco",
+                  "summary": "[OnStartCoin] Se questa unità ha [Agility], [SamjaeGeombeop] e [DrunkAwakeningAlly], rispettivamente infligge più danni, ottiene Potere Finale e rende il bersaglio principale più vulnerabile ai danni Taglienti"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst] and +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge 5 [Burst] e +3 Conteggio [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to <style=\"highlight\">20</style>% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Infligge danno da Superbia pari al <style=\"highlight\">20</style>% del danno finale di questa Moneta"
                 }
               ]
             }
@@ -3899,9 +3900,9 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
-          "desc": "This Skill cannot be affected by [Discard]\n\n[BeforeUse] If this unit does not have [DrunkAwakeningAlly], replace this Skill with \"True Decapitation Deathblow\"\n\n[WhenUse] Clash Power +(# of types of negative effects on the main target / 2) (max 2)\n[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max 3)\n[WhenUse] Deal +20% damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Gain 6 [Breath]\n[WhenUse] Gain 1 [Agility] next turn\n\n[EndSkill] Consume all [Hoegwangbanjo] and [DrunkAwakeningAlly]",
-          "flavor": "The Drunken Palm's secret art and crowning technique. Only two souls in the City are said to have inherited it.",
+          "name": "Ebbra Quiete, Onde Incessanti [醉睡浪浪]",
+          "desc": "Quest'Abilità è immune a [Discard]\n\n[BeforeUse] Se questa unità non ha [DrunkAwakeningAlly], sostituisce quest'Abilità con \"Decapitazione Letale Sicura\"\n\n[WhenUse] Potere Scontro +(numero di tipi di effetti negativi sul bersaglio principale / 2) (max 2)\n[WhenUse] Potere Moneta +1 per ogni 6 (Potenza [Breath] su di sé + Potenza [Burst] su tutti i bersagli di quest'attacco) (max 3)\n[WhenUse] Infligge +20% danni al bersaglio principale per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Scontri Mirati)\n[WhenUse] Ottiene 6 [Breath]\n[WhenUse] Ottiene 1 [Agility] il turno successivo\n\n[EndSkill] Consuma tutte le Stack di [Hoegwangbanjo] e [DrunkAwakeningAlly]",
+          "flavor": "L'arte segreta e la tecnica suprema del Palmo Ebbro. Si dice che in tutta la Città solo due anime l'abbiano ereditata.",
           "coinlist": [
             {
               "coindescs": [
@@ -3909,7 +3910,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge +3 Conteggio [Burst]"
                 }
               ]
             },
@@ -3919,7 +3920,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst]"
+                  "desc": "[OnSucceedAttack] Infligge 5 [Burst]"
                 }
               ]
             },
@@ -3929,13 +3930,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin]\n- Deal +40% damage to the main target\n- This Coin gains Final Power +3\n- +0.3 to the main target's Slash Resist. until Attack End"
+                  "desc": "[OnStartCoin]\n- Infligge +40% danni al bersaglio principale\n- Questa Moneta ottiene Potere Finale +3\n- +0.3 alla Resistenza a Tagliente del bersaglio principale fino alla fine dell'attacco"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to 10% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Infligge danno da Superbia pari al 10% del danno finale di questa Moneta"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Vulnerable] next turn"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Vulnerable] il turno successivo"
                 }
               ]
             }
@@ -3943,9 +3944,9 @@
         },
         {
           "level": 4,
-          "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
-          "desc": "This Skill cannot be affected by [Discard]\n\n[BeforeUse] If this unit does not have [DrunkAwakeningAlly], replace this Skill with \"True Decapitation Deathblow\"\n\n[WhenUse] Clash Power +(<style=\"highlight\"># of types of negative effects on the main target</style>) (max 2)\n[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max <style=\"highlight\">4</style>)\n[WhenUse] Deal +<style=\"highlight\">40%</style> damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Gain 6 [Breath]\n[WhenUse] Gain <style=\"highlight\">2</style> [Agility] next turn\n\n[EndSkill] Consume all [Hoegwangbanjo] and [DrunkAwakeningAlly]",
-          "flavor": "The Drunken Palm's secret art and crowning technique. Only two souls in the City are said to have inherited it.",
+          "name": "Ebbra Quiete, Onde Incessanti [醉睡浪浪]",
+          "desc": "Quest'Abilità è immune a [Discard]\n\n[BeforeUse] Se questa unità non ha [DrunkAwakeningAlly], sostituisce quest'Abilità con \"Decapitazione Letale Sicura\"\n\n[WhenUse] Potere Scontro +(<style=\"highlight\">numero di tipi di effetti negativi sul bersaglio principale</style>) (max 2)\n[WhenUse] Potere Moneta +1 per ogni 6 (Potenza [Breath] su di sé + Potenza [Burst] su tutti i bersagli di quest'attacco) (max <style=\"highlight\">4</style>)\n[WhenUse] Infligge +<style=\"highlight\">40%</style> danni al bersaglio principale per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Scontri Mirati)\n[WhenUse] Ottiene 6 [Breath]\n[WhenUse] Ottiene <style=\"highlight\">2</style> [Agility] il turno successivo\n\n[EndSkill] Consuma tutte le Stack di [Hoegwangbanjo] e [DrunkAwakeningAlly]",
+          "flavor": "L'arte segreta e la tecnica suprema del Palmo Ebbro. Si dice che in tutta la Città solo due anime l'abbiano ereditata.",
           "coinlist": [
             {
               "coindescs": [
@@ -3953,7 +3954,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">+4</style> [Burst] Count"
+                  "desc": "[OnSucceedAttack] Infligge <style=\"highlight\">+4</style> Conteggio [Burst]"
                 }
               ]
             },
@@ -3963,7 +3964,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst]"
+                  "desc": "[OnSucceedAttack] Infligge 5 [Burst]"
                 }
               ]
             },
@@ -3973,13 +3974,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin]\n- Deal +<style=\"highlight\">60%</style> damage to the main target\n- This Coin gains Final Power +<style=\"highlight\">4</style>\n- +<style=\"highlight\">0.5</style> to the main target's Slash Resist. until Attack End"
+                  "desc": "[OnStartCoin]\n- Infligge +<style=\"highlight\">60%</style> danni al bersaglio principale\n- Questa Moneta ottiene Potere Finale +<style=\"highlight\">4</style>\n- +<style=\"highlight\">0.5</style> alla Resistenza a Tagliente del bersaglio principale fino alla fine dell'attacco"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to <style=\"highlight\">20</style>% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Infligge danno da Superbia pari al <style=\"highlight\">20</style>% del danno finale di questa Moneta"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Vulnerable] next turn"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Vulnerable] il turno successivo"
                 }
               ]
             }
