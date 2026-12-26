@@ -3301,32 +3301,33 @@
         }
       ]
     },
-    {
+   
+{
       "id": 1121701,
       "levelList": [
         {
           "level": 1,
-          "name": "Pulsating Thread",
-          "desc": "[StartBattle] Heal 10% HP for the ally that has [RougeGregLink] (once per turn)\n[WhenUse] At fewer than 5 [ChargeRougeAlly] Count, consume (2 x (5 - current [ChargeRougeAlly] Count))% HP to raise [ChargeRougeAlly] Count to 5",
+          "name": "Filo Pulsante",
+          "desc": "[StartBattle] Fa recuperare il 10% dei PV all'alleato con [RougeGregLink] (una volta per turno)\n[WhenUse] A meno di 5 Conteggio [ChargeRougeAlly], consuma il (2 x (5 - Conteggio [ChargeRougeAlly] attuale))% dei PV per portare il Conteggio [ChargeRougeAlly] a 5",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +2 Conteggio [ChargeRougeAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +2 Conteggio [ChargeRougeAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                 }
               ]
             }
@@ -3334,27 +3335,27 @@
         },
         {
           "level": 2,
-          "name": "Pulsating Thread",
-          "desc": "[StartBattle] Heal 10% HP for the ally that has [RougeGregLink] (once per turn)\n[WhenUse] At fewer than 5 [ChargeRougeAlly] Count, consume (2 x (5 - current [ChargeRougeAlly] Count))% HP to raise [ChargeRougeAlly] Count to 5\n<style=\"highlight\">[WhenUse] If target has 6+ [Laceration] Potency, Coin Power +1</style>",
+          "name": "Filo Pulsante",
+          "desc": "[StartBattle] Fa recuperare il 10% dei PV all'alleato con [RougeGregLink] (una volta per turno)\n[WhenUse] A meno di 5 Conteggio [ChargeRougeAlly], consuma il (2 x (5 - Conteggio [ChargeRougeAlly] attuale))% dei PV per portare il Conteggio [ChargeRougeAlly] a 5\n<style=\"highlight\">[WhenUse] Se il bersaglio ha 6+ Potenza [Laceration], Potere Moneta +1</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +2 Conteggio [ChargeRougeAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +2 Conteggio [ChargeRougeAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                 }
               ]
             }
@@ -3362,27 +3363,27 @@
         },
         {
           "level": 4,
-          "name": "Pulsating Thread",
-          "desc": "[StartBattle] Heal 10% HP for the ally that has [RougeGregLink] (once per turn)\n[WhenUse] At fewer than 5 [ChargeRougeAlly] Count, consume (2 x (5 - current [ChargeRougeAlly] Count))% HP to raise [ChargeRougeAlly] Count to 5\n<style=\"highlight\">[WhenUse] Final Power +1 for every 2 [ChargeRougeAlly] Potency on self (max 2)</style>\n[WhenUse] If target has 6+ [Laceration] Potency, Coin Power +1",
+          "name": "Filo Pulsante",
+          "desc": "[StartBattle] Fa recuperare il 10% dei PV all'alleato con [RougeGregLink] (una volta per turno)\n[WhenUse] A meno di 5 Conteggio [ChargeRougeAlly], consuma il (2 x (5 - Conteggio [ChargeRougeAlly] attuale))% dei PV per portare il Conteggio [ChargeRougeAlly] a 5\n<style=\"highlight\">[WhenUse] Potere Finale +1 per ogni 2 Potenza [ChargeRougeAlly] su di sé (max 2)</style>\n[WhenUse] Se il bersaglio ha 6+ Potenza [Laceration], Potere Moneta +1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +2 Conteggio [ChargeRougeAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +2 Conteggio [ChargeRougeAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                 }
               ]
             }
@@ -3395,26 +3396,26 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Yearning and Desire into a Single Strand",
-          "desc": "[StartBattle] Apply +4 [Charge] Count on allies that have [RougeGregLink] (once per turn)\n[StartBattle] Apply 1 [AttackUp] on all \"Le Rouge\" allied Identities or allied Identities that have equipped Lust Skills (including this unit; once per turn)\n\n[WhenUse] Consume 4 [ChargeRougeAlly] Count to gain Final Power +1",
+          "name": "Brama e Desiderio in un singolo filo",
+          "desc": "[StartBattle] Applica +4 Conteggio [Charge] agli alleati con [RougeGregLink] (una volta per turno)\n[StartBattle] Applica 1 [AttackUp] a tutte le Identità alleate di \"Le Rouge\" o con Abilità di Lussuria equipaggiate (inclusa questa unità, una volta per turno)\n\n[WhenUse] Consuma 4 Conteggio [ChargeRougeAlly] per ottenere Potere Finale +1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +3 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +3 Conteggio [ChargeRougeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +3 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +3 Conteggio [ChargeRougeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                 }
               ]
             }
@@ -3422,26 +3423,26 @@
         },
         {
           "level": 2,
-          "name": "Yearning and Desire into a Single Strand",
-          "desc": "[StartBattle] Apply +4 [Charge] Count on allies that have [RougeGregLink] (once per turn)\n[StartBattle] Apply 1 [AttackUp] on all \"Le Rouge\" allied Identities or allied Identities that have equipped Lust Skills (including this unit; once per turn)\n\n<style=\"highlight\">[WhenUse] Coin Power +1 for every 6 [Laceration] Potency on target (max 2)</style>\n[WhenUse] Consume 4 [ChargeRougeAlly] Count to gain Final Power +1",
+          "name": "Brama e Desiderio in un singolo filo",
+          "desc": "[StartBattle] Applica +4 Conteggio [Charge] agli alleati con [RougeGregLink] (una volta per turno)\n[StartBattle] Applica 1 [AttackUp] a tutte le Identità alleate di \"Le Rouge\" o con Abilità di Lussuria equipaggiate (inclusa questa unità, una volta per turno)\n\n<style=\"highlight\">[WhenUse] Potere Moneta +1 per ogni 6 Potenza [Laceration] sul bersaglio (max 2)</style>\n[WhenUse] Consuma 4 Conteggio [ChargeRougeAlly] per ottenere Potere Finale +1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +3 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +3 Conteggio [ChargeRougeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +3 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +3 Conteggio [ChargeRougeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                 }
               ]
             }
@@ -3449,26 +3450,26 @@
         },
         {
           "level": 4,
-          "name": "Yearning and Desire into a Single Strand",
-          "desc": "[StartBattle] Apply +4 [Charge] Count on allies that have [RougeGregLink] (once per turn)\n[StartBattle] Apply 1 [AttackUp] on all \"Le Rouge\" allied Identities or allied Identities that have equipped Lust Skills (including this unit; once per turn)\n\n<style=\"highlight\">[WhenUse] Final Power +1 for every 2 [ChargeRougeAlly] Potency on self (max 2)</style>\n[WhenUse] Coin Power +1 for every 6 [Laceration] Potency on target (max 2)\n[WhenUse] Consume 4 [ChargeRougeAlly] Count to gain Final Power +1",
+          "name": "Brama e Desiderio in un singolo filo",
+          "desc": "[StartBattle] Applica +4 Conteggio [Charge] agli alleati con [RougeGregLink] (una volta per turno)\n[StartBattle] Applica 1 [AttackUp] a tutte le Identità alleate di \"Le Rouge\" o con Abilità di Lussuria equipaggiate (inclusa questa unità, una volta per turno)\n\n<style=\"highlight\">[WhenUse] Potere Finale +1 per ogni 2 Potenza [ChargeRougeAlly] su di sé (max 2)</style>\n[WhenUse] Potere Moneta +1 per ogni 6 Potenza [Laceration] sul bersaglio (max 2)\n[WhenUse] Consuma 4 Conteggio [ChargeRougeAlly] per ottenere Potere Finale +1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +3 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +3 Conteggio [ChargeRougeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +3 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +3 Conteggio [ChargeRougeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                 }
               ]
             }
@@ -3481,27 +3482,27 @@
       "levelList": [
         {
           "level": 3,
-          "name": "A Radiant Tangle of Thread",
-          "desc": "[StartBattle] Apply 2 [AttackUp] on self and the ally that has [RougeGregLink]\n[StartBattle] Apply 2 [Enhancement] and 3 [RougeGregAutoHeal] on the ally that has [RougeGregLink] (2 times per turn)\n- If the said ally is \"Le Rouge\", apply 2 [AttackDmgUp] additionally\n\n[WhenUse] At 2+ [ChargeRougeAlly] Potency, Final Power +1\n[WhenUse] If target has 6+ [Laceration] Potency, Coin Power +1\n[WhenUse] Deal +30% damage for every [RougeGregWarmUp] on self\n\n[EndSkill] Consume up to 15 [ChargeRougeAlly] Count on self to apply +([ChargeRougeAlly] Count consumed) [Charge] Count on the ally that has [RougeGregLink]\n- If target gained [Charge] Count beyond its max cap via this effect, heal (surplus Count)% HP on target",
+          "name": "Un raggiante intreccio di fili",
+          "desc": "[StartBattle] Applica 2 [AttackUp] a sé e all'alleato con [RougeGregLink]\n[StartBattle] Applica 2 [Enhancement] e 3 [RougeGregAutoHeal] all'alleato con [RougeGregLink] (2 volte per turno)\n- Se l'alleato in questione appartiene a \"Le Rouge\", applica anche 2 [AttackDmgUp]\n\n[WhenUse] A 2+ Potenza [ChargeRougeAlly], Potere Finale +1\n[WhenUse] Se il bersaglio ha 6+ Potenza [Laceration], Potere Moneta +1\n[WhenUse] Infligge +30% danni per ogni [RougeGregWarmUp] su di sé\n\n[EndSkill] Consuma fino a 15 Conteggio [ChargeRougeAlly] su di sé per applicare +(Conteggio [ChargeRougeAlly] consumato) Conteggio [Charge] all'alleato con [RougeGregLink]\n- Se il Conteggio [Charge] del bersaglio supera il limite massimo per effetto di questa Abilità, il bersaglio recupera il (Conteggio in eccesso)% dei PV",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +8 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +8 Conteggio [ChargeRougeAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [DefenseDown]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [DefenseDown]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                 }
               ]
             }
@@ -3509,27 +3510,27 @@
         },
         {
           "level": 4,
-          "name": "A Radiant Tangle of Thread",
-          "desc": "[StartBattle] Apply 2 [AttackUp] on self and the ally that has [RougeGregLink]\n[StartBattle] Apply 2 [Enhancement] and 3 [RougeGregAutoHeal] on the ally that has [RougeGregLink] (2 times per turn)\n- If the said ally is \"Le Rouge\", apply 2 [AttackDmgUp] additionally\n\n[WhenUse] Final Power +1 for every 2 [ChargeRougeAlly] Potency on self (max 3)\n[WhenUse] Coin Power +1 for every 6 [Laceration] Potency on target (max 2)\n[WhenUse] Deal +30% damage for every [RougeGregWarmUp] on self\n\n[EndSkill] Consume up to 15 [ChargeRougeAlly] Count on self to apply +([ChargeRougeAlly] Count consumed) [Charge] Count on the ally that has [RougeGregLink]\n- If target gained [Charge] Count beyond its max cap via this effect, heal (surplus Count)% HP on target",
+          "name": "Un raggiante intreccio di fili",
+          "desc": "[StartBattle] Applica 2 [AttackUp] a sé e all'alleato con [RougeGregLink]\n[StartBattle] Applica 2 [Enhancement] e 3 [RougeGregAutoHeal] all'alleato con [RougeGregLink] (2 volte per turno)\n- Se l'alleato in questione appartiene a \"Le Rouge\", applica anche 2 [AttackDmgUp]\n\n[WhenUse] Potere Finale +1 per ogni 2 Potenza [ChargeRougeAlly] su di sé (max 3)\n[WhenUse] Potere Moneta +1 per ogni 6 Potenza [Laceration] sul bersaglio (max 2)\n[WhenUse] Infligge +30% danni per ogni [RougeGregWarmUp] su di sé\n\n[EndSkill] Consuma fino a 15 Conteggio [ChargeRougeAlly] su di sé per applicare +(Conteggio [ChargeRougeAlly] consumato) Conteggio [Charge] all'alleato con [RougeGregLink]\n- Se il Conteggio [Charge] del bersaglio supera il limite massimo per effetto di questa Abilità, il bersaglio recupera il (Conteggio in eccesso)% dei PV",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +8 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +8 Conteggio [ChargeRougeAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [DefenseDown]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [DefenseDown]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 3 [Laceration]"
                 }
               ]
             }
@@ -3542,8 +3543,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Where the Thread Entwines",
-          "desc": "[CanDuelGuard]\n[SupportAlly]\nIf this Skill targeted an ally, this Skill becomes [CantDuel]\n\n[StartBattle] Gain 2 [RougeGregAutoHeal] (once per turn)\n<style=\"highlight\">[StartBattle] Apply +2 [Charge] Count on all allied Identities that have equipped Lust Skills (including this unit; once per turn)</style>\n[StartBattle] Gain +4 [ChargeRougeAlly] Count (2 times per turn)\n[StartBattle] If this Skill targeted an ally, use the \"Tying Up Loose Ends\" Skill on the targeted ally (once per turn)",
+          "name": "Dove il filo s'intreccia",
+          "desc": "[CanDuelGuard]\n[SupportAlly]\nSe quest'Abilità ha come bersaglio un alleato, diventa [CantDuel]\n\n[StartBattle] Ottiene 2 [RougeGregAutoHeal] (una volta per turno)\n<style=\"highlight\">[StartBattle] Applica +2 Conteggio [Charge] a tutte le Identità alleate con Abilità di Lussuria equipaggiate (inclusa questa unità, una volta per turno)</style>\n[StartBattle] Ottiene +4 Conteggio [ChargeRougeAlly] (2 volte per turno)\n[StartBattle] Se quest'Abilità ha come bersaglio un alleato, usa \"Ultimi Ritocchi\" su di lui (una volta per turno)",
           "coinlist": [
             {
               "coindescs": [
@@ -3556,8 +3557,8 @@
         },
         {
           "level": 4,
-          "name": "Where the Thread Entwines",
-          "desc": "[CanDuelGuard]\n[SupportAlly]\nIf this Skill targeted an ally, this Skill becomes [CantDuel]\n\n[StartBattle] Gain 2 [RougeGregAutoHeal] (once per turn)\n<style=\"highlight\">[StartBattle] Apply +2 [Charge] Count on all allied Identities that have equipped Lust Skills (including this unit; once per turn)</style>\n[StartBattle] Gain +4 [ChargeRougeAlly] Count (2 times per turn)\n[StartBattle] If this Skill targeted an ally, use the \"Tying Up Loose Ends\" Skill on the targeted ally (once per turn)",
+          "name": "Dove il filo s'intreccia",
+          "desc": "[CanDuelGuard]\n[SupportAlly]\nSe quest'Abilità ha come bersaglio un alleato, diventa [CantDuel]\n\n[StartBattle] Ottiene 2 [RougeGregAutoHeal] (una volta per turno)\n<style=\"highlight\">[StartBattle] Applica +2 Conteggio [Charge] a tutte le Identità alleate con Abilità di Lussuria equipaggiate (inclusa questa unità, una volta per turno)</style>\n[StartBattle] Ottiene +4 Conteggio [ChargeRougeAlly] (2 volte per turno)\n[StartBattle] Se quest'Abilità ha come bersaglio un alleato, usa \"Ultimi Ritocchi\" su di lui (una volta per turno)",
           "coinlist": [
             {
               "coindescs": [
@@ -3575,8 +3576,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Tying Up Loose Ends",
-          "desc": "[CantIdentify]\n[CantDuel]\nThis Skill has the following properties:\n- Does not trigger Defense Skills\n- External effects cannot trigger this Skill to be Reused\n- Its attack does not hit\n\n[BeforeUse] If target is an ally, change the Thread type on self\n- [RougeGregRed] -> [RougeGregYellow]\n- [RougeGregYellow] -> [RougeGregBlue]\n- [RougeGregBlue] -> [RougeGregRed]\n\n[WhenUse] If this unit does not have Thread, gain [RougeGregRed]\n\n[EndSkill] If target is an ally, apply [RougeGregLink] on target and activate the following effects based on Thread on self\n- [RougeGregRed]: Apply +6 [Charge] Count on target\n- [RougeGregYellow]: Apply 1 [Enhancement] and 1 [AttackDmgUp] on target\n- [RougeGregBlue]: Heal 15% HP each on self and target",
+          "name": "Ultimi Ritocchi",
+          "desc": "[CantIdentify]\n[CantDuel]\nQuest'Abilità ha le seguenti proprietà:\n- Non attiva le Abilità Difesa\n- Gli effetti esterni non possono far Riusare quest'Abilità\n- Il suo attacco non va a segno\n\n[BeforeUse] Se il bersaglio è un alleato, cambia il tipo di Filo su di sé\n- [RougeGregRed] -> [RougeGregYellow]\n- [RougeGregYellow] -> [RougeGregBlue]\n- [RougeGregBlue] -> [RougeGregRed]\n\n[WhenUse] Se questa unità non ha alcun Filo, ottiene [RougeGregRed]\n\n[EndSkill] Se il bersaglio è un alleato, gli applica [RougeGregLink] e attiva i seguenti effetti in base al Filo su di sé\n- [RougeGregRed]: Applica +6 Conteggio [Charge] sul bersaglio\n- [RougeGregYellow]: Applica 1 [Enhancement] e 1 [AttackDmgUp] sul bersaglio\n- [RougeGregBlue]: Questa unità e il bersaglio recuperano ciascuno il 15% dei propri PV",
           "coinlist": [
             {}
           ]
@@ -3588,23 +3589,23 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Draw Forth the Thread",
-          "desc": "[CantDuel]\n\nOn Hit using this Skill, heal 8% HP on self (once per Coin)\n\n[WhenUse] Gain +3 [ChargeRougeAlly] Count",
+          "name": "Tirare fuori il filo",
+          "desc": "[CantDuel]\n\nQuando colpisce con quest'Abilità, recupera l'8% dei PV (una volta per Moneta)\n\n[WhenUse] Ottiene +3 Conteggio [ChargeRougeAlly]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +2 Conteggio [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Laceration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Consume 5 [ChargeRougeAlly] Count to Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Consuma 5 Conteggio [ChargeRougeAlly] per Riusare questa Moneta (una volta per Abilità)"
                 }
               ]
             }
