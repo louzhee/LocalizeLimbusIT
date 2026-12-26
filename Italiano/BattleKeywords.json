@@ -3917,234 +3917,46 @@
       "undefined": "-",
       "flavor": "\"When the light of the third match goes out, and the fourth bursts into flame...\""
     },
-    {
-      "id": "BulletJoesu",
-      "name": "Ammo - Prisoner",
-      "excludeAutoLink": true,
-      "desc": "- Unique Ammo\n- Max Capacity: 6\n- On Hit, if Ammo - Prisoner was spent, inflict (Ammo - Prisoner spent) Tanned Prisoner Stacks on the main target\n- This Ammo's count cannot be gained or raised due to external effects other than \"Replenish Personnel\"\n- Does not expire at 0 Stacks",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "MoodooJoesu",
-      "name": "Tanned Prisoner",
-      "excludeAutoLink": true,
-      "desc": "- Max Stack: 6\n- Offense Level -(Stack / 3) (rounded up)\n- Defense Level -(Stack / 2) (rounded up)\n- Turn End: Lose 1 Stack",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "RuleDontA",
-      "name": "Rule: Targeting Le Noir Prohibited",
-      "excludeAutoLink": true,
-      "desc": "- <color=#ff0000>Combat Start:</color> If the main target of this unit's leftmost <color=#ff0000>Attack Skill on its Skill Slots is a \"Le Noir\" enemy,</color> activate the following (including Assist Units):\n  · Gain 1 Tannery Rule Violation\n  · This effect expires\n- Turn End: This effect expires",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "RuleDontB",
-      "name": "Rule: Targeting Attack Skills Prohibited",
-      "excludeAutoLink": true,
-      "desc": "- <color=#ff0000>Combat Start:</color> If the main target of this unit's leftmost <color=#ff0000>Attack Skill on its Skill Slots is an enemy Attack Skill,</color> activate the following (including Assist Units):\n  · Gain 1 Tannery Rule Violation\n  · This effect expires\n- Turn End: This effect expires",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "RuleDontC",
-      "name": "Rule: Targeting Defense Skills Prohibited",
-      "excludeAutoLink": true,
-      "desc": "- <color=#ff0000>Combat Start:</color> If the main target of this unit's leftmost <color=#ff0000>Attack Skill on its Skill Slots is an enemy Defense Skill,</color> activate the following (including Assist Units):\n  · Gain 1 Tannery Rule Violation\n  · This effect expires\n- Turn End: This effect expires",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "RuleViolation",
-      "name": "Tannery Rule Violation",
-      "excludeAutoLink": true,
-      "desc": "- Max Stack: 3\n- Take +(Stack x 5)% damage from Haute Couture::Le Noir B3F Drying Room Yi Sang's Base Attack Skills\n- Take +(Stack x 20)% damage from Haute Couture::Le Noir B3F Drying Room Yi Sang's \"Punishing Burnishing Finishing\" Skill\n- If this unit is defeated, at the next Turn Start, inflict this effect on the ally (Part) that has the highest Core HP (Stack carries over; excluding untargetable allies; does not carry over to the next wave)\n- Turn Start: If there is no enemy Haute Couture::Le Noir B3F Drying Room Yi Sang, expires",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "RuleSanction",
-      "name": "<size=120%>V</size>IOLENCE<size=120%>F</size>OR<size=120%>R</size>ULES<size=120%>V</size>IOLATED",
-      "excludeAutoLink": true,
-      "desc": "- Max Stack: 5",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "MoreJoesu",
-      "name": "Replenish Personnel",
-      "excludeAutoLink": true,
-      "desc": "- Effect applied to Ammo - Prisoner\n- Consume Preservation Count until this unit has max Ammo - Prisoner Stacks (Gain 1 Ammo - Prisoner for every 2 Preservation Count consumed)\n- If this unit has fewer than 2 Preservation Count, does not activate",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "RougeGregRed",
-      "name": "Ruby Thread of Desire",
-      "desc": "- If this unit gained Conteggio Pulsazione past its max cap, apply Charge Count equal to surplus Conteggio Pulsazione to allies that have Thread Tether (max 10 per turn)",
-      "summary": ""
-    },
-    {
-      "id": "RougeGregYellow",
-      "name": "Golden Thread of Yearning",
-      "desc": "- Allies that have Thread Tether deal +(Lust Reson. x 5)% damage using Skills (max 20%)",
-      "summary": ""
-    },
-    {
-      "id": "RougeGregBlue",
-      "name": "Sapphire Thread of Comfort",
-      "desc": "- When healing HP on self, heal HP on the ally that has Thread Tether by an equal amount (including surplus healing amount)",
-      "summary": ""
-    },
-    {
-      "id": "RougeGregWarmUp",
-      "name": "Bound in Crimson",
-      "desc": "- Max Stack: 2\n- Skills deal +5% damage for every Stack (including E.G.O Skills)",
-      "summary": ""
-    },
-    {
-      "id": "RougeGregLink",
-      "name": "Thread Tether",
-      "desc": "- Expires when the character that applied this effect retreats, is defeated, or applies this effect on another target",
-      "summary": ""
-    },
-    {
-      "id": "RougeGregAutoHeal",
-      "name": "Stitched",
-      "desc": "- Max Stack: 3\n- Upon losing HP, heal 6% HP and lose 1 Stack",
-      "summary": ""
-    },
-    {
-      "id": "GoldBuffet",
-      "name": "Golden Shroud",
-      "desc": "- Max Stack: 1\n- Defense Level +3\n- Turn End: If this unit was Staggered for the first time in this Encounter, recover from Stagger (excluding forced Stagger; once per Encounter)",
-      "summary": ""
-    },
-    {
-      "id": "SnakeHeatMeursault",
-      "name": "Headserpent's Shadowskulk [伯巳暗夜]",
-      "desc": "- Max Stack: 20\n- Offense Level +1 for every 10 Stack\n- Can be gained up to 10 Stacks per turn",
-      "summary": ""
-    },
-    {
-      "id": "SnakePoison",
-      "name": "Snake Venom",
-      "desc": "- Max Stack: 2\n- Clash Power -1\n- Offense Level -1\n- Defense Level -1\n- Turn End: Lose 1 Stack",
-      "summary": ""
-    },
-    {
-      "id": "YesdragonBlood",
-      "name": "Tarnished Bloodtears",
-      "desc": "- Max Stack: 10\n- Take +(Stack)% damage from Base Skills that inflict Rupture Potency or Count\n- Turn End: Lose 1 Stack",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "YesdragonHarpoon",
-      "name": "Flower-burying Wedge - Spring [埋花櫼-春]",
-      "desc": "- Max Stack: 1\n- All Coins on this unit's leftmost Base Attack Skill on the Dashboard become Unbreakable Coins\n- Turn Start: gain 3 Offense Level Up and 3 Defense Level Down\n- Expires upon death or Retreat\n\n- When this unit takes damage that brings its HP below 1, this unit's HP does not drop below 1 for the turn, and it recovers from Stagger due to damage\n- For the rest of the turn, this unit cannot be Staggered or defeated due to damage, and uses the Awakening Skill of the \"Tears of the Tarnished Blood\" E.G.O at the very end of that turn. Remove Flower-burying Wedge - Spring when the Skill ends\n\n- When this unit takes damage that brings its HP below 1 at Turn End, use the Awakening Skill of the \"Tears of the Tarnished Blood\" E.G.O based on this unit's Speed next turn",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "YesdragonEnhance",
-      "name": "Dragon's Claim [龍取]",
-      "desc": "- Max Stack: 2\n- Take -5% damage for every Stack\n\n- If this Identity has both <East> and <Those Who Attend> Trait Keywords,\n  · Base Attack Skills gain Final Power +1\n  · At 2 Stacks, Base Attack Skills deal +20% damage\n\n- If this Identity has both <East> and <Those Who Govern> Trait Keywords,\n  · On Base Attack Skill Use, gain +1 Poise Count\n  · Base Attack Skills gain Final Power +(Stack)\n  · On Skill 3 Use, Final Power +(Stack) for every 2 types of negative effects on the main target (max 4)",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "YesdragonEnhanceHead",
-      "name": "Lonesome Stand - Lord [孑孑單身-君]",
-      "desc": "- Max Stack: 1\n- When this unit takes damage that brings its HP below 1, this unit's HP does not drop below 1 for the turn and recovers from Stagger due to damage (once per Encounter)\n  · For the rest of the turn, this unit cannot be Staggered or defeated due to damage; then, use the Awakening Skill of the \"Tears of the Tarnished Blood\" E.G.O at the very end of that turn\n  · At its Skill End, heal 60% HP, then gain Gathering Rain [積雨]\n  · For Hong Lu, activate as \"Tears of the Tarnished Blood - The End\"; then, at its Skill End, remove Flower-burying Wedge\n  · For Sinclair, at its Skill End, remove Denial\n  · For Ishmael, at its Skill End, remove Flower-burying Wedge - Spring\n  · If this unit has Flower-burying Wedge - Spring or Flower-burying Wedge, this effect takes precedence.\n  · E.G.O activated due to this effect does not consume E.G.O resources.\n\n- Apply the following on the Tears of the Tarnished Blood E.G.O\n  · Deal +30% damage\n  · Before Attack: Deal +10% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "YesdragonBloodAlly",
-      "name": "Gathering Rain [積雨]",
-      "desc": "- Max Stack: 1\n- On Base Attack Skill Hit, inflict 1 Tarnished Bloodtears (10 times per turn)",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "DrunkAwakeningAlly",
-      "name": "Mental Awakening [Drunken Haze]",
-      "desc": "- Base Attack Skills deal +20% damage on Critical Hit against the main target",
-      "summary": "",
-      "undefined": "-",
-      "flavor": "No matter how the drink makes the world reel, the sight of my daughter falling through the air... haunts me with horrifying clarity."
-    },
-    {
-      "id": "SamjaeGeombeop",
-      "name": "Blade Art of Unrestrained Ripples",
-      "desc": "- Offense Level +2\n- Base Skills deal +(60 / # of Coins)% damage (rounded down)\n- Expires at Turn End",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "SipOfAlcoholAlly",
-      "name": "Swig (眞)",
-      "desc": "- Max Stack: 12\n- When this effect's Stack increases, gain +1 Poise Count\n- Combat End: Gain +(Stack / 2) Poise Count (max 4, rounded down)\n- Turn End: Gain (Stack / 2) Haste next turn (max 3, rounded down)\n- Turn End: Heal 1% HP for every Stack (max 8%)",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "Paju",
-      "name": "Ruinpour",
-      "desc": "- Take +10% damage from Rupture\n- Take +10% damage from Rupture IDs or Poise IDs\n- Expires at Turn End",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
-      "id": "Hoegwangbanjo",
-      "name": "Unrestrained Ripples [浪浪]",
-      "desc": "- When using \"Plastered Sleep, Unrestrained Ripples\", this unit's HP cannot drop below 10 until the said Skill's Attack End",
-      "summary": "",
-      "undefined": "-"
-    },
-    {
+   
+
       "id": "SpreadingDyeAlly",
-      "name": "Gloss Medium",
-      "desc": "- Max Stack: 5\n- On Base Skill Use, if the main target has Bind or Dyed Thread, the said Skill gains the following effects:\n · Deal +20% damage\n · When inflicting Tremor Count, inflict +1 more Tremor Count\n\n- Turn End: Lose 1 Stack and gain 1 Haste next turn",
+      "name": "Medium Brillante",
+      "desc": "- Stack Max: 5\n- All'uso di un'Abilità Base, se il bersaglio principale ha Lentezza o Filo Colorato, l'Abilità ottiene i seguenti effetti:\n · Infligge +20% danni\n · Quando infligge Conteggio Vibrazione, +1 al Conteggio Inflitto\n\n- Fine Turno: Perde 1 Stack e ottiene 1 Rapidità il turno successivo",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "ThreadDyeAlly",
-      "name": "Dyed Thread",
-      "desc": "- Max Stack: 4\n- Take +(Stack x 3)% damage to HP from Tremor - Conservation's effects (max 12%)\n- Turn End: Gain 1 fewer Haste next turn\n- Turn End: Lose 1 Stack and gain 1 Bind next turn",
+      "name": "Filo Colorato",
+      "desc": "- Stack Max: 4\n- Subisce +(Stack x 3)% danni ai PV dagli effetti di Vibrazione - Conservazione (max 12%)\n- Fine Turno: Ottiene 1 Rapidità in meno il turno successivo\n- Fine Turno: Perde 1 Stack e ottiene 1 Lentezza il turno successivo",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "CompressedCylinderIgnition",
-      "name": "Stitch Count Regulator Acceleration",
-      "desc": "- Max Stack: 20\n- Offense Level +(Stack / 10) (max 2, rounded down)\n- Can gain up to 4 Stacks per turn",
+      "name": "Accellerazione del Contapunti",
+      "desc": "- Stack Max: 20\n- Livello Offensivo +(Stack / 10) (max 2, arrotondato per difetto)\n- Può ottenere fino a 4 Stack per turno",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "OvertimePayDonQuixote",
-      "name": "Holiday Shift Premium",
-      "desc": "- Max Stack: 3\n- Turn End: If the character that applied this effect is an ally:\n  · Heal (Stack x 3) SP (max 6)\n  · Heal (Stack x 4)% HP (max 8%)\n\n- Turn End: If the character that applied this effect is an enemy, gain +(Stack) Tremor Count and Burn Count (max 3)\n\n- Expires at Turn End",
+      "name": "Turno di Natale Premium",
+      "desc": "- Stack Max: 3\n- Fine Turno: Se il personaggio che ha applicato questo effetto è un alleato:\n  · Recupera (Stack x 3) PS (max 6)\n  · Recupera il (Stack x 4)% dei PV (max 8%)\n\n- Fine Turno: Se il personaggio che ha applicato questo effetto è un nemico, ottiene +(Stack) sia al Conteggio Vibrazione sia al Conteggio Bruciatura (max 3)\n\n- Termina a Fine Turno",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "ChristmasGiftBox",
-      "name": "Gift Box",
-      "desc": "- Max Stack: 10\n- When using a Skill 3 (including E.G.O Skills) against the main target that has \"Crybaby,\" activate the following (once per turn):\n  · Clash Power +(Stack) (max 2)\n  · Plus Coin Skills heal 15 SP\n  · Minus Coin Skills lose 15 SP (this effect does not reduce this unit's SP below -40)\n\n- At Attack End after using a Skill 3 (including E.G.O Skills) to hit a target that has \"Crybaby,\" consume all Stacks of this effect and apply (# of Stacks consumed) Gift Box on target",
+      "name": "Pacco Regalo",
+      "desc": "- Stack Max: 10\n- Quando usa un'Abilità 3 (incluse le Abilità E.G.O) contro il bersaglio principale con \"Piagnucolone\", attiva i seguenti effetti (una volta per turno):\n  · Potere Scontro +(Stack) (max 2)\n  · Con le Abilità a Moneta Positiva, recupera 15 PS\n  · Con le Abilità a Moneta Negativa, perde 15 PS (questo effetto non può ridurre i PS di questa unità al di sotto di -40)\n\n- Fine Attacco: Se ha colpito un bersaglio con \"Piagnucolone\" usando un'Abilità 3 (incluse le Abilità E.G.O), consuma tutte le Stack di questo effetto e applica (numero di Stack consumate) Pacco Regalo al bersaglio",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "ChristmasCryingChild",
-      "name": "Crybaby",
-      "desc": "- When hit by an enemy that has Gift Box, gain +2 Burn Count (once per Skill, 2 times per turn)\n- If this unit is Staggered, is at lower than 0 SP, or has a Panic type changing effect, take +10% damage\n- Turn End: Every Gift Box on self gives this unit a random status next turn, chosen from the following; then, consume all Gift Box on self:\n  · 1 Offense Level Down\n  · 1 Defense Level Down\n  · 3 Burn Potency\n  · 3 Bleed Potency\n  · 3 Tremor Potency\n  · 3 Rupture Potency\n  · 3 Sinking Potency\n\n- Expires at Turn End",
+      "name": "Piagnucolone",
+      "desc": "- Quando viene colpito da un nemico con Pacco Regalo, ottiene +2 Conteggio Bruciatura (una volta per Abilità, 2 volte per turno)\n- Se questa unità è Stordita, ha meno di 0 PS o è soggetta a un effetto che modifica il Tipo di Panico, subisce +10% danni\n- Fine Turno: Per ogni Pacco Regalo su di sé, questa unità ottiene per il turno successivo un effetto casuale tra quelli elencati di seguito. Poi consuma tutte le Stack di Pacco Regalo su di sé.\n  · 1 Livello Offensivo Diminuito\n  · 1 Livello Difensivo Diminuito\n  · 3 Potenza Bruciatura\n  · 3 Potenza Sanguinamento\n  · 3 Potenza Vibrazione\n  · 3 Potenza Lacerazione\n  · 3 Potenza Annegamento\n\n- Termina a Fine Turno",
       "summary": "",
       "undefined": "-"
     }
