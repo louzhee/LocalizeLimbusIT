@@ -3283,25 +3283,26 @@
         }
       ]
     },
+
     {
       "id": 1011701,
       "levelList": [
         {
           "level": 1,
-          "name": "Flaying",
-          "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n[DefeatDuel] Gain Shield equal to 5% of this unit's max HP and gain +4 [ChargeNoirAlly] Count (once per turn)",
+          "name": "Scorticare",
+          "desc": "[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +1\n[DefeatDuel] Ottiene uno Scudo pari al 5% dei PV max di questa unità e ottiene +4 Conteggio [ChargeNoirAlly] (una volta per turno)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +6 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +6 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Vibration]"
                 }
               ]
             }
@@ -3309,20 +3310,20 @@
         },
         {
           "level": 2,
-          "name": "Flaying",
-          "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +10% damage</style>\n[DefeatDuel] Gain Shield equal to 5% of this unit's max HP and gain +4 [ChargeNoirAlly] Count (once per turn)",
+          "name": "Scorticare",
+          "desc": "[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +1\n<style=\"highlight\">[WhenUse] A 3+ Potenza [ChargeNoirAlly], Potere Moneta +1 e infligge +10% danni</style>\n[DefeatDuel] Ottiene uno Scudo pari al 5% dei PV max di questa unità e ottiene +4 Conteggio [ChargeNoirAlly] (una volta per turno)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +6 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +6 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">2</style> [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge <style=\"highlight\">2</style> [Vibration]"
                 }
               ]
             }
@@ -3330,20 +3331,20 @@
         },
         {
           "level": 4,
-          "name": "Flaying",
-          "desc": "<style=\"highlight\">[WhenUse] Final Power +1 for every 4 ([Vibration] Potency + [MoodooJoesu]) on target (max 3)</style>\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +<style=\"highlight\">20</style>% damage\n[DefeatDuel] Gain Shield equal to 5% of this unit's max HP and gain +4 [ChargeNoirAlly] Count (once per turn)",
+          "name": "Scorticare",
+          "desc": "<style=\"highlight\">[WhenUse] Potere Finale +1 per ogni 4 (Potenza [Vibration] + [MoodooJoesu]) sul bersaglio (max 3)</style>\n[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +1\n[WhenUse] A 3+ Potenza [ChargeNoirAlly], Potere Moneta +1 e infligge +<style=\"highlight\">20</style>% danni\n[DefeatDuel] Ottiene uno Scudo pari al 5% dei PV max di questa unità e ottiene +4 Conteggio [ChargeNoirAlly] (una volta per turno)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +6 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +6 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">3</style> [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge <style=\"highlight\">3</style> [Vibration]"
                 }
               ]
             }
@@ -3356,33 +3357,33 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Splitting",
-          "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1",
+          "name": "Separazione",
+          "desc": "[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +8 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +8 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 3+ [BulletJoesu], inflict 1 [HitTakeDamageUp] (once per turn)"
+                  "desc": "[OnSucceedAttack] A 3+ [BulletJoesu], infligge 1 [HitTakeDamageUp] (una volta per turno)"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Spend 3 [BulletJoesu]"
+                  "desc": "Usa 3 [BulletJoesu]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1"
                 }
               ]
             }
@@ -3390,36 +3391,36 @@
         },
         {
           "level": 2,
-          "name": "Splitting",
-          "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +10% damage</style>",
+          "name": "Separazione",
+          "desc": "[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +1\n<style=\"highlight\">[WhenUse] A 3+ Potenza [ChargeNoirAlly], Potere Moneta +1 e infligge +10% danni</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +8 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +8 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 3+ [BulletJoesu], inflict 1 [HitTakeDamageUp] (once per turn)"
+                  "desc": "[OnSucceedAttack] A 3+ [BulletJoesu], infligge 1 [HitTakeDamageUp] (una volta per turno)"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Spend 3 [BulletJoesu]"
+                  "desc": "Usa 3 [BulletJoesu]"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict +1 [Vibration] Count</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Infligge +1 Conteggio [Vibration]</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3427,36 +3428,36 @@
         },
         {
           "level": 4,
-          "name": "Splitting",
-          "desc": "<style=\"highlight\">[WhenUse] If target has 6+ ([Vibration] Potency + [MoodooJoesu]), Coin Power +1</style>\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +<style=\"highlight\">20</style>% damage",
+          "name": "Separazione",
+          "desc": "<style=\"highlight\">[WhenUse] Se il bersaglio ha 6+ (Potenza [Vibration] + [MoodooJoesu]), Potere Moneta +1</style>\n[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +1\n[WhenUse] A 3+ Potenza [ChargeNoirAlly], Potere Moneta +1 e infligge +<style=\"highlight\">20</style>% danni",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +8 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +8 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 3+ [BulletJoesu], inflict 1 [HitTakeDamageUp] (once per turn)"
+                  "desc": "[OnSucceedAttack] A 3+ [BulletJoesu], infligge 1 [HitTakeDamageUp] (una volta per turno)"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Spend 3 [BulletJoesu]"
+                  "desc": "Usa 3 [BulletJoesu]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +<style=\"highlight\">2</style> [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +<style=\"highlight\">2</style> Conteggio [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3469,36 +3470,36 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Leather Tumbling in Brain Fat: Original Sin Style",
-          "desc": "[BeforeUse] At 6 [BulletJoesu], activate as [WideAreaRampage] and gain +2 Atk Weight (once per turn)\n\n[WhenUse] If the main target has 6+ ([Vibration] Potency + [MoodooJoesu]), Coin Power +1\n[WhenUse] Consume 5 [ChargeNoirAlly] Count to gain Final Power +2\n[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +10% damage\n[WhenUse] Deal +20% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)",
+          "name": "Pelle Bottalata nel Grasso Cerebrale: Stile Peccato Originale",
+          "desc": "[BeforeUse] A 6 [BulletJoesu], si attiva come [WideAreaRampage] e ottiene +2 Peso di Attacco (una volta per turno)\n\n[WhenUse] Se il bersaglio principale ha 6+ (Potenza [Vibration] + [MoodooJoesu]), Potere Moneta +1\n[WhenUse] Usa 5 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +2\n[WhenUse] A 3+ Potenza [ChargeNoirAlly], Potere Moneta +1 e infligge +10% danni\n[WhenUse] Infligge +20% danni per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Scontri Mirati)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +4 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +4 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 4 [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge 4 [Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Spend 6 [BulletJoesu]"
+                  "desc": "Usa 6 [BulletJoesu]"
                 },
                 {
-                  "desc": "This Coin attacks all targets of the attack"
+                  "desc": "Questa Moneta colpisce tutti i bersagli dell'attacco"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +1 Conteggio [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1"
                 }
               ]
             }
@@ -3506,36 +3507,36 @@
         },
         {
           "level": 4,
-          "name": "Leather Tumbling in Brain Fat: Original Sin Style",
-          "desc": "[BeforeUse] At 6 [BulletJoesu], activate as [WideAreaRampage] and gain +2 Atk Weight (once per turn)\n\n<style=\"highlight\">[WhenUse] Coin Power +1 for every 6 ([Vibration] Potency + [MoodooJoesu]) on the main target (max 2)</style>\n[WhenUse] Consume 5 [ChargeNoirAlly] Count to gain Final Power +2\n[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +<style=\"highlight\">20</style>% damage\n[WhenUse] Deal +<style=\"highlight\">30</style>% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)",
+          "name": "Pelle Bottalata nel Grasso Cerebrale: Stile Peccato Originale",
+          "desc": "[BeforeUse] A 6 [BulletJoesu], si attiva come [WideAreaRampage] e ottiene +2 Peso di Attacco (una volta per turno)\n\n<style=\"highlight\">[WhenUse] Potere Moneta +1 per ogni 6 (Potenza [Vibration] + [MoodooJoesu]) sul bersaglio principale (max 2)</style>\n[WhenUse] Usa 5 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +2\n[WhenUse] A 3+ Potenza [ChargeNoirAlly], Potere Moneta +1 e infligge +<style=\"highlight\">20</style>% danni\n[WhenUse] Infligge +<style=\"highlight\">30</style>% danni per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Scontri Mirati)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +4 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +4 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 4 [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge 4 [Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Spend 6 [BulletJoesu]"
+                  "desc": "Usa 6 [BulletJoesu]"
                 },
                 {
-                  "desc": "This Coin attacks all targets of the attack"
+                  "desc": "Questa Moneta colpisce tutti i bersagli dell'attacco"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +<style=\"highlight\">2</style> [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +<style=\"highlight\">2</style> Conteggio [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1"
                 }
               ]
             }
@@ -3548,8 +3549,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "<size=120%>C</size>ONTROLLING<size=120%>O</size>VERSIGHT<size=120%>F</size>OR<size=120%>C</size>ONTROL",
-          "desc": "[CanDuelGuard]\n\n[StartBattle] Gain +4 [ChargeNoirAlly] Count (once per turn)\n\n[WhenUse] Coin Power +1 for every 2 [MoodooJoesu] on target (max 3)",
+          "name": "<size=120%>C</size>ontrollo<size=120%>D</size>el<size=120%>C</size>ontrollo<size=120%>P</size>er<size=120%>C</size>ontrollo",
+          "desc": "[CanDuelGuard]\n\n[StartBattle] Ottiene +4 Conteggio [ChargeNoirAlly] (una volta per turno)\n\n[WhenUse] Potere Moneta +1 per ogni 2 [MoodooJoesu] sul bersaglio (max 3)",
           "coinlist": [
             {
               "coindescs": [
@@ -3562,8 +3563,8 @@
         },
         {
           "level": 3,
-          "name": "<size=120%>C</size>ONTROLLING<size=120%>O</size>VERSIGHT<size=120%>F</size>OR<size=120%>C</size>ONTROL",
-          "desc": "[CanDuelGuard]\n\n[StartBattle] Gain +4 [ChargeNoirAlly] Count (once per turn)\n\n[WhenUse] Coin Power +1 for every 2 [MoodooJoesu] on target (max 3)\n\n<style=\"highlight\">[StartDuel] Gain 1 [RuleSanction] (once per turn)</style>\n<style=\"highlight\">[WinDuel] Inflict 1 [RuleViolation] (once per turn)</style>",
+          "name": "<size=120%>C</size>ontrollo<size=120%>D</size>el<size=120%>C</size>ontrollo<size=120%>P</size>er<size=120%>C</size>ontrollo",
+          "desc": "[CanDuelGuard]\n\n[StartBattle] Ottiene +4 Conteggio [ChargeNoirAlly] (una volta per turno)\n\n[WhenUse] Potere Moneta +1 per ogni 2 [MoodooJoesu] sul bersaglio (max 3)\n\n<style=\"highlight\">[StartDuel] Ottiene 1 [RuleSanction] (una volta per turno)</style>\n<style=\"highlight\">[WinDuel] Infligge 1 [RuleViolation] (una volta per turno)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3576,8 +3577,8 @@
         },
         {
           "level": 4,
-          "name": "<size=120%>C</size>ONTROLLING<size=120%>O</size>VERSIGHT<size=120%>F</size>OR<size=120%>C</size>ONTROL",
-          "desc": "[CanDuelGuard]\n\n[StartBattle] Gain +4 [ChargeNoirAlly] Count (once per turn)\n\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Final Power +1</style>\n[WhenUse] Coin Power +1 for every 2 [MoodooJoesu] on target (max 3)\n\n[StartDuel] Gain 1 [RuleSanction] (once per turn)\n[WinDuel] Inflict 1 [RuleViolation] (once per turn)",
+          "name": "<size=120%>C</size>ontrollo<size=120%>D</size>el<size=120%>C</size>ontrollo<size=120%>P</size>er<size=120%>C</size>ontrollo",
+          "desc": "[CanDuelGuard]\n\n[StartBattle] Ottiene +4 Conteggio [ChargeNoirAlly] (una volta per turno)\n\n<style=\"highlight\">[WhenUse] A 3+ Potenza [ChargeNoirAlly], Potere Finale +1</style>\n[WhenUse] Potere Moneta +1 per ogni 2 [MoodooJoesu] sul bersaglio (max 3)\n\n[StartDuel] Ottiene 1 [RuleSanction] (una volta per turno)\n[WinDuel] Infligge 1 [RuleViolation] (una volta per turno)",
           "coinlist": [
             {
               "coindescs": [
@@ -3595,25 +3596,25 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Punishing Burnishing Finishing",
-          "desc": "[CantDuel]\n[WhenUse] Final Power +1 for every 4 ([Vibration] Potency + [MoodooJoesu]) on target (max 2)\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +2 and deal +20% damage\n[WhenUse] At 3+ [ChargeNoirAlly] Potency, Final Power +1 and deal +30% damage\n\n[EndSkill] Lose 3 [RuleSanction]",
+          "name": "Punire, Lucidare, Rifinire",
+          "desc": "[CantDuel]\n[WhenUse] Potere Finale +1 per ogni 4 (Potenza [Vibration] + [MoodooJoesu]) sul bersaglio (max 2)\n[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +2 e infligge +20% danni\n[WhenUse] A 3+ Potenza [ChargeNoirAlly], Potere Finale +1 e infligge +30% danni\n\n[EndSkill] Perde 3 [RuleSanction]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "Deal +100% damage"
+                  "desc": "Infligge +100% danni"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain +4 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +4 Conteggio [ChargeNoirAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Blunt damage equal to ([MoodooJoesu] x 4)% of this Coin's final damage (max 16%; rounded down)"
+                  "desc": "[OnSucceedAttack] Infligge danno Contundente pari a ([MoodooJoesu] x 4)% del danno finale di questa Moneta (max 16%, arrotondato per difetto)"
                 }
               ]
             }
@@ -3621,25 +3622,25 @@
         },
         {
           "level": 4,
-          "name": "Punishing Burnishing Finishing",
-          "desc": "[CantDuel]\n[WhenUse] Final Power +1 for every 4 ([Vibration] Potency + [MoodooJoesu]) on target (max <style=\"highlight\">3</style>)\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +2 and deal +<style=\"highlight\">40</style>% damage\n[WhenUse] At 3+ [ChargeNoirAlly] Potency, Final Power +<style=\"highlight\">2</style> and deal +<style=\"highlight\">60</style>% damage\n\n[EndSkill] Lose 3 [RuleSanction]",
+          "name": "Punire, Lucidare, Rifinire",
+          "desc": "[CantDuel]\n[WhenUse] Potere Finale +1 per ogni 4 (Potenza [Vibration] + [MoodooJoesu]) sul bersaglio (max <style=\"highlight\">3</style>)\n[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +2 e infligge +<style=\"highlight\">40</style>% danni\n[WhenUse] A 3+ Potenza [ChargeNoirAlly], Potere Finale +<style=\"highlight\">2</style> e infligge +<style=\"highlight\">60</style>% danni\n\n[EndSkill] Perde 3 [RuleSanction]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "Deal +<style=\"highlight\">120</style>% damage"
+                  "desc": "Infligge +<style=\"highlight\">120</style>% danni"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain +4 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +4 Conteggio [ChargeNoirAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">4</style> [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge <style=\"highlight\">4</style> [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Blunt damage equal to ([MoodooJoesu] x <style=\"highlight\">5</style>)% of this Coin's final damage (max <style=\"highlight\">20%</style>; rounded down)"
+                  "desc": "[OnSucceedAttack] Infligge danno Contundente pari a ([MoodooJoesu] x <style=\"highlight\">5</style>)% del danno finale di questa Moneta (max <style=\"highlight\">20%</style>, arrotondato per difetto)"
                 }
               ]
             }
