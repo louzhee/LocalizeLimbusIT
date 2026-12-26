@@ -4454,7 +4454,7 @@
       "id": "DespairKnightEGOProtect",
       "name": "Protezione Leale del Cavaliere",
       "excludeAutoLink": true,
-      "desc": "Stack Base: 3\nLe Resistenze al Tipo di Attacco di questa unità che sono superiori a 1.5 vengono modificate in 1.5 (tranne quando Stordita)\nSe questa unità è Stordita, subisce -30% danni (Stordimenti forzati inclusi)\n\nFine Turno: Perde 1 Stack\nScade quando il personaggio che ha applicato questo effetto si ritira, viene sconfitto o applica questo effetto ad un bersaglio diverso\n\nSe questa unità viene sconfitta da un nemico, infligge inflict 2 Fragile all'attaccante nel turno successivo, e l'unità che ha applicato questo effetto ottiene 2 Potere Attacco Aumentato e 3 Danno Aumentato il turno successivo (una volta per turno)",
+      "desc": "Stack Base: 3\nLe Resistenze al Tipo di Attacco di questa unità che sono superiori a 1.5 vengono modificate in 1.5 (tranne quando Stordita)\nSe questa unità è Stordita, subisce -30% danni (Stordimenti forzati inclusi)\n\nFine Turno: Perde 1 Stack\nTermina quando il personaggio che ha applicato questo effetto si ritira, viene sconfitto o applica questo effetto ad un bersaglio diverso\n\nSe questa unità viene sconfitta da un nemico, infligge inflict 2 Fragile all'attaccante nel turno successivo, e l'unità che ha applicato questo effetto ottiene 2 Potere Attacco Aumentato e 3 Danno Aumentato il turno successivo (una volta per turno)",
       "summary": "",
       "undefined": "-"
     },
@@ -4725,51 +4725,52 @@
       "summary": "",
       "undefined": "-"
     },
-    {
+   
+{
       "id": "SpreadingDyeAlly",
-      "name": "Gloss Medium",
+      "name": "Medium Brillante",
       "excludeAutoLink": true,
-      "desc": "- Max Stack: 5\n- On Base Skill Use, if the main target has Bind or Dyed Thread, the said Skill gains the following effects:\n · Deal +20% damage\n · When inflicting Tremor Count, inflict +1 more Tremor Count\n\n- Turn End: Lose 1 Stack and gain 1 Haste next turn",
+      "desc": "- Stack Max: 5\n- All'uso di un'Abilità Base, se il bersaglio principale ha Lentezza o Filo Colorato, l'Abilità ottiene i seguenti effetti:\n · Infligge +20% danni\n · Quando infligge Conteggio Vibrazione, +1 al Conteggio Inflitto\n\n- Fine Turno: Perde 1 Stack e ottiene 1 Rapidità il turno successivo",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "ThreadDyeAlly",
-      "name": "Dyed Thread",
+      "name": "Filo Colorato",
       "excludeAutoLink": true,
-      "desc": "- Max Stack: 4\n- Take +(Stack x 3)% damage to HP from Tremor - Conservation's effects (max 12%)\n- Turn End: Gain 1 fewer Haste next turn\n- Turn End: Lose 1 Stack and gain 1 Bind next turn",
+      "desc": "- Stack Max: 4\n- Subisce +(Stack x 3)% danni ai PV dagli effetti di Vibrazione - Conservazione (max 12%)\n- Fine Turno: Ottiene 1 Rapidità in meno il turno successivo\n- Fine Turno: Perde 1 Stack e ottiene 1 Lentezza il turno successivo",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "CompressedCylinderIgnition",
-      "name": "Stitch Count Regulator Acceleration",
+      "name": "Accellerazione del Contapunti",
       "excludeAutoLink": true,
-      "desc": "- Max Stack: 20\n- Offense Level +(Stack / 10) (max 2, rounded down)\n- Can gain up to 4 Stacks per turn",
+      "desc": "- Stack Max: 20\n- Livello Offensivo +(Stack / 10) (max 2, arrotondato per difetto)\n- Può ottenere fino a 4 Stack per turno",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "OvertimePayDonQuixote",
-      "name": "Holiday Shift Premium",
+      "name": "Turno di Natale Premium",
       "excludeAutoLink": true,
-      "desc": "- Max Stack: 3\n- Turn End: If the character that applied this effect is an ally:\n  · Heal (Stack x 3) SP (max 6)\n  · Heal (Stack x 4)% HP (max 8%)\n\n- Turn End: If the character that applied this effect is an enemy, gain +(Stack) Tremor Count and Burn Count (max 3)\n\n- Expires at Turn End",
+      "desc": "- Stack Max: 3\n- Fine Turno: Se il personaggio che ha applicato questo effetto è un alleato:\n  · Recupera (Stack x 3) PS (max 6)\n  · Recupera il (Stack x 4)% dei PV (max 8%)\n\n- Fine Turno: Se il personaggio che ha applicato questo effetto è un nemico, ottiene +(Stack) sia al Conteggio Vibrazione sia al Conteggio Bruciatura (max 3)\n\n- Termina a Fine Turno",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "ChristmasGiftBox",
-      "name": "Gift Box",
+      "name": "Pacco Regalo",
       "excludeAutoLink": true,
-      "desc": "- Max Stack: 10\n- When using a Skill 3 (including E.G.O Skills) against the main target that has \"Crybaby,\" activate the following (once per turn):\n  · Clash Power +(Stack) (max 2)\n  · Plus Coin Skills heal 15 SP\n  · Minus Coin Skills lose 15 SP (this effect does not reduce this unit's SP below -40)\n\n- At Attack End after using a Skill 3 (including E.G.O Skills) to hit a target that has \"Crybaby,\" consume all Stacks of this effect and apply (# of Stacks consumed) Gift Box on target",
+      "desc": "- Stack Max: 10\n- Quando usa un'Abilità 3 (incluse le Abilità E.G.O) contro il bersaglio principale con \"Piagnucolone\", attiva i seguenti effetti (una volta per turno):\n  · Potere Scontro +(Stack) (max 2)\n  · Con le Abilità a Moneta Positiva, recupera 15 PS\n  · Con le Abilità a Moneta Negativa, perde 15 PS (questo effetto non può ridurre i PS di questa unità al di sotto di -40)\n\n- Fine Attacco: Se ha colpito un bersaglio con \"Piagnucolone\" usando un'Abilità 3 (incluse le Abilità E.G.O), consuma tutte le Stack di questo effetto e applica (numero di Stack consumate) Pacco Regalo al bersaglio",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "ChristmasCryingChild",
-      "name": "Crybaby",
+      "name": "Piagnucolone",
       "excludeAutoLink": true,
-      "desc": "- When hit by an enemy that has Gift Box, gain +2 Burn Count (once per Skill, 2 times per turn)\n- If this unit is Staggered, is at lower than 0 SP, or has a Panic type changing effect, take +10% damage\n- Turn End: Every Gift Box on self gives this unit a random status next turn, chosen from the following; then, consume all Gift Box on self:\n  · 1 Offense Level Down\n  · 1 Defense Level Down\n  · 3 Burn Potency\n  · 3 Bleed Potency\n  · 3 Tremor Potency\n  · 3 Rupture Potency\n  · 3 Sinking Potency\n\n- Expires at Turn End",
+      "desc": "- Quando viene colpito da un nemico con Pacco Regalo, ottiene +2 Conteggio Bruciatura (una volta per Abilità, 2 volte per turno)\n- Se questa unità è Stordita, ha meno di 0 PS o è soggetta a un effetto che modifica il Tipo di Panico, subisce +10% danni\n- Fine Turno: Per ogni Pacco Regalo su di sé, questa unità ottiene per il turno successivo un effetto casuale tra quelli elencati di seguito. Poi consuma tutte le Stack di Pacco Regalo su di sé.\n  · 1 Livello Offensivo Diminuito\n  · 1 Livello Difensivo Diminuito\n  · 3 Potenza Bruciatura\n  · 3 Potenza Sanguinamento\n  · 3 Potenza Vibrazione\n  · 3 Potenza Lacerazione\n  · 3 Potenza Annegamento\n\n- Termina a Fine Turno",
       "summary": "",
       "undefined": "-"
     }
