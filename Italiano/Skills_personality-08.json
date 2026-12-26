@@ -3098,25 +3098,26 @@
         }
       ]
     },
-    {
+    
+{
       "id": 1081701,
       "levelList": [
         {
           "level": 1,
-          "name": "Threading",
-          "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n[WhenUse] Gain +6 [ChargeNoirAlly] Count (2 times per turn)",
+          "name": "Infilatura",
+          "desc": "[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +1\n[WhenUse] Ottiene +6 Conteggio [ChargeNoirAlly] (2 volte per turno)",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [ThreadDyeAlly]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [ThreadDyeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Consume 4 [Agility] on self to Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Usa 4 [Agility] su di sé per Riusare questa Moneta (una volta per Abilità)"
                 }
               ]
             }
@@ -3124,20 +3125,20 @@
         },
         {
           "level": 2,
-          "name": "Threading",
-          "desc": "<style=\"highlight\">If this unit's Speed is faster than the target's, Clash Power +(Speed difference / 2) (max 3, rounded down)</style>\n\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n[WhenUse] Gain +6 [ChargeNoirAlly] Count (2 times per turn)",
+          "name": "Infilatura",
+          "desc": "<style=\"highlight\">Se la Velocità di questa unità supera quella del bersaglio, Potere Scontro +(differenza di Velocità / 2) (max 3, arrotondato per difetto)</style>\n\n[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +1\n[WhenUse] Ottiene +6 Conteggio [ChargeNoirAlly] (2 volte per turno)",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">2</style> [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge <style=\"highlight\">2</style> [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [ThreadDyeAlly]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [ThreadDyeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Consume 4 [Agility] on self to Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Usa 4 [Agility] su di sé per Riusare questa Moneta (una volta per Abilità)"
                 }
               ]
             }
@@ -3145,20 +3146,20 @@
         },
         {
           "level": 4,
-          "name": "Threading",
-          "desc": "If this unit's Speed is faster than the target's, Clash Power +<style=\"highlight\">(Speed difference)</style> (max 3)\n\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Final Power +1 and deal +20% damage</style>\n[WhenUse] Gain +6 [ChargeNoirAlly] Count (2 times per turn)",
+          "name": "Infilatura",
+          "desc": "Se la Velocità di questa unità supera quella del bersaglio, Potere Scontro +<style=\"highlight\">(differenza di Velocità)</style> (max 3)\n\n[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +1\n<style=\"highlight\">[WhenUse] A 3+ Potenza [ChargeNoirAlly], Potere Finale +1 e infligge +20% danni</style>\n[WhenUse] Ottiene +6 Conteggio [ChargeNoirAlly] (2 volte per turno)",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Vibration]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [ThreadDyeAlly]"
+                  "desc": "[OnSucceedAttack] Infligge 1 [ThreadDyeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Consume 4 [Agility] on self to Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Usa 4 [Agility] su di sé per Riusare questa Moneta (una volta per Abilità)"
                 }
               ]
             }
@@ -3171,13 +3172,13 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Chainstitch and Lockstitch",
-          "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n\n[WinDuel] Gain 1 [Agility] next turn",
+          "name": "Punto a Catenella e Punto Annodato",
+          "desc": "[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +1\n\n[WinDuel] Ottiene 1 [Agility] il turno successivo",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +8 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +8 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
@@ -3185,7 +3186,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] A 2+ [Agility], innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1"
                 }
               ]
             }
@@ -3193,27 +3194,27 @@
         },
         {
           "level": 2,
-          "name": "Chainstitch and Lockstitch",
-          "desc": "<style=\"highlight\">If this unit's Speed is faster than the target's by 2 or more, Coin Power +1</style>\n\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n\n[WinDuel] Gain 1 [Agility] next turn",
+          "name": "Punto a Catenella e Punto Annodato",
+          "desc": "<style=\"highlight\">Se la Velocità di questa unità supera di almeno 2 quella del bersaglio, Potere Moneta +1</style>\n\n[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +1\n\n[WinDuel] Ottiene 1 [Agility] il turno successivo",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +8 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +8 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict +1 [Vibration] Count</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Infligge +1 Conteggio [Vibration]</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] A 2+ [Agility], innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1"
                 }
               ]
             }
@@ -3221,27 +3222,27 @@
         },
         {
           "level": 4,
-          "name": "Chainstitch and Lockstitch",
-          "desc": "If this unit's Speed is faster than the target's by 2 or more, Coin Power +1\n\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +40% damage</style>\n\n[WinDuel] Gain 1 [Agility] next turn",
+          "name": "Punto a Catenella e Punto Annodato",
+          "desc": "Se la Velocità di questa unità supera di almeno 2 quella del bersaglio, Potere Moneta +1\n\n[WhenUse] Usa 3 Conteggio [ChargeNoirAlly] per ottenere Potere Finale +1\n<style=\"highlight\">[WhenUse] A 3+ Potenza [ChargeNoirAlly], Potere Moneta +1 e infligge +40% danni</style>\n\n[WinDuel] Ottiene 1 [Agility] il turno successivo",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +8 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +8 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +<style=\"highlight\">2</style> [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +<style=\"highlight\">2</style> Conteggio [Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] A 2+ [Agility], innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1"
                 }
               ]
             }
@@ -3254,40 +3255,40 @@
       "levelList": [
         {
           "level": 3,
-          "name": "2-needle Bottom Coverstitch Rainbow Overlock",
-          "desc": "[WideAreaRampage]\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n\n[WhenUse] Consume 5 [ChargeNoirAlly] Count to gain Coin Power +1\n[WhenUse] At 2+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +10% damage\n[WhenUse] Gain 1 [Agility] next turn (once per turn)\n[WhenUse] At 12+ [CompressedCylinderIgnition], apply the following effects (once per turn):\n- Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)\n- Final Power +1\n- Convert all Coins into [SuperCoin]\n- The final Coin gains Final Power +4\n- The final Coin attacks all targets of the attack\n- [EndSkill] Consume 12 [CompressedCylinderIgnition]",
+          "name": "Punto 406 - Sopraggitto Arcobaleno",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] Ottiene 3 [SpreadingDyeAlly] (una volta per turno)\n\n[WhenUse] Usa 5 Conteggio [ChargeNoirAlly] per ottenere Potere Moneta +1\n[WhenUse] A 2+ Potenza [ChargeNoirAlly], Potere Moneta +1 e infligge +10% danni\n[WhenUse] Ottiene 1 [Agility] il turno successivo (una volta per turno)\n[WhenUse] A 12+ [CompressedCylinderIgnition], applica i seguenti effetti (una volta per turno):\n- Infligge +30% danni per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Scontri Mirati)\n- Potere Finale +1\n- Converte tutte le Monete in [SuperCoin]\n- L'ultima Moneta ottiene Potere Finale +4\n- L'ultima Moneta colpisce tutti i bersagli dell'attacco\n- [EndSkill] Usa 12 [CompressedCylinderIgnition]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +4 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +4 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +1 Conteggio [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] A 2+ [Agility], innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1"
                 }
               ]
             }
@@ -3295,40 +3296,40 @@
         },
         {
           "level": 4,
-          "name": "2-needle Bottom Coverstitch Rainbow Overlock",
-          "desc": "[WideAreaRampage]\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n\n[WhenUse] Consume 5 [ChargeNoirAlly] Count to gain Coin Power +1\n[WhenUse] Coin Power +1 and deal +10% damage <style=\"highlight\">for every 2 [ChargeNoirAlly] Potency on self (max 2 and 20%, respectively)</style>\n[WhenUse] Gain 1 [Agility] next turn (once per turn)\n[WhenUse] At 12+ [CompressedCylinderIgnition], apply the following effects (once per turn):\n- Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)\n- Final Power +1\n- Convert all Coins into [SuperCoin]\n- The final Coin gains Final Power +4\n- The final Coin attacks all targets of the attack\n- [EndSkill] Consume 12 [CompressedCylinderIgnition]",
+          "name": "Punto 406 - Sopraggitto Arcobaleno",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] Ottiene 3 [SpreadingDyeAlly] (una volta per turno)\n\n[WhenUse] Usa 5 Conteggio [ChargeNoirAlly] per ottenere Potere Moneta +1\n[WhenUse] Potere Moneta +1 e infligge +10% danni <style=\"highlight\">per ogni 2 Potenza [ChargeNoirAlly] su di sé (rispettivamente max 2 e 20%)</style>\n[WhenUse] Ottiene 1 [Agility] il turno successivo (una volta per turno)\n[WhenUse] A 12+ [CompressedCylinderIgnition], applica i seguenti effetti (una volta per turno):\n- Infligge +30% danni per ogni Portata Attacco in eccesso rispetto al numero di bersagli (Parti negli Scontri Mirati)\n- Potere Finale +1\n- Converte tutte le Monete in [SuperCoin]\n- L'ultima Moneta ottiene Potere Finale +4\n- L'ultima Moneta colpisce tutti i bersagli dell'attacco\n- [EndSkill] Usa 12 [CompressedCylinderIgnition]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +4 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +4 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Infligge 2 [Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +<style=\"highlight\">2</style> [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Infligge +<style=\"highlight\">2</style> Conteggio [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] A 2+ [Agility], innesca [VibrationExplosion], poi riduce il Conteggio [Vibration] del bersaglio di 1"
                 }
               ]
             }
@@ -3341,13 +3342,13 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Revving Up",
-          "desc": "[DuelCounter]\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n[StartBattle] Gain +4 [ChargeNoirAlly] Count (once per turn)\n[StartBattle] Gain 1 [Agility] next turn (once per turn)",
+          "name": "Riscaldamento",
+          "desc": "[DuelCounter]\n\n[StartBattle] Ottiene 3 [SpreadingDyeAlly] (una volta per turno)\n[StartBattle] Ottiene +4 Conteggio [ChargeNoirAlly] (una volta per turno)\n[StartBattle] Ottiene 1 [Agility] il turno successivo (una volta per turno)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +2 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
@@ -3356,13 +3357,13 @@
         },
         {
           "level": 3,
-          "name": "Revving Up",
-          "desc": "[DuelCounter]\n<style=\"highlight\">If this unit's Speed is faster than the target's by 2 or more, Coin Power +1</style>\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n[StartBattle] Gain +4 [ChargeNoirAlly] Count (once per turn)\n[StartBattle] Gain 1 [Agility] next turn (once per turn)\n<style=\"highlight\">[BeforeUse] At 12+ [CompressedCylinderIgnition], use \"2-needle Bottom Coverstitch Rainbow Overlock\" instead (once per turn)</style>",
+          "name": "Riscaldamento",
+          "desc": "[DuelCounter]\n<style=\"highlight\">Se la Velocità di questa unità supera di almeno 2 quella del bersaglio, Potere Moneta +1</style>\n\n[StartBattle] Ottiene 3 [SpreadingDyeAlly] (una volta per turno)\n[StartBattle] Ottiene +4 Conteggio [ChargeNoirAlly] (una volta per turno)\n[StartBattle] Ottiene 1 [Agility] il turno successivo (una volta per turno)\n<style=\"highlight\">[BeforeUse] A 12+ [CompressedCylinderIgnition], usa invece \"Punto 406 - Sopraggitto Arcobaleno\" (una volta per turno)</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +2 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
@@ -3371,20 +3372,20 @@
         },
         {
           "level": 4,
-          "name": "Revving Up",
-          "desc": "[DuelCounter]\nIf this unit's Speed is faster than the target's by 2 or more, Coin Power +1\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n[StartBattle] Gain +4 [ChargeNoirAlly] Count (once per turn)\n[StartBattle] Gain 1 [Agility] next turn (once per turn)\n[BeforeUse] At 12+ [CompressedCylinderIgnition], use \"2-needle Bottom Coverstitch Rainbow Overlock\" instead (once per turn)\n\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1</style>",
+          "name": "Riscaldamento",
+          "desc": "[DuelCounter]\nSe la Velocità di questa unità supera di almeno 2 quella del bersaglio, Potere Moneta +1\n\n[StartBattle] Ottiene 3 [SpreadingDyeAlly] (una volta per turno)\n[StartBattle] Ottiene +4 Conteggio [ChargeNoirAlly] (una volta per turno)\n[StartBattle] Ottiene 1 [Agility] il turno successivo (una volta per turno)\n[BeforeUse] A 12+ [CompressedCylinderIgnition], usa invece \"Punto 406 - Sopraggitto Arcobaleno\" (una volta per turno)\n\n<style=\"highlight\">[WhenUse] A 3+ Potenza [ChargeNoirAlly], Potere Moneta +1</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Ottiene +2 Conteggio [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict +1 [Vibration] Count</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Infligge +1 Conteggio [Vibration]</style>"
                 }
               ]
             }
