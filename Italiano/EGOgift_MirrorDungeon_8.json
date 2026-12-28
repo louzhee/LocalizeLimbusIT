@@ -286,6 +286,102 @@
           "simpleDesc": "Infliggi danni Gola a un nemico casuale"
         }
       ]
+    },
+    {
+      "id": 9314,
+      "name": "Obbedite La Mia Supervisione, Per Cortesia",
+      "desc": "Per le Abilità a Moneta Positiva alleate: Ottieni Potere Moneta +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Moneta, Abilità E.G.O incluse; arrotondato per difetto)\n\nPer le Abilità a Moneta Negativa alleate: Ottieni Potere Finale +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Finale, Abilità E.G.O incluse; arrotondato per difetto)\n\nPer Colpo tramite Abilità Contundenti, infliggi 1 [DefenseDown]\nLe Abilità Contundenti infliggono +50% di danni contro gli Scudi nemici\n\nFine Combattimento: Lancia un <noparse>Prigioniero Conciato</noparse> a 1 nemico casuale e infliggi 30~120 danni Contundenti\n- L'effetto sopraccitato si ripete per (Conteggio Turno corrente) volte (max 6)\n\nFine Combattimento: Infliggi 1 [RestrictDeniedExtreme] al nemico che ha inflitto più danni ai tuoi alleati\nFine Combattimento: A 3+ (somma di [RestrictDeniedExtreme] su tutti i nemici), il Supervisore appare nell'Incontro, infliggendo a tutti i nemici 360~1080 danni Contundenti, 2 [Vulnerable] nel turno successivo e rimuovendo [RestrictDeniedExtreme] su tutti i bersagli (2 volte per Incontro)",
+      "simpleDesc": [
+        {
+          "abilityID": 9314,
+          "simpleDesc": "Infliggi [DefenseDown]"
+        },
+        {
+          "abilityID": 93141,
+          "simpleDesc": "Infliggi più danno contro gli Scudi"
+        },
+        {
+          "abilityID": 93142,
+          "simpleDesc": "Lancia Prigionieri Conciati"
+        },
+        {
+          "abilityID": 93143,
+          "simpleDesc": "Infliggi [RestrictDeniedExtreme]"
+        },
+        {
+          "abilityID": 93144,
+          "simpleDesc": "Entra in Scena il Supervisore"
+        }
+      ]
+    },
+    {
+      "id": 9315,
+      "name": "Spada-Frusta del Dio Cremisi",
+      "desc": "Per le Abilità a Moneta Positiva alleate: Ottieni Potere Moneta +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Moneta, Abilità E.G.O incluse; arrotondato per difetto)\n\nPer le Abilità a Moneta Negativa alleate: Ottieni Potere Finale +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Finale, Abilità E.G.O incluse; arrotondato per difetto)\n\nI <Le Rouge> alleati ottengono i seguenti effetti:\n- Per ogni 1% di PV mancanti, subisci -1% di danno (max -80%) e le Abilità Attacco Base infliggono +1% di danno\n- Le unità che hanno [BuffetSinclair] ottengono Potere Finale +1 per le Abilità Base\n- Con Rison. Assoluta Lussuria, perdi 10% di PV e ottieni Potere Finale +2\n\nL'Identità Schierata per prima ottiene i seguenti effetti:\n- Per Colpo tramite un'Abilità Attacco Base Perforante che ottiene o usa Conteggio [Charge] o <noparse>Carica Speciale</noparse>, infliggi 1 [BuffetSwordMirror]\n  · Le Abilità che infliggono Potenza o Conteggio [Laceration] o <noparse>Sanguinamento Speciale</noparse> infliggono invece 2 [BuffetSwordMirror]\n- Per Colpo con la Moneta finale dell'Abilità, se uk bersaglio principale ha il massimo di [BuffetSwordMirror], infliggi danni Lussuria pari al (10 + Potenza [Laceration] / 2)% del danno finale (arrotondato per eccesso). Dopodiché termina [BuffetSwordMirror]\n\n[Effetto esclusivo per Haute Couture::Il Dio Cremisi dei Le Rouge]\n- Quando entri in campo per la prima volta nell'Incontro, ottieni 3 [BuffetSinclair]",
+      "simpleDesc": [
+        {
+          "abilityID": 9315,
+          "simpleDesc": "Subisci meno danni, infliggi più danni"
+        },
+        {
+          "abilityID": 93151,
+          "simpleDesc": "Perdi PV, ottieni Potere Finale"
+        },
+        {
+          "abilityID": 93152,
+          "simpleDesc": "Infliggi [BuffetSwordMirror]"
+        },
+        {
+          "abilityID": 93153,
+          "simpleDesc": "Infliggi danno Lussuria al bersaglio principale"
+        },
+        {
+          "abilityID": 93154,
+          "simpleDesc": "Ottieni [BuffetSinclair]"
+        }
+      ]
+    },
+    {
+      "id": 9316,
+      "name": "Voce Liberata",
+      "desc": "Per le Abilità a Moneta Positiva alleate: Ottieni Potere Moneta +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Moneta, Abilità E.G.O incluse; arrotondato per difetto)\n\nPer le Abilità a Moneta Negativa alleate: Ottieni Potere Finale +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Finale, Abilità E.G.O incluse; arrotondato per difetto)\n\nInizio Incontro: Applica 30 [UnresolvedFeelingsMirror] a tutti gli alleati (Unità di Riserva incluse)\n\nApplica 1 [BirdFree] a 1 alleato casuale in campo\n\nInfliggi 6 [WarinessMirror] a tutti i nemici",
+      "simpleDesc": [
+        {
+          "abilityID": 9316,
+          "simpleDesc": "Applica [UnresolvedFeelingsMirror]"
+        },
+        {
+          "abilityID": 93161,
+          "simpleDesc": "Applica [BirdFree]"
+        },
+        {
+          "abilityID": 93162,
+          "simpleDesc": "Infliggi [WarinessMirror]"
+        }
+      ]
+    },
+    {
+      "id": 9317,
+      "name": "Bibbia Sisifea",
+      "desc": "Per le Abilità a Moneta Positiva alleate: Ottieni Potere Moneta +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Moneta, Abilità E.G.O incluse; arrotondato per difetto)\n\nPer le Abilità a Moneta Negativa alleate: Ottieni Potere Finale +(8 / n° di Monete) (viene ottenuto almeno 1 Potere Finale, Abilità E.G.O incluse; arrotondato per difetto)\n\nPer Scontro Vinto tramite un'Abilità Base che infligge POtenza o Conteggio [Vibration] o <noparse>Vibrazione Speciale</noparse>, attiva [Switch_Vibration] in [VibrationFocusing] sul bersaglio principale, dopo innesca [VibrationExplosion]; successivamente riduci il Conteggio [Vibration] del bersaglio di 1 (una volta per turno per bersaglio)\n- Questo effetto non si attiva se il bersaglio ha già una <noparse>Vibrazione Speciale</noparse> diversa da [VibrationFocusing] (eccetto [FusionVibration])\n\nPer Scontro Vinto tramite un'Abilità Base che usa o ottiene Conteggio [Charge] o <noparse>Carica Speciale</noparse>, innesca una volta [VibrationExplosion] (una volta per Abilità, 3 volte per turno)\n\nGli alleati del <Sisyphe> ottengono i seguenti effetti:\n- Le Abilità in una Rison.-Assoluta infliggono +(n° di Abilità nella concatenazione di Rison.-Assoluta x 4)% di danno (max 28%)\n  · Gli alleati <Le Noir> infliggono invece +(n° di Abilità nella concatenazione di Rison.-Assoluta x 7)% di danno (max 49%)\n\nGli alleati <Le Noir> ottengono i seguenti effetti:\n- Per Uso di Abilità, per ogni 2 Potenza [ChargeNoirAlly], ottieni Potere Finale +1 e infliggi +8% di danno (max 5, 40% rispettivamente)\n- Quando questa unità subisce un danno che riduce i propri PV dal 33% in giù, i PV non si ridurranno oltre il 33%; successivamente, ottieni istantaneamente Scudo pari al 25% dei PV massimi di questa unità (una volta per Identità per Incontro)",
+      "simpleDesc": [
+        {
+          "abilityID": 9317,
+          "simpleDesc": "Attiva [Switch_Vibration] in [VibrationFocusing]; dopo, innesca [VibrationExplosion]"
+        },
+        {
+          "abilityID": 93171,
+          "simpleDesc": "Innesca [VibrationExplosion]"
+        },
+        {
+          "abilityID": 93172,
+          "simpleDesc": "Infliggi più danni"
+        },
+        {
+          "abilityID": 93173,
+          "simpleDesc": "Ottieni Potere Finale, infliggi più danni e ottieni Scudo"
+        }
+      ]
     }
   ]
 }
