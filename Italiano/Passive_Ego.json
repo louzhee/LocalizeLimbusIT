@@ -690,26 +690,26 @@
 
     {
       "id": 2031111,
-      "name": "Compulsory Habitual Rumination for Late Night Overtime",
-      "desc": "Combat Start: 3 allied Identities with the earliest Deployment Order that share a Trait Keyword with this unit gain the following effects:\n- Gain 2 [Breath] Potency, +1 [Breath] Count, and Shield equal to 10% of their respective max HP\n- At 3+ highest Reson., gain 1 [OvertimePayDonQuixote] and 1 [IndigoResultUp]\n- When Staggered for the first time in this Encounter, gain Shield equal to 40% of its max HP (excluding forced Staggers)"
+      "name": "L'immancabile ruminazione di chi fa gli straordinari fino a tarda notte",
+      "desc": "Inizio Combattimento: 3 Identità alleate con l'Ordine di Schieramento maggiore che appartengono alla stessa Fazione di questa unità ottengono i seguenti effetti:\n- Ottiene 2 Potenza [Breath], +1 Conteggio [Breath] e Scudo pari al 10% dei loro rispettivi PV max\n- A 3+ Rison. più alta, ottiene 1 [OvertimePayDonQuixote] e 1 [IndigoResultUp]\n- Quando l'Identità viene Stordita per la prima volta in questo Incontro, ottiene Scudo pari al 40% dei suoi PV max (Stordimenti forzati esclusi)"
     },
     {
       "id": 50011,
-      "name": "Holiday Gifts, Christmas Trees, and a Bawling Child",
-      "desc": "[SynergyActivationConditions]\nActivate the following effects based on the number of equipped Holiday E.G.O, Christmas Nightmare E.G.O, and TV Special: Christmas Shift E.G.O that meet the conditions stipulated in [SynergyActivationConditions_OvertimeReindeer] (includes Identities not on the field)\n\n[SynergyActivationEffect]\n(2)\nFor every equipped E.G.O that meets the [SynergyActivationConditions_OvertimeReindeer], their respective E.G.O Skills deal +(40 / # of Coins)% damage on the main target (max +(200 / # of Coins)% damage; rounded down)",
-      "summary": "(2) E.G.O Skills that meet the [SynergyActivationConditions_OvertimeReindeer] deal more damage"
+      "name": "Regali di natale, Alberi addobbati e un bambino che piange",
+      "desc": "[SynergyActivationConditions]\nAttiva i seguenti effetti in base al numero di E.G.O Festività, Incubo Natalizio e Episodio Speciale: Turno di Natale che soddisfano le condizioni stabilite in [SynergyActivationConditions_OvertimeReindeer] incluse le Identità che non sono in campo)\n\n[SynergyActivationEffect]\n(2)\nPer ogni E.G.O equipaggiato che soddisfa le[SynergyActivationConditions_OvertimeReindeer], le loro rispettive Abilità E.G.O infliggono +(40 / # delle Monete)% danni sul bersaglio principale (max +(200 / # delle Monete)% danni; arrotondato per difetto)",
+      "summary": "(2) Le Abilità E.G.O che soddisfano le [SynergyActivationConditions_OvertimeReindeer] infliggono più danni"
     },
     {
       "id": 50012,
-      "name": "Holiday Gifts, Christmas Trees, and a Bawling Child",
-      "desc": "(3)\nAt Attack End of an E.G.O Skill that meets the [SynergyActivationConditions_OvertimeReindeer], the allied Identity that used the said Skill gains 1 [ChristmasGiftBox] at the next Turn Start (once per turn per Identity)\n\nTurn Start: If an ally has [ChristmasGiftBox], inflict 1 [ChristmasCryingChild] on 1 targetable enemy that has the highest max HP (once per turn; in Focused Encounters, the part)",
-      "summary": "(3) At Attack End of an E.G.O Skill that meets the [SynergyActivationConditions_OvertimeReindeer], apply [ChristmasGiftBox] at the next Turn Start on the allied unit who used the said Skill. If an ally has [ChristmasGiftBox] at Turn Start, inflict [ChristmasCryingChild] on 1 enemy that has the highest max HP"
+      "name": "Regali di natale, Alberi addobbati e un bambino che piange",
+      "desc": "(3)\nA Fine Attacco di un'Abilità E.G.O che soddisfa le [SynergyActivationConditions_OvertimeReindeer], l'Identità alleata che ha usato quella suddetta Abilità ottiene 1 [ChristmasGiftBox] al prossimo Inizio Turno (una volta per turno, per Identità)\n\nInizio Turno: Se un alleato ha [ChristmasGiftBox], infligge 1 [ChristmasCryingChild] su 1 nemico bersagliabile che ha i PV max maggiori (una volta per turno; negli Incontri Mirati, la parte)",
+      "summary": "(3) A Fine Attacco di un'Abilità E.G.O che soddisfa le [SynergyActivationConditions_OvertimeReindeer], applica [ChristmasGiftBox] al prossimo Inizio Turno all'alleato che ha usato la suddetta Abilità. Se un alleato ha [ChristmasGiftBox] a Inizio Turno, infligge [ChristmasCryingChild] su 1 nemico bersagliabile che ha i PV max maggiori"
     },
     {
       "id": 50013,
-      "name": "Holiday Gifts, Christmas Trees, and a Bawling Child",
-      "desc": "(5)\nSynergy (3) effects give 2 [ChristmasGiftBox] instead of 1\n\nAllied Identities that have [ChristmasGiftBox], using Skill 3 (including E.G.O Skills), deal +(60 / # of Coins)% damage against targets that have [ChristmasCryingChild] (rounded down)\n- If the said Identity is either a [PersonalityVibration], [PersonalitySinking], or [PersonalityBreath], deal +(120 / # of Coins)% damage instead (rounded down)\n\nHalve the amount of SP and E.G.O resources consumed when using an Awakening Skill of an E.G.O that meets the [SynergyActivationConditions_OvertimeReindeer] for the first time in an Encounter (rounded down)",
-      "summary": "(5) Deal more damage using Skill 3 (including E.G.O Skills) against targets that have [ChristmasCryingChild]; when using an E.G.O Awakening Skill for the first time in an Encounter, halve the amount of SP and E.G.O resources consumed"
+      "name": "Regali di natale, Alberi addobbati e un bambino che piange",
+      "desc": "(5)\nL'effetto (3) della Sinergia applica 2 [ChristmasGiftBox] invece di 1\n\nLe Identità alleate con [ChristmasGiftBox], usando l'Abilità 3 (Abilità E.G.O incluse), infliggono +(60 / # delle Monete)% danni ai bersagli che hanno [ChristmasCryingChild] (arrotondato per difetto)\n- Se quella suddetta Identità è o un'[PersonalityVibration], un'[PersonalitySinking] o un'[PersonalityBreath], infligge invece +(120 / # delle Monete)% danni (arrotondato per difetto)\n\nDimezza la quantità di PS e risorse E.G.O consumate quando si usa l'Abilità Risveglio di un E.G.O che soddisfa le [SynergyActivationConditions_OvertimeReindeer] per la prima volta in un Incontro (arrotondato per difetto)",
+      "summary": "(5) Infligge più danno usando l'Abilità 3 (Abilità E.G.O incluse) ai bersagli che hanno [ChristmasCryingChild]; quando usa l'Abilità Risveglio di un E.G.O per la prima volta in un Incontro, dimezza la quantità di PS e risorse E.G.O consumate"
     }
   ]
 }
